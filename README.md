@@ -17,25 +17,19 @@ I'm Rahique. I build web and mobile apps that help people follow events as they 
 
 I work across the stack, from training an anomaly detection model in Python to writing Firebase functions and building Flutter screens.
 
+### ⚡ Areas I explore
+
+Live auctions and mobile interfaces · Event-driven backends · Security analytics · Data visualization
+
+## 🚧 What I’m working on
+
+| Project | A path through the code |
+| --- | --- |
+| [BidLive](https://github.com/RahiqueAli/bidlive-app) | Follow a bid from the Flutter screen to a Firestore update, then watch the leading price change. |
+| [BidLive API](https://github.com/RahiqueAli/bidlive-api) | Trace registration, login, and authenticated profile requests through Express. |
+| [SentinelX](https://github.com/RahiqueAli/SentinelX) | Replay an incident and see which events belong in the same investigation. |
+
 ## 🚀 Featured projects
-
-### 🛡️ [SentinelX](https://github.com/RahiqueAli/SentinelX)
-
-A security monitoring lab where you can replay an incident, compare detection rules with statistical outliers, and document how you resolved the case.
-
-[![SentinelX dashboard overview](https://raw.githubusercontent.com/RahiqueAli/SentinelX/HEAD/overview.png)](https://rahiqueali.github.io/SentinelX/)
-
-**Try the replay** in the [browser demo](https://rahiqueali.github.io/SentinelX/). Open **Cases → Replay 13 events** and follow the trail from failed sign-ins to a permission change and an unusual transfer.
-
-```text
-13 events  →  8 alerts  →  1 case
-```
-
-My [Python training script](https://github.com/RahiqueAli/SentinelX/blob/HEAD/ml/train.py) uses **Isolation Forest** from scikit-learn to flag unusual activity for review alongside rule-based alerts.
-
-**Built with** Python · scikit-learn · React · Node.js · Express · Socket.IO · Recharts · PostgreSQL
-
----
 
 ### 🔨 [BidLive](https://github.com/RahiqueAli/bidlive-app)
 
@@ -56,6 +50,24 @@ A separate authentication API for BidLive. Its [Express routes](https://github.c
 
 ---
 
+### 🛡️ [SentinelX](https://github.com/RahiqueAli/SentinelX)
+
+A security monitoring lab where you can replay an incident, compare detection rules with statistical outliers, and document how you resolved the case.
+
+[![SentinelX dashboard overview](https://raw.githubusercontent.com/RahiqueAli/SentinelX/HEAD/overview.png)](https://rahiqueali.github.io/SentinelX/)
+
+**Try the replay** in the [browser demo](https://rahiqueali.github.io/SentinelX/). Open **Cases → Replay 13 events** and follow the trail from failed sign-ins to a permission change and an unusual transfer.
+
+```text
+13 events  →  8 alerts  →  1 case
+```
+
+My [Python training script](https://github.com/RahiqueAli/SentinelX/blob/HEAD/ml/train.py) uses **Isolation Forest** from scikit-learn to flag unusual activity for review alongside rule-based alerts.
+
+**Built with** Python · scikit-learn · React · Node.js · Express · Socket.IO · Recharts · PostgreSQL
+
+---
+
 ## 🛠️ Tech stack
 
 **Languages**
@@ -66,11 +78,19 @@ A separate authentication API for BidLive. Its [Express routes](https://github.c
 
 ![React, Flutter, Node.js and Express](https://skillicons.dev/icons?i=react,flutter,nodejs,express)
 
-**Data and tools**
+**Data and machine learning**
+
+![Python and scikit-learn](https://skillicons.dev/icons?i=python,sklearn)
+
+**Databases and tools**
 
 ![PostgreSQL, Firebase, Docker and GitHub](https://skillicons.dev/icons?i=postgres,firebase,docker,github)
 
-## 📊 GitHub activity
+## 📚 Learning through my projects
+
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&color=3FB950&center=true&vCenter=true&width=620&lines=Event-driven+auctions+with+Firestore;Anomaly+detection+with+Isolation+Forest;Authentication+with+Express+and+PostgreSQL" alt="Firestore event handling, anomaly detection, and API authentication"></p>
+
+## 📊 GitHub statistics
 
 <p align="center">
   <img width="53%" src="https://github-stats-extended.vercel.app/api?username=RahiqueAli&show_icons=true&theme=github_dark&hide_border=true" alt="Rahique Ali's GitHub statistics">
@@ -80,7 +100,24 @@ A separate authentication API for BidLive. Its [Express routes](https://github.c
   <img src="https://streak-stats.demolab.com/?user=RahiqueAli&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak">
 </p>
 
+<<<<<<< Updated upstream
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg"><img width="100%" src="./assets/snake.svg" alt="Animated contribution calendar"></picture>
+=======
+## 📈 Contribution activity
+
+![Weekly GitHub contribution totals](https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/output/contribution-activity.svg)
+
+## 🐍 Contribution snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/output/github-contribution-grid-snake-dark.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/output/github-contribution-grid-snake.svg" alt="Animated snake tracing Rahique Ali’s GitHub contributions">
+</picture>
+
+## 💭 Developer quote
+
+> “Talk is cheap. Show me the code.” — Linus Torvalds
+>>>>>>> Stashed changes
 
 ## 🤝 Connect with me
 
@@ -90,4 +127,3 @@ Have a question about the replay or an idea for BidLive? Open an issue on [Senti
   <a href="https://github.com/RahiqueAli?tab=repositories">Browse all my repositories →</a>
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0284c7,50:115e59,100:0d1117&height=110&section=footer&text=Thanks%20for%20visiting!&fontSize=20&fontColor=ffffff&fontAlignY=70" alt="Thanks for visiting!">
 </p>
-

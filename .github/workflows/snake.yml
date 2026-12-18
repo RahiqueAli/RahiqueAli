@@ -1,30 +1,42 @@
-name: Contribution snake
+name: Generate Contribution Snake
 on:
-  workflow_dispatch:
-  schedule:
-    - cron: "20 2 * * *"
   push:
-    paths:
-      - ".github/workflows/snake.yml"
+    branches: [main]
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
 permissions:
   contents: write
+
+concurrency:
+  group: snake
+  cancel-in-progress: true
+
 jobs:
-  render:
+  generate:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - uses: Platane/snk/svg-only@v3
+      - name: Generate contribution activity SVG
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USER: ${{ github.repository_owner }}
+        run: python3 generate_activity.py
+      - name: Generate snake SVGs
+        uses: Platane/snk/svg-only@v3
         with:
-          github_user_name: RahiqueAli
+          github_user_name: ${{ github.repository_owner }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
           outputs: |
-            assets/snake.svg
-            assets/snake-dark.svg?palette=github-dark
-      - name: Publish the animation alongside the README
-        run: |
-          test -s assets/snake.svg && test -s assets/snake-dark.svg || exit 1
-          sed -i 's|<!-- contribution-snake -->|<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg"><img width="100%" src="./assets/snake.svg" alt="Animated contribution calendar"></picture>|' README.md
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md assets/snake.svg assets/snake-dark.svg
-          git diff --cached --quiet || git commit -m "Refresh contribution calendar"
-          git push
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+      - name: Publish to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+          jekyll: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

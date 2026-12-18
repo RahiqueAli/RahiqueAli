@@ -100,24 +100,20 @@ My [Python training script](https://github.com/RahiqueAli/SentinelX/blob/HEAD/ml
   <img src="https://streak-stats.demolab.com/?user=RahiqueAli&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak">
 </p>
 
-<<<<<<< Updated upstream
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg"><img width="100%" src="./assets/snake.svg" alt="Animated contribution calendar"></picture>
-=======
 ## 📈 Contribution activity
 
-![Weekly GitHub contribution totals](https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/output/contribution-activity.svg)
+![Weekly GitHub contribution totals](https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/output/contribution-activity.svg?v=2)
 
-## 🐍 Contribution snake
+## 🐍 Contribution Snake
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/output/github-contribution-grid-snake-dark.svg">
-  <img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/output/github-contribution-grid-snake.svg" alt="Animated snake tracing Rahique Ali’s GitHub contributions">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/output/github-contribution-grid-snake-dark.svg?v=2">
+  <img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/output/github-contribution-grid-snake.svg?v=2" alt="Animated snake tracing Rahique Ali’s GitHub contributions">
 </picture>
 
 ## 💭 Developer quote
 
 > “Talk is cheap. Show me the code.” — Linus Torvalds
->>>>>>> Stashed changes
 
 ## 🤝 Connect with me
 

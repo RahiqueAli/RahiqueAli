@@ -1,0 +1,30 @@
+name: Contribution snake
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "20 2 * * *"
+  push:
+    paths:
+      - ".github/workflows/snake.yml"
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: RahiqueAli
+          outputs: |
+            assets/snake.svg
+            assets/snake-dark.svg?palette=github-dark
+      - name: Publish the animation alongside the README
+        run: |
+          test -s assets/snake.svg && test -s assets/snake-dark.svg || exit 1
+          sed -i 's|<!-- contribution-snake -->|<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg"><img width="100%" src="./assets/snake.svg" alt="Animated contribution calendar"></picture>|' README.md
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets/snake.svg assets/snake-dark.svg
+          git diff --cached --quiet || git commit -m "Refresh contribution calendar"
+          git push

@@ -38,6 +38,8 @@ In the [Flutter app](https://github.com/RahiqueAli/bidlive-app/tree/HEAD/bidlive
 - **Auction timing** — [Firebase Cloud Functions](https://github.com/RahiqueAli/bidlive-app/blob/HEAD/bidlive/functions/src/index.ts) start and close auctions on schedule and send reminders before bidding ends.
 - **Administration** — A separate [web console](https://github.com/RahiqueAli/bidlive-app/tree/HEAD/bidlive_admin) lets admins manage listings, user roles, and wallet balances.
 
+[![BidLive admin console sign-in screen](assets/bidlive-admin.png)](https://github.com/RahiqueAli/bidlive-app/tree/HEAD/bidlive_admin)
+
 **Built with** Flutter · Dart · Firebase Auth · Firestore · TypeScript · JavaScript
 
 ### ⚙️ [BidLive API](https://github.com/RahiqueAli/bidlive-api)

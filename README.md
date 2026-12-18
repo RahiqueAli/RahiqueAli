@@ -80,7 +80,7 @@ A separate authentication API for BidLive. Its [Express routes](https://github.c
   <img src="https://streak-stats.demolab.com/?user=RahiqueAli&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak">
 </p>
 
-<!-- contribution-snake -->
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg"><img width="100%" src="./assets/snake.svg" alt="Animated contribution calendar"></picture>
 
 ## 🤝 Connect with me
 

@@ -25,11 +25,20 @@ Live auctions and mobile interfaces · Event-driven backends · Security analyti
 
 | Project | A path through the code |
 | --- | --- |
+| [NeuralOS](https://github.com/RahiqueAli/NeuralOS) | Trace a syllabus question from document retrieval to a cited answer. |
 | [BidLive](https://github.com/RahiqueAli/bidlive-app) | Follow a bid from the Flutter screen to a Firestore update, then watch the leading price change. |
 | [BidLive API](https://github.com/RahiqueAli/bidlive-api) | Trace registration, login, and authenticated profile requests through Express. |
 | [SentinelX](https://github.com/RahiqueAli/SentinelX) | Replay an incident and see which events belong in the same investigation. |
 
 ## 🚀 Featured projects
+
+### [NeuralOS](https://github.com/RahiqueAli/NeuralOS)
+
+I built NeuralOS so students can ask questions about a syllabus or exam notice and see the passage behind the answer. Its Windows desktop app also supports saved chats and web lookup.
+
+The [College retrieval code](https://github.com/RahiqueAli/NeuralOS/blob/main/college.py) combines keyword and vector search. I use a [50-question evaluation](https://github.com/RahiqueAli/NeuralOS/blob/main/evaluate_college.py) to check answer accuracy, unsupported answers, and response time.
+
+**Built with** Python · React · Tauri · MiniLM
 
 ### 🔨 [BidLive](https://github.com/RahiqueAli/bidlive-app)
 

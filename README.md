@@ -34,6 +34,8 @@ Live auctions and mobile interfaces · Event-driven backends · Security analyti
 
 ### [NeuralOS](https://github.com/RahiqueAli/NeuralOS)
 
+![NeuralOS Rewind comparing two versions of the Atlas launch notes](https://raw.githubusercontent.com/RahiqueAli/NeuralOS/main/preview.png)
+
 I built NeuralOS so students can ask questions about a syllabus or exam notice and see the passage behind the answer. Its Windows desktop app also supports saved chats and web lookup.
 
 The [College retrieval code](https://github.com/RahiqueAli/NeuralOS/blob/main/college.py) combines keyword and vector search. I use a [50-question evaluation](https://github.com/RahiqueAli/NeuralOS/blob/main/evaluate_college.py) to check answer accuracy, unsupported answers, and response time.

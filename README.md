@@ -80,7 +80,12 @@ Register → Sign in → Load profile
 </p>
 
 <p align="center">
-  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/signal-flight.svg"><img width="100%" src="assets/neon/signal-flight.svg" alt="Signal flight over the contribution grid"></a>
+  <a href="https://rahiqueali.github.io/RahiqueAli/"><img width="100%" src="assets/neon/signal-flight.svg" alt="Play Signal Flight. Tap the glowing tiles or use the arrow keys and Space to clear all seven signals."></a>
+</p>
+<p align="center">
+  <a href="https://rahiqueali.github.io/RahiqueAli/"><strong>Play Signal Flight ↗</strong></a> ·
+  <a href="https://github.com/RahiqueAli/RahiqueAli/tree/main/signal-flight">Game source</a> ·
+  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/signal-flight.svg">View animation</a>
 </p>
 
 <p align="center">

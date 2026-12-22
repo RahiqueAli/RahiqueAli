@@ -1,0 +1,120 @@
+:root {
+  color-scheme: dark;
+  font-family: system-ui, sans-serif;
+  color: #f9f2ff;
+  background: #090611;
+  --mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+}
+* { box-sizing: border-box }
+body {
+  margin: 0;
+  min-height: 100svh;
+  display: grid;
+  align-items: center;
+  background: radial-gradient(ellipse at 55% 34%,#31154e88,transparent 68%), #090611;
+}
+main { width: min(94%, 1000px); margin: auto; padding: 16px 0 26px }
+nav, header, dl, footer, .controls, a, button { display: flex; align-items: center }
+nav, .controls { gap: 10px }
+a { color: #ddc9f7; text-decoration: none; font: 14px var(--mono); gap: 10px; margin-right: auto; min-height: 44px }
+a:hover { color: #ff9bd7 }
+button {
+  color: #f7edff;
+  background: #231336;
+  font: 600 15px system-ui, sans-serif;
+  border: 1px solid #593775;
+  border-radius: 12px;
+  min-width: 46px;
+  min-height: 46px;
+  justify-content: center;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+button:disabled { opacity: .5; cursor: default }
+button:focus-visible, a:focus-visible { outline: 2px solid #76eeff; outline-offset: 3px }
+button:enabled:hover { border-color: #cc92ff }
+button:enabled:active { filter: brightness(1.25) }
+svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linejoin: round; stroke-linecap: round }
+#sound[aria-pressed=true] .mute, #sound[aria-pressed=false] .waves { display: none }
+header, footer { justify-content: space-between; gap: 16px }
+header { margin: clamp(12px,3vh,36px) 0 24px }
+h1, h2, p, dl, dd { margin: 0 }
+h1, h2 { font: 400 clamp(42px,7vw,78px)/1 Georgia, serif; letter-spacing: -.045em }
+h1 em { color: #e3b6ff; text-shadow: 0 0 34px #ad52ff80 }
+dl { gap: clamp(16px,3.8vw,48px); font-family: var(--mono) }
+dt, #result { font: 600 12px var(--mono); color: #c7addc; text-transform: uppercase; letter-spacing: .13em }
+dd { margin-top: 6px; min-width: 6ch; font-size: clamp(18px,2.4vw,25px) }
+#hits { color: #fe95d1 }
+#best { color: #6ff4ed }
+#board {
+  position: relative;
+  isolation: isolate;
+  border-radius: 18px;
+  overflow: hidden;
+  height: clamp(330px,min(47vw,57svh),504px);
+  border: 1px solid #8e55b9;
+  background: #160c2b;
+  box-shadow: 0 0 48px #7126af22;
+  user-select: none;
+  touch-action: manipulation;
+}
+canvas, #targets, #victory { position: absolute; inset: 0; width: 100%; height: 100% }
+#targets button {
+  position: absolute;
+  padding: 0;
+  background: transparent;
+  transform: translate(-50%, -50%);
+  border: 0;
+  min-width: 44px;
+  min-height: 44px;
+  border-radius: 50%;
+}
+.primary { color: #230732; background: linear-gradient(105deg,#ff9fd9,#c7a0ff); border: 0; padding: 0 25px; gap: 14px; box-shadow: 0 0 24px #d055fc22 }
+#victory:not([hidden]) {
+  display: flex; align-items: center; flex-direction: column; justify-content: center; gap: 22px;
+  background: #110722bf; backdrop-filter: blur(5px);
+}
+h2 { font-size: clamp(30px,6vw,59px); font-style: italic }
+#result { color: #81fff5; font-size: 14px }
+footer { margin-top: 20px }
+#help { font-size: 14px; line-height: 1.6; color: #d4bedf; max-width: 43ch }
+kbd { font: 12px var(--mono); border: 1px solid #56216788; padding: 3px 6px; border-radius: 5px }
+.sr { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); overflow: hidden }
+@media (max-width: 740px) {
+  main { width: 92%; padding: 10px 0 16px }
+  header, footer { flex-direction: column }
+  header { margin: 5px 0 14px; gap: 14px }
+  h1 { font-size: clamp(38px,10vw,54px) }
+  dl { width: 96%; justify-content: space-between; gap: 6px }
+  dl div:last-child { text-align: right }
+  dl div:nth-child(2) { text-align: center }
+  dt { font-size: 10px }
+  dd { margin-top: 3px }
+  #board { height: clamp(300px,53svh,520px) }
+  footer { margin-top: 14px; gap: 10px }
+  .controls { order: -1; width: 100% }
+  .controls button { min-height: 52px; flex: 1 }
+  #fire { flex: 2 }
+  #help { font-size: 13px; text-align: center }
+  kbd { display: none }
+}
+@media (max-height: 510px) and (orientation: landscape) {
+  main { width: 94%; padding: 4px 0; position: relative }
+  nav { position: absolute; top: 4px; right: 0; gap: 4px }
+  nav a { font-size: 0; gap: 0; width: 32px }
+  header, footer { flex-direction: row }
+  header { margin: 0 145px 5px 0; min-height: 48px }
+  h1 { font-size: 25px }
+  dl { width: auto; gap: 8px }
+  dt { font-size: 9px }
+  dd { font-size: 13px; margin-top: 2px }
+  #board { height: max(228px,calc(100svh - 118px)) }
+  footer { margin-top: 6px }
+  .controls { margin: auto; max-width: 340px }
+  .controls button { min-height: 44px }
+  #help { display: none }
+}
+@media (max-height: 510px) and (orientation: landscape) and (max-width: 570px) {
+  h1 { display: none }
+}

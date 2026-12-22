@@ -6,6 +6,8 @@ on:
     # Push events only cover this repository. Poll the whole account as well.
     - cron: "3-58/5 * * * *"
   workflow_dispatch:
+  # Publishing the game to gh-pages can also earn a contribution.
+  page_build:
   watch:
     types: [started]
   fork:
@@ -23,7 +25,12 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      - name: Allow GitHub to index new commits
+        if: github.event_name == 'push' || github.event_name == 'page_build'
+        run: sleep 15
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - name: Refresh the neon cards from GitHub
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -33,6 +40,7 @@ jobs:
       - name: Publish changed cards and README
         id: publish
         run: |
+          base=$(git rev-parse HEAD)
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -- assets/neon/*.svg signal-flight/calendar.json
@@ -45,7 +53,7 @@ jobs:
           if ! git diff --cached --quiet; then
             git commit -m "Display the latest profile cards in the README"
           fi
-          if [ "$(git rev-parse HEAD)" != "$GITHUB_SHA" ]; then
+          if [ "$(git rev-parse HEAD)" != "$base" ]; then
             git push origin HEAD:main
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi

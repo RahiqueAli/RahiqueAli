@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/skyline.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/73f29586d4e6de6d3978a719a42f281036533ad3/assets/neon/skyline.svg?v=98de7c02029e" alt="Rahique Ali · Neon Skyline"></a>
+  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/skyline.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/d1ab2e8d0f19d266150d3904a5882b5cdf6ea3d4/assets/neon/skyline.svg?v=9566fb2f8dc4" alt="Rahique Ali · Neon Skyline"></a>
 </p>
 
 <p align="center">
@@ -88,11 +88,11 @@ Register → Sign in → Load profile
 </p>
 
 <p align="center">
-  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/nightlife.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/73f29586d4e6de6d3978a719a42f281036533ad3/assets/neon/nightlife.svg?v=ef9947fedd0f" alt="My last 26 weeks of GitHub activity and contribution streaks"></a>
+  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/nightlife.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/d1ab2e8d0f19d266150d3904a5882b5cdf6ea3d4/assets/neon/nightlife.svg?v=e5714f227195" alt="My last 26 weeks of GitHub activity and contribution streaks"></a>
 </p>
 
 <p align="center">
-  <a href="https://rahiqueali.github.io/RahiqueAli/"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/73f29586d4e6de6d3978a719a42f281036533ad3/assets/neon/signal-flight.svg?v=8054e19f313f" alt="Play Signal Flight. Each glowing box represents one of my GitHub contributions. Tap a stack or aim with the arrows and fire with Space."></a>
+  <a href="https://rahiqueali.github.io/RahiqueAli/"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/d1ab2e8d0f19d266150d3904a5882b5cdf6ea3d4/assets/neon/signal-flight.svg?v=33261d9a036c" alt="Play Signal Flight. Each glowing box represents one of my GitHub contributions. Tap a stack or aim with the arrows and fire with Space."></a>
 </p>
 <p align="center">
   <a href="https://rahiqueali.github.io/RahiqueAli/"><strong>Play Signal Flight ↗</strong></a> ·
@@ -101,11 +101,11 @@ Register → Sign in → Load profile
 </p>
 
 <p align="center">
-  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/profile-signal.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/73f29586d4e6de6d3978a719a42f281036533ad3/assets/neon/profile-signal.svg?v=4a2941a462df" alt="My GitHub statistics and weekly contribution totals for the last year"></a>
+  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/profile-signal.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/d1ab2e8d0f19d266150d3904a5882b5cdf6ea3d4/assets/neon/profile-signal.svg?v=96e8292da31c" alt="My GitHub statistics and weekly contribution totals for the last year"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/snake.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/73f29586d4e6de6d3978a719a42f281036533ad3/assets/neon/snake.svg?v=15b2e1b7aa1d" alt="Contribution Snake"></a>
+  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/snake.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/d1ab2e8d0f19d266150d3904a5882b5cdf6ea3d4/assets/neon/snake.svg?v=8025f9545431" alt="Contribution Snake"></a>
 </p>
 
 <p align="center">

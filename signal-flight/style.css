@@ -47,6 +47,8 @@ dt, #result { font: 600 12px var(--mono); color: #c7addc; text-transform: upperc
 dd { margin-top: 6px; min-width: 6ch; font-size: clamp(18px,2.4vw,25px) }
 #hits { color: #fe95d1 }
 #best { color: #6ff4ed }
+.manifest { display:flex; justify-content:space-between; gap:6px; margin:0 3px 10px; color:#dfc5f9; font:clamp(11px,2vw,14px) var(--mono) }
+#wave { color:#ff98da }
 #board {
   position: relative;
   isolation: isolate;
@@ -66,9 +68,9 @@ canvas, #targets, #victory { position: absolute; inset: 0; width: 100%; height: 
   background: transparent;
   transform: translate(-50%, -50%);
   border: 0;
-  min-width: 44px;
-  min-height: 44px;
-  border-radius: 50%;
+  min-width: 0;
+  min-height: 0;
+  border-radius: 8px;
 }
 .primary { color: #230732; background: linear-gradient(105deg,#ff9fd9,#c7a0ff); border: 0; padding: 0 25px; gap: 14px; box-shadow: 0 0 24px #d055fc22 }
 #victory:not([hidden]) {

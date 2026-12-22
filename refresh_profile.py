@@ -4,11 +4,13 @@ from copy import deepcopy
 from datetime import date
 from hashlib import sha256
 from pathlib import Path
+import json
 import os
 import re
 import sys
 import xml.etree.ElementTree as ET
 
+import flight
 from generate_activity import github, write_activity
 
 
@@ -246,6 +248,11 @@ def render(user, snake_path):
                     "nightlife": encode(night), "billboards": encode(board)})
     if snake_path.exists():
         changes["snake"] = snake_card(snake_path)
+    level = flight.calendar_level(days)
+    preview = read_card("signal-flight")
+    flight.animate(preview, level)
+    changes["signal-flight"] = encode(preview)
+    flight.DATA.write_text(json.dumps(level, indent=2) + "\n", encoding="utf8")
     for svg in changes.values():
         ET.fromstring(svg)
     print(f"{user['login']}: {count} contributions, {first} through {last}")
@@ -278,6 +285,12 @@ def pin_images(commit):
     text, matches = re.subn(pattern, pin, readme.read_text(encoding="utf8"))
     if not matches:
         raise ValueError("No generated cards found in README.md")
+    # The game and the animation must use the same GitHub calendar snapshot.
+    game = "https://rahiqueali.github.io/RahiqueAli/"
+    snapshot = re.search(re.escape(RAW) + r"([0-9a-f]{40})/assets/neon/signal-flight\.svg", text)
+    if snapshot:
+        text = re.sub(re.escape(game) + r'(?:\?calendar=[0-9a-f]+)?"',
+                      f'{game}?calendar={snapshot[1]}"', text)
     readme.write_text(text, encoding="utf8")
 
 

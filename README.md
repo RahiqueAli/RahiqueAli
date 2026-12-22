@@ -80,7 +80,7 @@ Register → Sign in → Load profile
 </p>
 
 <p align="center">
-  <a href="https://rahiqueali.github.io/RahiqueAli/"><img width="100%" src="assets/neon/signal-flight.svg" alt="Play Signal Flight. Tap the glowing tiles or use the arrow keys and Space to clear all seven signals."></a>
+  <a href="https://rahiqueali.github.io/RahiqueAli/"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/main/assets/neon/signal-flight.svg?v=6621574ff43b" alt="Play Signal Flight. Each glowing box represents one of my GitHub contributions. Tap a stack or aim with the arrows and fire with Space."></a>
 </p>
 <p align="center">
   <a href="https://rahiqueali.github.io/RahiqueAli/"><strong>Play Signal Flight ↗</strong></a> ·

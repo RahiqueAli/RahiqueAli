@@ -252,17 +252,17 @@
       <rect x="433" y="97" width="13" height="13" rx="3" fill="#cf32c9" class="lit" />
       <rect x="433" y="113" width="13" height="13" rx="3" fill="#35204c" class="rm-tile" style="animation-delay:0.47s" />
       <rect x="433" y="129" width="13" height="13" rx="3" fill="#ff69b5" class="lit" />
-      <rect x="433" y="145" width="13" height="13" rx="3" fill="#35204c" class="rm-tile" style="animation-delay:0.30s" />
+      <rect x="433" y="145" width="13" height="13" rx="3" fill="#cf32c9" class="lit" />
       <rect x="433" y="161" width="13" height="13" rx="3" fill="#35204c" class="rm-tile" style="animation-delay:0.38s" />
       <rect x="433" y="177" width="13" height="13" rx="3" fill="#35204c" class="rm-tile" style="animation-delay:0.47s" />
       <rect x="433" y="193" width="13" height="13" rx="3" fill="#35204c" class="rm-tile" style="animation-delay:0.55s" />
     </g>
     <text x="516" y="96" font-size="13" fill="#d5b3ef" font-family="monospace">NIGHTS IN A ROW</text>
-    <text x="516" y="120" font-size="21" fill="#fff" font-family="sans-serif" font-weight="700" id="current">1 day</text>
+    <text x="516" y="120" font-size="21" fill="#fff" font-family="sans-serif" font-weight="700" id="current">2 days</text>
     <text x="516" y="150" font-size="13" fill="#d5b3ef" font-family="monospace">LONGEST RUN</text>
     <text x="516" y="174" font-size="21" fill="#fff" font-family="sans-serif" font-weight="700" id="longest">3 days</text>
     <text x="516" y="204" font-size="13" fill="#d5b3ef" font-family="monospace">LAST 12 MONTHS</text>
-    <text x="516" y="228" font-size="21" fill="#fff" font-family="sans-serif" font-weight="700" id="night-total">29</text>
+    <text x="516" y="228" font-size="21" fill="#fff" font-family="sans-serif" font-weight="700" id="night-total">32</text>
     <g transform="translate(586 10)">
       <g class="rm-luna">
         <path d="M111 4a17 17 0 1 0 15 27A16 16 0 0 1 111 4Z" fill="#ffdb94" />

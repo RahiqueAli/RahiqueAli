@@ -6,13 +6,14 @@ from hashlib import sha256
 from pathlib import Path
 import os
 import re
+import sys
 import xml.etree.ElementTree as ET
 
 from generate_activity import github, write_activity
 
 
 ASSETS = Path("assets/neon")
-RAW_MAIN = "https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/main/"
+RAW = "https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/"
 SVG = "{http://www.w3.org/2000/svg}"
 ET.register_namespace("", SVG[1:-1])
 ET.register_namespace("xlink", "http://www.w3.org/1999/xlink")
@@ -252,22 +253,38 @@ def render(user, snake_path):
 
 
 def update_files(changes):
-    readme = Path("README.md")
-    text = readme.read_text(encoding="utf8")
     for key, svg in changes.items():
         path = ASSETS / (key + ".svg")
         if path.read_text(encoding="utf8") != svg:
             path.write_text(svg, encoding="utf8")
-        # GitHub's /raw/ redirect strips query strings. Use the raw host
-        # directly so each changed image gets a fresh browser cache key.
+
+
+def pin_images(commit):
+    """Use immutable image paths. GitHub can cache /main/ across query strings."""
+    if not re.fullmatch(r"[0-9a-f]{40}", commit):
+        raise ValueError("Expected the full commit ID of the generated cards")
+
+    def pin(match):
+        ref, path, previous = match.groups()
+        svg = Path(path).read_text(encoding="utf8")
         version = sha256(svg.encode()).hexdigest()[:12]
-        src = f'src="{RAW_MAIN}{path.as_posix()}'
-        pattern = rf'src="(?:{re.escape(RAW_MAIN)})?{re.escape(path.as_posix())}(?:\?v=[0-9a-f]+)?"'
-        text = re.sub(pattern, f'{src}?v={version}"', text)
+        # Keep existing pins for unchanged cards so a refresh is idempotent.
+        if ref != "main" and previous == version:
+            return match[0]
+        return f'src="{RAW}{commit}/{path}?v={version}"'
+
+    readme = Path("README.md")
+    pattern = rf'src="{re.escape(RAW)}(main|[0-9a-f]{{40}})/(assets/neon/[\w-]+\.svg)\?v=([0-9a-f]+)"'
+    text, matches = re.subn(pattern, pin, readme.read_text(encoding="utf8"))
+    if not matches:
+        raise ValueError("No generated cards found in README.md")
     readme.write_text(text, encoding="utf8")
 
 
 if __name__ == "__main__":
+    if len(sys.argv) == 3 and sys.argv[1] == "--pin":
+        pin_images(sys.argv[2])
+        sys.exit(0)
     profile = fetch(os.environ["GITHUB_USER"])
     write_activity(profile["contributionsCollection"]["contributionCalendar"])
     update_files(render(profile, Path("dist/github-contribution-grid-snake-dark.svg")))

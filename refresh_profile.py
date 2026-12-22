@@ -12,6 +12,7 @@ from generate_activity import github, write_activity
 
 
 ASSETS = Path("assets/neon")
+RAW_MAIN = "https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/main/"
 SVG = "{http://www.w3.org/2000/svg}"
 ET.register_namespace("", SVG[1:-1])
 ET.register_namespace("xlink", "http://www.w3.org/1999/xlink")
@@ -257,10 +258,12 @@ def update_files(changes):
         path = ASSETS / (key + ".svg")
         if path.read_text(encoding="utf8") != svg:
             path.write_text(svg, encoding="utf8")
-        # Change image URLs only when their contents change, so caches refresh.
+        # GitHub's /raw/ redirect strips query strings. Use the raw host
+        # directly so each changed image gets a fresh browser cache key.
         version = sha256(svg.encode()).hexdigest()[:12]
-        src = f'src="{path.as_posix()}'
-        text = re.sub(re.escape(src) + r'(\?v=[0-9a-f]+)?"', f'{src}?v={version}"', text)
+        src = f'src="{RAW_MAIN}{path.as_posix()}'
+        pattern = rf'src="(?:{re.escape(RAW_MAIN)})?{re.escape(path.as_posix())}(?:\?v=[0-9a-f]+)?"'
+        text = re.sub(pattern, f'{src}?v={version}"', text)
     readme.write_text(text, encoding="utf8")
 
 

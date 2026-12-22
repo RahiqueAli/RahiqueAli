@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370" height="96" viewBox="0 0 370 96" role="img">
+  <title>LINKEDIN · Rahique Ali ↗</title>
+  <defs>
+    <linearGradient id="night" x2=".15" y2="1">
+      <stop stop-color="#110820"/>
+      <stop offset="1" stop-color="#230d37"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".78" cy=".23" r=".63">
+      <stop stop-color="#7535c5" stop-opacity=".63"/>
+      <stop offset="1" stop-color="#482494" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="line">
+      <stop stop-color="#d8b5ff" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#994dee" stop-opacity=".04"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#cfadff" opacity=".06"/>
+    </pattern>
+    <clipPath id="outline">
+      <rect x="3" y="3" width="364" height="90" rx="12"/>
+    </clipPath>
+  </defs>
+  <style>
+:root{--tube:#ff69b5;--tile:#321b48;--mono:Consolas,monospace}
+
+svg svg{color:#ff77c9;overflow:visible}.connections path {stroke-dasharray:1;animation:ra-merge 5s ease-in-out infinite}
+.connections circle {transform-box:fill-box;transform-origin:center;animation:ra-connect 5s ease-in-out infinite}
+.connections circle:nth-of-type(2) {animation-delay:.24s}
+.connections circle:nth-of-type(3) {animation-delay:.48s}
+@keyframes ra-connect {0%,13%,90%,100%{transform:scale(0)}34%,73%{transform:scale(1)}}
+.mail .flap {transform-origin:12px 6px;animation:ra-open 6s ease-in-out -1s infinite}
+.mail .letter {animation:ra-mail 6s ease-in-out -1s infinite}
+@keyframes ra-open {0%,15%,82%,100%{transform:scaleY(1)}30%,68%{transform:scaleY(-1)}}
+@keyframes ra-mail {0%,26%,68%,100%{opacity:0}32%,66%{opacity:1}40%,55%{transform:translateY(-9px)}}
+.merge {stroke-dasharray:1;animation:ra-merge 5.4s ease infinite}
+.branch .merge {animation-direction:reverse;animation-delay:-2s}
+@keyframes ra-merge {0%,100%{stroke-dashoffset:1}40%,80%{stroke-dashoffset:0}}
+
+
+.rm-trace{stroke-dasharray:14 106;animation:rm-flow 3.4s linear infinite;stroke-linecap:round}@keyframes rm-flow{from{stroke-dashoffset:14}to{stroke-dashoffset:-106}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.activity-dot,.letter,.rm-bit,.rm-meteor,.rm-trace,.rm-burst,.rm-warp,.rm-read,.rm-run{display:none}}</style>
+  <g clip-path="url(#outline)">
+    <rect x="0" y="0" width="370" height="96" rx="0" fill="url(#night)"/>
+    <rect x="0" y="0" width="370" height="96" rx="0" fill="url(#glow)"/>
+    <rect x="0" y="0" width="370" height="96" rx="0" fill="url(#grid)"/>
+    <g opacity=".48" fill="#eff">
+      <circle cx="174" cy="57" r="0.8"/>
+      <circle cx="63" cy="42" r="1"/>
+      <circle cx="245" cy="35" r="0.5"/>
+      <circle cx="173" cy="48" r="0.5"/>
+      <circle cx="203" cy="26" r="1"/>
+    </g>
+    <svg class="linkedin" viewBox="0 0 24 24" aria-hidden="true" x="22" y="28" width="36" height="36">
+      <rect x="1" y="1" width="22" height="22" rx="4" fill="currentColor"/>
+      <circle cx="6.7" cy="7" r="1.7" fill="#190827"/>
+      <path fill="#190827" d="M5.2 9.7h3V19h-3zm5.1 0h2.9V11c.7-1.1 1.7-1.6 3-1.6 2.6 0 3.5 1.7 3.5 4.4V19h-3v-5c0-1.4-.4-2-1.5-2s-1.9.7-1.9 2.2V19h-3z"/>
+      <g class="connections" stroke="#f09cff" stroke-width="1.3" fill="#f5c7ff">
+        <path d="M19 1 25-4M23 6H29M23 11 27 15" fill="none" pathLength="1"/>
+        <circle cx="25" cy="-4" r="1.3"/>
+        <circle cx="29" cy="6" r="1.3"/>
+        <circle cx="27" cy="15" r="1.3"/>
+      </g>
+    </svg>
+    <text x="82" y="38" font-size="14" fill="#fa98d1" font-family="monospace" letter-spacing="1.2">LINKEDIN</text>
+    <text x="82" y="66" font-size="19" fill="#fff" font-family="sans-serif">Rahique Ali ↗</text>
+    <g transform="translate(285 28)">
+      <path d="M2 20H18L32 6H58" stroke="#9753bd" fill="none"/>
+      <path d="M2 20H18L32 6H58" class="rm-trace" pathLength="100" stroke="#69f7ff" stroke-width="2" fill="none" style="animation-delay:-0.00s"/>
+      <path d="M2 20H18L32 34H58" stroke="#9753bd" fill="none"/>
+      <path d="M2 20H18L32 34H58" class="rm-trace" pathLength="100" stroke="#69f7ff" stroke-width="2" fill="none" style="animation-delay:-1.12s"/>
+      <path d="M18 20H48" stroke="#9753bd" fill="none"/>
+      <path d="M18 20H48" class="rm-trace" pathLength="100" stroke="#69f7ff" stroke-width="2" fill="none" style="animation-delay:-2.24s"/>
+      <circle cx="3" cy="20" r="3" fill="#ffa2de"/>
+      <circle cx="58" cy="6" r="3" fill="#ffa2de"/>
+      <circle cx="58" cy="34" r="3" fill="#ffa2de"/>
+      <circle cx="48" cy="20" r="3" fill="#ffa2de"/>
+    </g>
+  </g>
+  <rect x="3" y="3" width="364" height="90" rx="12" stroke="#8356b5" fill="none" opacity=".66"/>
+  <path d="M3 23V15Q3 3 15 3H27 M343 3H355Q367 3 367 15V23 M3 73V81Q3 93 15 93H27 M343 93H355Q367 93 367 81V73" stroke="#f7e3ff" fill="none" stroke-width="1.2"/>
+</svg>

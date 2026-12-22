@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="760" height="132" viewBox="0 0 760 132" role="img">
+  <title>Developer quote</title>
+  <defs>
+    <linearGradient id="night" x2=".15" y2="1">
+      <stop stop-color="#110820"/>
+      <stop offset="1" stop-color="#230d37"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".78" cy=".23" r=".63">
+      <stop stop-color="#7535c5" stop-opacity=".63"/>
+      <stop offset="1" stop-color="#482494" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="line">
+      <stop stop-color="#d8b5ff" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#994dee" stop-opacity=".04"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#cfadff" opacity=".06"/>
+    </pattern>
+    <clipPath id="outline">
+      <rect x="3" y="3" width="754" height="126" rx="12"/>
+    </clipPath>
+  </defs>
+  <style>
+:root{--tube:#ff69b5;--tile:#321b48;--mono:Consolas,monospace}
+
+
+
+
+.rm-ink{stroke-dasharray:100 110;animation:rm-ink 7s ease-in-out infinite}
+@keyframes rm-ink{0%{stroke-dashoffset:100}33%,78%{stroke-dashoffset:0}97%,100%{stroke-dashoffset:-110}}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.activity-dot,.letter,.rm-bit,.rm-meteor,.rm-trace,.rm-burst,.rm-warp,.rm-read,.rm-run{display:none}}</style>
+  <g clip-path="url(#outline)">
+    <rect x="0" y="0" width="760" height="132" rx="0" fill="url(#night)"/>
+    <rect x="0" y="0" width="760" height="132" rx="0" fill="url(#glow)"/>
+    <rect x="0" y="0" width="760" height="132" rx="0" fill="url(#grid)"/>
+    <g opacity=".48" fill="#eff">
+      <circle cx="297" cy="96" r="1"/>
+      <circle cx="99" cy="67" r="0.5"/>
+      <circle cx="377" cy="113" r="0.8"/>
+      <circle cx="41" cy="106" r="1"/>
+      <circle cx="163" cy="86" r="1"/>
+      <circle cx="151" cy="81" r="0.5"/>
+      <circle cx="61" cy="54" r="0.5"/>
+      <circle cx="398" cy="37" r="0.5"/>
+      <circle cx="181" cy="98" r="0.8"/>
+      <circle cx="534" cy="109" r="0.8"/>
+      <circle cx="567" cy="30" r="0.8"/>
+      <circle cx="375" cy="87" r="0.5"/>
+      <circle cx="660" cy="50" r="1"/>
+      <circle cx="482" cy="35" r="0.5"/>
+      <circle cx="570" cy="38" r="0.8"/>
+      <circle cx="165" cy="26" r="0.8"/>
+    </g>
+    <text x="380" y="54" font-size="27" fill="#ffe2fd" font-family="Georgia,serif" font-style="italic" text-anchor="middle">“Talk is cheap. Show me the code.”</text>
+    <text x="380" y="107" font-size="15" fill="#dfbaff" font-family="monospace" text-anchor="middle">Linus Torvalds</text>
+    <g transform="translate(160 62)">
+      <path class="rm-ink" d="M4 10C119 -2 325 0 437 6Q350 4 219 12" fill="none" stroke="#fc92d1" stroke-linecap="round" stroke-width="2" pathLength="100"/>
+    </g>
+  </g>
+  <rect x="3" y="3" width="754" height="126" rx="12" stroke="#8356b5" fill="none" opacity=".66"/>
+  <path d="M3 23V15Q3 3 15 3H27 M733 3H745Q757 3 757 15V23 M3 109V117Q3 129 15 129H27 M733 129H745Q757 129 757 117V109" stroke="#f7e3ff" fill="none" stroke-width="1.2"/>
+</svg>

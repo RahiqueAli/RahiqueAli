@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370" height="96" viewBox="0 0 370 96" role="img">
+  <title>EMAIL · rahiqueali1@gmail.com</title>
+  <defs>
+    <linearGradient id="night" x2=".15" y2="1">
+      <stop stop-color="#110820"/>
+      <stop offset="1" stop-color="#230d37"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".78" cy=".23" r=".63">
+      <stop stop-color="#7535c5" stop-opacity=".63"/>
+      <stop offset="1" stop-color="#482494" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="line">
+      <stop stop-color="#d8b5ff" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#994dee" stop-opacity=".04"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#cfadff" opacity=".06"/>
+    </pattern>
+    <clipPath id="outline">
+      <rect x="3" y="3" width="364" height="90" rx="12"/>
+    </clipPath>
+  </defs>
+  <style>
+:root{--tube:#ff69b5;--tile:#321b48;--mono:Consolas,monospace}
+
+svg svg{color:#ff77c9;overflow:visible}.connections path {stroke-dasharray:1;animation:ra-merge 5s ease-in-out infinite}
+.connections circle {transform-box:fill-box;transform-origin:center;animation:ra-connect 5s ease-in-out infinite}
+.connections circle:nth-of-type(2) {animation-delay:.24s}
+.connections circle:nth-of-type(3) {animation-delay:.48s}
+@keyframes ra-connect {0%,13%,90%,100%{transform:scale(0)}34%,73%{transform:scale(1)}}
+.mail .flap {transform-origin:12px 6px;animation:ra-open 6s ease-in-out -1s infinite}
+.mail .letter {animation:ra-mail 6s ease-in-out -1s infinite}
+@keyframes ra-open {0%,15%,82%,100%{transform:scaleY(1)}30%,68%{transform:scaleY(-1)}}
+@keyframes ra-mail {0%,26%,68%,100%{opacity:0}32%,66%{opacity:1}40%,55%{transform:translateY(-9px)}}
+.merge {stroke-dasharray:1;animation:ra-merge 5.4s ease infinite}
+.branch .merge {animation-direction:reverse;animation-delay:-2s}
+@keyframes ra-merge {0%,100%{stroke-dashoffset:1}40%,80%{stroke-dashoffset:0}}
+
+
+
+.rm-send{animation:rm-send 4s ease-in-out infinite}
+@keyframes rm-send{0%{transform:translate(-12px,11px);opacity:0}28%,65%{opacity:1;transform:translate(-2px,1px)}88%,100%{opacity:0;transform:translate(9px,-7px)}}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.activity-dot,.letter,.rm-bit,.rm-meteor,.rm-trace,.rm-burst,.rm-warp,.rm-read,.rm-run{display:none}}</style>
+  <g clip-path="url(#outline)">
+    <rect x="0" y="0" width="370" height="96" rx="0" fill="url(#night)"/>
+    <rect x="0" y="0" width="370" height="96" rx="0" fill="url(#glow)"/>
+    <rect x="0" y="0" width="370" height="96" rx="0" fill="url(#grid)"/>
+    <g opacity=".48" fill="#eff">
+      <circle cx="62" cy="31" r="0.5"/>
+      <circle cx="285" cy="43" r="0.5"/>
+      <circle cx="223" cy="39" r="0.8"/>
+      <circle cx="212" cy="33" r="0.8"/>
+      <circle cx="241" cy="60" r="0.8"/>
+    </g>
+    <svg class="mail" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" x="22" y="28" width="36" height="36">
+      <path class="flap" d="M2 6 12 13 22 6Z" fill="#522047"/>
+      <g class="letter">
+        <rect x="5" y="7" width="14" height="10" rx="1.5" fill="#ffe2f7" stroke="none"/>
+        <path d="M8 10H16M8 13H13" stroke="#8b3573" stroke-width="1.1"/>
+      </g>
+      <path d="M2 6 12 13 22 6V18Q22 20 20 20H4Q2 20 2 18Z" fill="#29102e"/>
+      <path d="M2 6H22"/>
+    </svg>
+    <text x="82" y="38" font-size="14" fill="#fa98d1" font-family="monospace" letter-spacing="1.2">EMAIL</text>
+    <text x="82" y="66" font-size="19" fill="#fff" font-family="sans-serif">rahiqueali1@gmail.com</text>
+    <g transform="translate(287 25)">
+      <path d="M1 31C25 31 40 1 18 6S16 45 53 13" fill="none" stroke="#f497da" stroke-dasharray="3 3"/>
+      <path class="rm-send" fill="#8ff7ff" d="M41 9 61 3 54 21 51 13Z"/>
+    </g>
+  </g>
+  <rect x="3" y="3" width="364" height="90" rx="12" stroke="#8356b5" fill="none" opacity=".66"/>
+  <path d="M3 23V15Q3 3 15 3H27 M343 3H355Q367 3 367 15V23 M3 73V81Q3 93 15 93H27 M343 93H355Q367 93 367 81V73" stroke="#f7e3ff" fill="none" stroke-width="1.2"/>
+</svg>

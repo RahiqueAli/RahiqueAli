@@ -1,0 +1,597 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="760" height="155" viewBox="0 0 760 155" role="img">
+  <title>Thanks for visiting!</title>
+  <defs>
+    <linearGradient id="night" x2=".15" y2="1">
+      <stop stop-color="#110820"/>
+      <stop offset="1" stop-color="#230d37"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".78" cy=".23" r=".63">
+      <stop stop-color="#7535c5" stop-opacity=".63"/>
+      <stop offset="1" stop-color="#482494" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="line">
+      <stop stop-color="#d8b5ff" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#994dee" stop-opacity=".04"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#cfadff" opacity=".06"/>
+    </pattern>
+    <clipPath id="outline">
+      <rect x="3" y="3" width="754" height="149" rx="12"/>
+    </clipPath>
+  </defs>
+  <style>
+:root{--tube:#ff69b5;--tile:#321b48;--mono:Consolas,monospace}
+
+.tower{animation:build 1.2s ease-out backwards}@keyframes build{from{transform:scaleY(.25)}to{transform:scaleY(1)}}.window{animation:twinkle 8s ease-in-out infinite}@keyframes twinkle{40%,75%{opacity:1}56%{opacity:.18}}.flyby{animation:flight 11s linear infinite}@keyframes flight{0%{transform:translate(-40px,60px)}50%{transform:translate(360px,-12px)}100%{transform:translate(830px,5px)}}
+
+
+.rm-burst{stroke-dasharray:22 110;animation:rm-burst 5.8s ease-out infinite;opacity:0}
+@keyframes rm-burst{0%{stroke-dashoffset:22;opacity:0}4%{opacity:1}17%{opacity:.8}28%,100%{stroke-dashoffset:-100;opacity:0}}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.activity-dot,.letter,.rm-bit,.rm-meteor,.rm-trace,.rm-burst,.rm-warp,.rm-read,.rm-run{display:none}}</style>
+  <g clip-path="url(#outline)">
+    <rect x="0" y="0" width="760" height="155" rx="0" fill="url(#night)"/>
+    <rect x="0" y="0" width="760" height="155" rx="0" fill="url(#glow)"/>
+    <rect x="0" y="0" width="760" height="155" rx="0" fill="url(#grid)"/>
+    <g opacity=".48" fill="#eff">
+      <circle cx="42" cy="127" r="0.8"/>
+      <circle cx="346" cy="117" r="0.8"/>
+      <circle cx="396" cy="114" r="1"/>
+      <circle cx="602" cy="98" r="1"/>
+      <circle cx="651" cy="79" r="0.5"/>
+      <circle cx="257" cy="81" r="0.5"/>
+      <circle cx="651" cy="125" r="0.8"/>
+      <circle cx="337" cy="36" r="0.8"/>
+      <circle cx="503" cy="103" r="0.8"/>
+      <circle cx="407" cy="78" r="0.5"/>
+      <circle cx="443" cy="113" r="0.5"/>
+      <circle cx="219" cy="92" r="0.8"/>
+      <circle cx="349" cy="137" r="1"/>
+      <circle cx="136" cy="15" r="0.8"/>
+      <circle cx="290" cy="31" r="1"/>
+      <circle cx="452" cy="38" r="1"/>
+      <circle cx="712" cy="57" r="0.5"/>
+      <circle cx="336" cy="103" r="0.5"/>
+      <circle cx="76" cy="100" r="0.8"/>
+    </g>
+    <g transform="translate(0 6)">
+      <g transform="scale(1 .82)">
+        <g transform="translate(11.0 177)">
+          <g class="tower" style="animation-delay:0.00s">
+            <rect x="0" y="-22" width="13.5" height="22" rx="0" fill="#100823" stroke="#ff6db1" stroke-opacity=".45"/>
+            <rect x="8" y="-16" width="2.5" height="3" rx="0" fill="#ff6db1" class="window" style="animation-delay:-6s"/>
+          </g>
+        </g>
+        <g transform="translate(25.2 177)">
+          <g class="tower" style="animation-delay:0.02s">
+            <rect x="0" y="-27" width="13.5" height="27" rx="0" fill="#100823" stroke="#29d0ed" stroke-opacity=".45"/>
+            <rect x="8" y="-21" width="2.5" height="3" rx="0" fill="#29d0ed" class="window" style="animation-delay:-7s"/>
+            <rect x="8" y="-12" width="2.5" height="3" rx="0" fill="#29d0ed" class="window" style="animation-delay:-0s"/>
+          </g>
+        </g>
+        <g transform="translate(39.4 177)">
+          <g class="tower" style="animation-delay:0.05s">
+            <rect x="0" y="-27" width="13.5" height="27" rx="0" fill="#100823" stroke="#bc69ff" stroke-opacity=".45"/>
+            <rect x="3" y="-12" width="2.5" height="3" rx="0" fill="#bc69ff" class="window" style="animation-delay:-1s"/>
+          </g>
+        </g>
+        <g transform="translate(53.6 177)">
+          <g class="tower" style="animation-delay:0.07s">
+            <rect x="0" y="-26" width="13.5" height="26" rx="0" fill="#100823" stroke="#ff6db1" stroke-opacity=".45"/>
+            <rect x="8" y="-20" width="2.5" height="3" rx="0" fill="#ff6db1" class="window" style="animation-delay:-1s"/>
+          </g>
+        </g>
+        <g transform="translate(67.8 177)">
+          <g class="tower" style="animation-delay:0.09s">
+            <rect x="0" y="-26" width="13.5" height="26" rx="0" fill="#100823" stroke="#29d0ed" stroke-opacity=".45"/>
+            <rect x="3" y="-20" width="2.5" height="3" rx="0" fill="#29d0ed" class="window" style="animation-delay:-2s"/>
+            <rect x="8" y="-11" width="2.5" height="3" rx="0" fill="#29d0ed" class="window" style="animation-delay:-3s"/>
+          </g>
+        </g>
+        <g transform="translate(82.0 177)">
+          <g class="tower" style="animation-delay:0.11s">
+            <rect x="0" y="-21" width="13.5" height="21" rx="0" fill="#100823" stroke="#bc69ff" stroke-opacity=".45"/>
+            <rect x="3" y="-15" width="2.5" height="3" rx="0" fill="#bc69ff" class="window" style="animation-delay:-3s"/>
+            <rect x="3" y="-6" width="2.5" height="3" rx="0" fill="#bc69ff" class="window" style="animation-delay:-4s"/>
+          </g>
+        </g>
+        <g transform="translate(96.2 177)">
+          <g class="tower" style="animation-delay:0.14s">
+            <rect x="0" y="-26" width="13.5" height="26" rx="0" fill="#100823" stroke="#ff6db1" stroke-opacity=".45"/>
+            <rect x="3" y="-11" width="2.5" height="3" rx="0" fill="#ff6db1" class="window" style="animation-delay:-5s"/>
+          </g>
+        </g>
+        <g transform="translate(110.4 177)">
+          <g class="tower" style="animation-delay:0.16s">
+            <rect x="0" y="-25" width="13.5" height="25" rx="0" fill="#100823" stroke="#29d0ed" stroke-opacity=".45"/>
+          </g>
+        </g>
+        <g transform="translate(124.6 177)">
+          <g class="tower" style="animation-delay:0.18s">
+            <rect x="0" y="-25" width="13.5" height="25" rx="0" fill="#100823" stroke="#bc69ff" stroke-opacity=".45"/>
+            <rect x="3" y="-19" width="2.5" height="3" rx="0" fill="#bc69ff" class="window" style="animation-delay:-6s"/>
+          </g>
+        </g>
+        <g transform="translate(138.8 177)">
+          <g class="tower" style="animation-delay:0.21s">
+            <rect x="0" y="-27" width="13.5" height="27" rx="0" fill="#100823" stroke="#ff6db1" stroke-opacity=".45"/>
+            <rect x="3" y="-12" width="2.5" height="3" rx="0" fill="#ff6db1" class="window" style="animation-delay:-0s"/>
+          </g>
+        </g>
+        <g transform="translate(153.0 177)">
+          <g class="tower" style="animation-delay:0.23s">
+            <rect x="0" y="-19" width="13.5" height="19" rx="0" fill="#100823" stroke="#29d0ed" stroke-opacity=".45"/>
+            <rect x="3" y="-13" width="2.5" height="3" rx="0" fill="#29d0ed" class="window" style="animation-delay:-0s"/>
+            <rect x="8" y="-4" width="2.5" height="3" rx="0" fill="#29d0ed" class="window" style="animation-delay:-1s"/>
+          </g>
+        </g>
+        <g transform="translate(167.2 177)">
+          <g class="tower" style="animation-delay:0.25s">
+            <rect x="0" y="-25" width="13.5" height="25" rx="0" fill="#100823" stroke="#bc69ff" stroke-opacity=".45"/>
+          </g>
+        </g>
+        <g transform="translate(181.4 177)">
+          <g class="tower" style="animation-delay:0.28s">
+            <rect x="0" y="-19" width="13.5" height="19" rx="0" fill="#100823" stroke="#ff6db1" stroke-opacity=".45"/>
+            <rect x="3" y="-13" width="2.5" height="3" rx="0" fill="#ff6db1" class="window" style="animation-delay:-2s"/>
+            <rect x="3" y="-4" width="2.5" height="3" rx="0" fill="#ff6db1" class="window" style="animation-delay:-3s"/>
+          </g>
+        </g>
+        <g transform="translate(195.6 177)">
+          <g class="tower" style="animation-delay:0.30s">
+            <rect x="0" y="-27" width="13.5" height="27" rx="0" fill="#100823" stroke="#29d0ed" stroke-opacity=".45"/>
+            <rect x="3" y="-21" width="2.5" height="3" rx="0" fill="#29d0ed" class="window" style="animation-delay:-3s"/>
+            <rect x="3" y="-12" width="2.5" height="3" rx="0" fill="#29d0ed" class="window" style="animation-delay:-4s"/>
+          </g>
+        </g>
+        <g transform="translate(209.8 177)">
+          <g class="tower" style="animation-delay:0.32s">
+            <rect x="0" y="-20" width="13.5" height="20" rx="0" fill="#100823" stroke="#bc69ff" stroke-opacity=".45"/>
+            <rect x="8" y="-14" width="2.5" height="3" rx="0" fill="#bc69ff" class="window" style="animation-delay:-4s"/>
+            <rect x="3" y="-5" width="2.5" height="3" rx="0" fill="#bc69ff" class="window" style="animation-delay:-5s"/>
+          </g>
+        </g>
+        <g transform="translate(224.0 177)">
+          <g class="tower" style="animation-delay:0.34s">
+            <rect x="0" y="-25" width="13.5" height="25" rx="0" fill="#100823" stroke="#ff6db1" stroke-opacity=".45"/>
+            <rect x="3" y="-19" width="2.5" height="3" rx="0" fill="#ff6db1" class="window" style="animation-delay:-5s"/>
+            <rect x="8" y="-10" width="2.5" height="3" rx="0" fill="#ff6db1" class="window" style="animation-delay:-6s"/>
+          </g>
+        </g>
+        <g transform="translate(238.2 177)">
+          <g class="tower" style="animation-delay:0.37s">
+            <rect x="0" y="-24" width="13.5" height="24" rx="0" fill="#100823" stroke="#29d0ed" stroke-opacity=".45"/>
+            <rect x="8" y="-18" width="2.5" height="3" rx="0" fill="#29d0ed" class="window" style="animation-delay:-6s"/>
+          </g>
+        </g>
+        <g transform="translate(252.4 177)">
+          <g class="tower" style="animation-delay:0.39s">
+            <rect x="0" y="-21" width="13.5" height="21" rx="0" fill="#100823" stroke="#bc69ff" stroke-opacity=".45"/>
+            <rect x="8" y="-15" width="2.5" height="3" rx="0" fill="#bc69ff" class="window" style="animation-delay:-7s"/>
+            <rect x="8" y="-6" width="2.5" height="3" rx="0" fill="#bc69ff" class="window" style="animation-delay:-0s"/>
+          </g>
+        </g>
+        <g transform="translate(266.6 177)">
+          <g class="tower" style="animation-delay:0.41s">
+            <rect x="0" y="-27" width="13.5" height="27" rx="0" fill="#100823" stroke="#ff6db1" stroke-opacity=".45"/>
+            <rect x="3" y="-21" width="2.5" height="3" rx="0" fill="#ff6db1" class="window" style="animation-delay:-0s"/>
+            <rect x="8" y="-12" width="2.5" height="3" rx="0" fill="#ff6db1" class="window" style="animation-delay:-1s"/>
+          </g>
+        </g>
+        <g transform="translate(280.8 177)">
+          <g class="tower" style="animation-delay:0.44s">
+            <rect x="0" y="-84" width="13.5" height="84" rx="0" fill="#100823" stroke="#29d0ed" stroke-opacity=".45"/>
+            <rect x="8" y="-78" width="2.5" height="3" rx="0" fill="#29d0ed" class="window" style="animation-delay:-1s"/>
+            <rect x="8" y="-69" width="2.5" height="3" rx="0" fill="#29d0ed" class="window" style="animation-delay:-2s"/>
+            <rect x="3" y="-60" width="2.5" height="3" rx="0" fill="#29d0ed" class="window" style="animation-delay:-3s"/>
+            <rect x="8" y="-51" width="2.5" height="3" rx="0" fill="#29d0ed" class="window" style="animation-delay:-4s"/>
+            <rect x="3" y="-24" width="2.5" height="3" rx="0" fill="#29d0ed" class="window" style="animation-delay:-7s"/>
+            <rect x="8" y="-15" width="2.5" height="3" rx="0" fill="#29d0ed" class="window" style="animation-delay:-0s"/>
+            <rect x="3" y="-6" width="2.5" height="3" rx="0" fill="#29d0ed" class="window" style="animation-delay:-1s"/>
+          </g>
+        </g>
+        <g transform="translate(295.0 177)">
+          <g class="tower" style="animation-delay:0.46s">
+            <rect x="0" y="-48" width="13.5" height="48" rx="0" fill="#100823" stroke="#bc69ff" stroke-opacity=".45"/>
+            <rect x="3" y="-42" width="2.5" height="3" rx="0" fill="#bc69ff" class="window" style="animation-delay:-2s"/>
+            <rect x="3" y="-15" width="2.5" height="3" rx="0" fill="#bc69ff" class="window" style="animation-delay:-5s"/>
+          </g>
+        </g>
+        <g transform="translate(309.2 177)">
+          <g class="tower" style="animation-delay:0.48s">
+            <rect x="0" y="-26" width="13.5" height="26" rx="0" fill="#100823" stroke="#ff6db1" stroke-opacity=".45"/>
+            <rect x="3" y="-20" width="2.5" height="3" rx="0" fill="#ff6db1" class="window" style="animation-delay:-3s"/>
+          </g>
+        </g>
+        <g transform="translate(323.4 177)">
+          <g class="tower" style="animation-delay:0.51s">
+            <rect x="0" y="-22" width="13.5" height="22" rx="0" fill="#100823" stroke="#29d0ed" stroke-opacity=".45"/>
+            <rect x="3" y="-16" width="2.5" height="3" rx="0" fill="#29d0ed" class="window" style="animation-delay:-4s"/>
+            <rect x="8" y="-7" width="2.5" height="3" rx="0" fill="#29d0ed" class="window" style="animation-delay:-5s"/>
+          </g>
+        </g>
+        <g transform="translate(337.6 177)">
+          <g class="tower" style="animation-delay:0.53s">
+            <rect x="0" y="-18" width="13.5" height="18" rx="0" fill="#100823" stroke="#bc69ff" stroke-opacity=".45"/>
+            <rect x="3" y="-12" width="2.5" height="3" rx="0" fill="#bc69ff" class="window" style="animation-delay:-5s"/>
+          </g>
+        </g>
+        <g transform="translate(351.8 177)">
+          <g class="tower" style="animation-delay:0.55s">
+            <rect x="0" y="-18" width="13.5" height="18" rx="0" fill="#100823" stroke="#ff6db1" stroke-opacity=".45"/>
+          </g>
+        </g>
+        <g transform="translate(366.0 177)">
+          <g class="tower" style="animation-delay:0.57s">
+            <rect x="0" y="-21" width="13.5" height="21" rx="0" fill="#100823" stroke="#29d0ed" stroke-opacity=".45"/>
+            <rect x="3" y="-15" width="2.5" height="3" rx="0" fill="#29d0ed" class="window" style="animation-delay:-7s"/>
+          </g>
+        </g>
+        <g transform="translate(380.2 177)">
+          <g class="tower" style="animation-delay:0.60s">
+            <rect x="0" y="-23" width="13.5" height="23" rx="0" fill="#100823" stroke="#bc69ff" stroke-opacity=".45"/>
+            <rect x="3" y="-17" width="2.5" height="3" rx="0" fill="#bc69ff" class="window" style="animation-delay:-0s"/>
+            <rect x="8" y="-8" width="2.5" height="3" rx="0" fill="#bc69ff" class="window" style="animation-delay:-1s"/>
+          </g>
+        </g>
+        <g transform="translate(394.4 177)">
+          <g class="tower" style="animation-delay:0.62s">
+            <rect x="0" y="-24" width="13.5" height="24" rx="0" fill="#100823" stroke="#ff6db1" stroke-opacity=".45"/>
+            <rect x="3" y="-18" width="2.5" height="3" rx="0" fill="#ff6db1" class="window" style="animation-delay:-1s"/>
+            <rect x="8" y="-9" width="2.5" height="3" rx="0" fill="#ff6db1" class="window" style="animation-delay:-2s"/>
+          </g>
+        </g>
+        <g transform="translate(408.6 177)">
+          <g class="tower" style="animation-delay:0.64s">
+            <rect x="0" y="-23" width="13.5" height="23" rx="0" fill="#100823" stroke="#29d0ed" stroke-opacity=".45"/>
+            <rect x="8" y="-8" width="2.5" height="3" rx="0" fill="#29d0ed" class="window" style="animation-delay:-3s"/>
+          </g>
+        </g>
+        <g transform="translate(422.8 177)">
+          <g class="tower" style="animation-delay:0.67s">
+            <rect x="0" y="-20" width="13.5" height="20" rx="0" fill="#100823" stroke="#bc69ff" stroke-opacity=".45"/>
+            <rect x="3" y="-14" width="2.5" height="3" rx="0" fill="#bc69ff" class="window" style="animation-delay:-3s"/>
+            <rect x="8" y="-5" width="2.5" height="3" rx="0" fill="#bc69ff" class="window" style="animation-delay:-4s"/>
+          </g>
+        </g>
+        <g transform="translate(437.0 177)">
+          <g class="tower" style="animation-delay:0.69s">
+            <rect x="0" y="-18" width="13.5" height="18" rx="0" fill="#100823" stroke="#ff6db1" stroke-opacity=".45"/>
+            <rect x="8" y="-12" width="2.5" height="3" rx="0" fill="#ff6db1" class="window" style="animation-delay:-4s"/>
+          </g>
+        </g>
+        <g transform="translate(451.2 177)">
+          <g class="tower" style="animation-delay:0.71s">
+            <rect x="0" y="-19" width="13.5" height="19" rx="0" fill="#100823" stroke="#29d0ed" stroke-opacity=".45"/>
+            <rect x="3" y="-13" width="2.5" height="3" rx="0" fill="#29d0ed" class="window" style="animation-delay:-5s"/>
+          </g>
+        </g>
+        <g transform="translate(465.4 177)">
+          <g class="tower" style="animation-delay:0.74s">
+            <rect x="0" y="-26" width="13.5" height="26" rx="0" fill="#100823" stroke="#bc69ff" stroke-opacity=".45"/>
+            <rect x="8" y="-20" width="2.5" height="3" rx="0" fill="#bc69ff" class="window" style="animation-delay:-6s"/>
+          </g>
+        </g>
+        <g transform="translate(479.6 177)">
+          <g class="tower" style="animation-delay:0.76s">
+            <rect x="0" y="-27" width="13.5" height="27" rx="0" fill="#100823" stroke="#ff6db1" stroke-opacity=".45"/>
+            <rect x="3" y="-21" width="2.5" height="3" rx="0" fill="#ff6db1" class="window" style="animation-delay:-7s"/>
+            <rect x="3" y="-12" width="2.5" height="3" rx="0" fill="#ff6db1" class="window" style="animation-delay:-0s"/>
+          </g>
+        </g>
+        <g transform="translate(493.8 177)">
+          <g class="tower" style="animation-delay:0.78s">
+            <rect x="0" y="-18" width="13.5" height="18" rx="0" fill="#100823" stroke="#29d0ed" stroke-opacity=".45"/>
+          </g>
+        </g>
+        <g transform="translate(508.0 177)">
+          <g class="tower" style="animation-delay:0.80s">
+            <rect x="0" y="-22" width="13.5" height="22" rx="0" fill="#100823" stroke="#bc69ff" stroke-opacity=".45"/>
+            <rect x="3" y="-16" width="2.5" height="3" rx="0" fill="#bc69ff" class="window" style="animation-delay:-1s"/>
+          </g>
+        </g>
+        <g transform="translate(522.2 177)">
+          <g class="tower" style="animation-delay:0.83s">
+            <rect x="0" y="-21" width="13.5" height="21" rx="0" fill="#100823" stroke="#ff6db1" stroke-opacity=".45"/>
+            <rect x="3" y="-15" width="2.5" height="3" rx="0" fill="#ff6db1" class="window" style="animation-delay:-2s"/>
+          </g>
+        </g>
+        <g transform="translate(536.4 177)">
+          <g class="tower" style="animation-delay:0.85s">
+            <rect x="0" y="-23" width="13.5" height="23" rx="0" fill="#100823" stroke="#29d0ed" stroke-opacity=".45"/>
+            <rect x="3" y="-17" width="2.5" height="3" rx="0" fill="#29d0ed" class="window" style="animation-delay:-3s"/>
+            <rect x="8" y="-8" width="2.5" height="3" rx="0" fill="#29d0ed" class="window" style="animation-delay:-4s"/>
+          </g>
+        </g>
+        <g transform="translate(550.6 177)">
+          <g class="tower" style="animation-delay:0.87s">
+            <rect x="0" y="-21" width="13.5" height="21" rx="0" fill="#100823" stroke="#bc69ff" stroke-opacity=".45"/>
+            <rect x="3" y="-15" width="2.5" height="3" rx="0" fill="#bc69ff" class="window" style="animation-delay:-4s"/>
+          </g>
+        </g>
+        <g transform="translate(564.8 177)">
+          <g class="tower" style="animation-delay:0.90s">
+            <rect x="0" y="-18" width="13.5" height="18" rx="0" fill="#100823" stroke="#ff6db1" stroke-opacity=".45"/>
+            <rect x="3" y="-12" width="2.5" height="3" rx="0" fill="#ff6db1" class="window" style="animation-delay:-5s"/>
+          </g>
+        </g>
+        <g transform="translate(579.0 177)">
+          <g class="tower" style="animation-delay:0.92s">
+            <rect x="0" y="-27" width="13.5" height="27" rx="0" fill="#100823" stroke="#29d0ed" stroke-opacity=".45"/>
+            <rect x="8" y="-12" width="2.5" height="3" rx="0" fill="#29d0ed" class="window" style="animation-delay:-7s"/>
+          </g>
+        </g>
+        <g transform="translate(593.2 177)">
+          <g class="tower" style="animation-delay:0.94s">
+            <rect x="0" y="-22" width="13.5" height="22" rx="0" fill="#100823" stroke="#bc69ff" stroke-opacity=".45"/>
+            <rect x="3" y="-7" width="2.5" height="3" rx="0" fill="#bc69ff" class="window" style="animation-delay:-0s"/>
+          </g>
+        </g>
+        <g transform="translate(607.4 177)">
+          <g class="tower" style="animation-delay:0.97s">
+            <rect x="0" y="-25" width="13.5" height="25" rx="0" fill="#100823" stroke="#ff6db1" stroke-opacity=".45"/>
+            <rect x="8" y="-19" width="2.5" height="3" rx="0" fill="#ff6db1" class="window" style="animation-delay:-0s"/>
+          </g>
+        </g>
+        <g transform="translate(621.6 177)">
+          <g class="tower" style="animation-delay:0.99s">
+            <rect x="0" y="-20" width="13.5" height="20" rx="0" fill="#100823" stroke="#29d0ed" stroke-opacity=".45"/>
+            <rect x="3" y="-14" width="2.5" height="3" rx="0" fill="#29d0ed" class="window" style="animation-delay:-1s"/>
+          </g>
+        </g>
+        <g transform="translate(635.8 177)">
+          <g class="tower" style="animation-delay:1.01s">
+            <rect x="0" y="-19" width="13.5" height="19" rx="0" fill="#100823" stroke="#bc69ff" stroke-opacity=".45"/>
+            <rect x="3" y="-13" width="2.5" height="3" rx="0" fill="#bc69ff" class="window" style="animation-delay:-2s"/>
+          </g>
+        </g>
+        <g transform="translate(650.0 177)">
+          <g class="tower" style="animation-delay:1.03s">
+            <rect x="0" y="-21" width="13.5" height="21" rx="0" fill="#100823" stroke="#ff6db1" stroke-opacity=".45"/>
+          </g>
+        </g>
+        <g transform="translate(664.2 177)">
+          <g class="tower" style="animation-delay:1.06s">
+            <rect x="0" y="-20" width="13.5" height="20" rx="0" fill="#100823" stroke="#29d0ed" stroke-opacity=".45"/>
+            <rect x="8" y="-14" width="2.5" height="3" rx="0" fill="#29d0ed" class="window" style="animation-delay:-4s"/>
+            <rect x="3" y="-5" width="2.5" height="3" rx="0" fill="#29d0ed" class="window" style="animation-delay:-5s"/>
+          </g>
+        </g>
+        <g transform="translate(678.4 177)">
+          <g class="tower" style="animation-delay:1.08s">
+            <rect x="0" y="-24" width="13.5" height="24" rx="0" fill="#100823" stroke="#bc69ff" stroke-opacity=".45"/>
+            <rect x="8" y="-18" width="2.5" height="3" rx="0" fill="#bc69ff" class="window" style="animation-delay:-5s"/>
+          </g>
+        </g>
+        <g transform="translate(692.6 177)">
+          <g class="tower" style="animation-delay:1.10s">
+            <rect x="0" y="-18" width="13.5" height="18" rx="0" fill="#100823" stroke="#ff6db1" stroke-opacity=".45"/>
+          </g>
+        </g>
+        <g transform="translate(706.8 177)">
+          <g class="tower" style="animation-delay:1.13s">
+            <rect x="0" y="-19" width="13.5" height="19" rx="0" fill="#100823" stroke="#29d0ed" stroke-opacity=".45"/>
+            <rect x="3" y="-13" width="2.5" height="3" rx="0" fill="#29d0ed" class="window" style="animation-delay:-7s"/>
+            <rect x="8" y="-4" width="2.5" height="3" rx="0" fill="#29d0ed" class="window" style="animation-delay:-0s"/>
+          </g>
+        </g>
+        <g transform="translate(721.0 177)">
+          <g class="tower" style="animation-delay:1.15s">
+            <rect x="0" y="-146" width="13.5" height="146" rx="0" fill="#100823" stroke="#bc69ff" stroke-opacity=".45"/>
+            <rect x="3" y="-140" width="2.5" height="3" rx="0" fill="#bc69ff" class="window" style="animation-delay:-0s"/>
+            <rect x="3" y="-122" width="2.5" height="3" rx="0" fill="#bc69ff" class="window" style="animation-delay:-2s"/>
+            <rect x="8" y="-113" width="2.5" height="3" rx="0" fill="#bc69ff" class="window" style="animation-delay:-3s"/>
+            <rect x="8" y="-104" width="2.5" height="3" rx="0" fill="#bc69ff" class="window" style="animation-delay:-4s"/>
+            <rect x="8" y="-95" width="2.5" height="3" rx="0" fill="#bc69ff" class="window" style="animation-delay:-5s"/>
+            <rect x="3" y="-86" width="2.5" height="3" rx="0" fill="#bc69ff" class="window" style="animation-delay:-6s"/>
+            <rect x="8" y="-77" width="2.5" height="3" rx="0" fill="#bc69ff" class="window" style="animation-delay:-7s"/>
+            <rect x="8" y="-59" width="2.5" height="3" rx="0" fill="#bc69ff" class="window" style="animation-delay:-1s"/>
+            <rect x="8" y="-50" width="2.5" height="3" rx="0" fill="#bc69ff" class="window" style="animation-delay:-2s"/>
+            <rect x="3" y="-41" width="2.5" height="3" rx="0" fill="#bc69ff" class="window" style="animation-delay:-3s"/>
+            <rect x="8" y="-32" width="2.5" height="3" rx="0" fill="#bc69ff" class="window" style="animation-delay:-4s"/>
+            <rect x="8" y="-14" width="2.5" height="3" rx="0" fill="#bc69ff" class="window" style="animation-delay:-6s"/>
+          </g>
+        </g>
+        <g transform="translate(735.2 177)">
+          <g class="tower" style="animation-delay:1.17s">
+            <rect x="0" y="-59" width="13.5" height="59" rx="0" fill="#100823" stroke="#ff6db1" stroke-opacity=".45"/>
+            <rect x="3" y="-53" width="2.5" height="3" rx="0" fill="#ff6db1" class="window" style="animation-delay:-1s"/>
+            <rect x="3" y="-44" width="2.5" height="3" rx="0" fill="#ff6db1" class="window" style="animation-delay:-2s"/>
+            <rect x="3" y="-26" width="2.5" height="3" rx="0" fill="#ff6db1" class="window" style="animation-delay:-4s"/>
+            <rect x="3" y="-17" width="2.5" height="3" rx="0" fill="#ff6db1" class="window" style="animation-delay:-5s"/>
+            <rect x="3" y="-8" width="2.5" height="3" rx="0" fill="#ff6db1" class="window" style="animation-delay:-6s"/>
+          </g>
+        </g>
+      </g>
+    </g>
+    <text x="380" y="74" font-size="32" fill="#ffedff" font-family="sans-serif" text-anchor="middle" font-weight="bold" style="filter:drop-shadow(0 0 5px #ff69b5)">Thanks for visiting!</text>
+    <g transform="translate(0 24)">
+      <svg class="flyby" viewBox="0 0 38 26" aria-hidden="true" x="0" y="0" width="32" height="24">
+        <path d="M1 7 36 2 13 15Z" fill="#ffd7f2"/>
+        <path d="M36 2 21 25 13 15Z" fill="#ca87ff"/>
+        <path d="M13 15 36 2 15 18 12 23Z" fill="#9254e1"/>
+      </svg>
+    </g>
+    <g transform="translate(0 0)">
+      <g transform="translate(111 56)">
+        <g transform="rotate(0.0)">
+          <path class="rm-burst" d="M0 -1V-33" stroke="#fd84e9" stroke-width="1.8" pathLength="100" stroke-linecap="round" style="animation-delay:-1.32s"/>
+        </g>
+        <g transform="rotate(25.7)">
+          <path class="rm-burst" d="M0 -1V-28" stroke="#fd84e9" stroke-width="1.8" pathLength="100" stroke-linecap="round" style="animation-delay:-1.32s"/>
+        </g>
+        <g transform="rotate(51.4)">
+          <path class="rm-burst" d="M0 -1V-42" stroke="#fd84e9" stroke-width="1.8" pathLength="100" stroke-linecap="round" style="animation-delay:-1.32s"/>
+        </g>
+        <g transform="rotate(77.1)">
+          <path class="rm-burst" d="M0 -1V-30" stroke="#fd84e9" stroke-width="1.8" pathLength="100" stroke-linecap="round" style="animation-delay:-1.32s"/>
+        </g>
+        <g transform="rotate(102.9)">
+          <path class="rm-burst" d="M0 -1V-33" stroke="#fd84e9" stroke-width="1.8" pathLength="100" stroke-linecap="round" style="animation-delay:-1.32s"/>
+        </g>
+        <g transform="rotate(128.6)">
+          <path class="rm-burst" d="M0 -1V-44" stroke="#fd84e9" stroke-width="1.8" pathLength="100" stroke-linecap="round" style="animation-delay:-1.32s"/>
+        </g>
+        <g transform="rotate(154.3)">
+          <path class="rm-burst" d="M0 -1V-25" stroke="#fd84e9" stroke-width="1.8" pathLength="100" stroke-linecap="round" style="animation-delay:-1.32s"/>
+        </g>
+        <g transform="rotate(180.0)">
+          <path class="rm-burst" d="M0 -1V-30" stroke="#fd84e9" stroke-width="1.8" pathLength="100" stroke-linecap="round" style="animation-delay:-1.32s"/>
+        </g>
+        <g transform="rotate(205.7)">
+          <path class="rm-burst" d="M0 -1V-43" stroke="#fd84e9" stroke-width="1.8" pathLength="100" stroke-linecap="round" style="animation-delay:-1.32s"/>
+        </g>
+        <g transform="rotate(231.4)">
+          <path class="rm-burst" d="M0 -1V-29" stroke="#fd84e9" stroke-width="1.8" pathLength="100" stroke-linecap="round" style="animation-delay:-1.32s"/>
+        </g>
+        <g transform="rotate(257.1)">
+          <path class="rm-burst" d="M0 -1V-38" stroke="#fd84e9" stroke-width="1.8" pathLength="100" stroke-linecap="round" style="animation-delay:-1.32s"/>
+        </g>
+        <g transform="rotate(282.9)">
+          <path class="rm-burst" d="M0 -1V-34" stroke="#fd84e9" stroke-width="1.8" pathLength="100" stroke-linecap="round" style="animation-delay:-1.32s"/>
+        </g>
+        <g transform="rotate(308.6)">
+          <path class="rm-burst" d="M0 -1V-41" stroke="#fd84e9" stroke-width="1.8" pathLength="100" stroke-linecap="round" style="animation-delay:-1.32s"/>
+        </g>
+        <g transform="rotate(334.3)">
+          <path class="rm-burst" d="M0 -1V-42" stroke="#fd84e9" stroke-width="1.8" pathLength="100" stroke-linecap="round" style="animation-delay:-1.32s"/>
+        </g>
+      </g>
+      <g transform="translate(659 66)">
+        <g transform="rotate(0.0)">
+          <path class="rm-burst" d="M0 -1V-38" stroke="#66ebff" stroke-width="1.8" pathLength="100" stroke-linecap="round" style="animation-delay:-3.55s"/>
+        </g>
+        <g transform="rotate(25.7)">
+          <path class="rm-burst" d="M0 -1V-45" stroke="#66ebff" stroke-width="1.8" pathLength="100" stroke-linecap="round" style="animation-delay:-3.55s"/>
+        </g>
+        <g transform="rotate(51.4)">
+          <path class="rm-burst" d="M0 -1V-35" stroke="#66ebff" stroke-width="1.8" pathLength="100" stroke-linecap="round" style="animation-delay:-3.55s"/>
+        </g>
+        <g transform="rotate(77.1)">
+          <path class="rm-burst" d="M0 -1V-35" stroke="#66ebff" stroke-width="1.8" pathLength="100" stroke-linecap="round" style="animation-delay:-3.55s"/>
+        </g>
+        <g transform="rotate(102.9)">
+          <path class="rm-burst" d="M0 -1V-29" stroke="#66ebff" stroke-width="1.8" pathLength="100" stroke-linecap="round" style="animation-delay:-3.55s"/>
+        </g>
+        <g transform="rotate(128.6)">
+          <path class="rm-burst" d="M0 -1V-25" stroke="#66ebff" stroke-width="1.8" pathLength="100" stroke-linecap="round" style="animation-delay:-3.55s"/>
+        </g>
+        <g transform="rotate(154.3)">
+          <path class="rm-burst" d="M0 -1V-42" stroke="#66ebff" stroke-width="1.8" pathLength="100" stroke-linecap="round" style="animation-delay:-3.55s"/>
+        </g>
+        <g transform="rotate(180.0)">
+          <path class="rm-burst" d="M0 -1V-38" stroke="#66ebff" stroke-width="1.8" pathLength="100" stroke-linecap="round" style="animation-delay:-3.55s"/>
+        </g>
+        <g transform="rotate(205.7)">
+          <path class="rm-burst" d="M0 -1V-28" stroke="#66ebff" stroke-width="1.8" pathLength="100" stroke-linecap="round" style="animation-delay:-3.55s"/>
+        </g>
+        <g transform="rotate(231.4)">
+          <path class="rm-burst" d="M0 -1V-43" stroke="#66ebff" stroke-width="1.8" pathLength="100" stroke-linecap="round" style="animation-delay:-3.55s"/>
+        </g>
+        <g transform="rotate(257.1)">
+          <path class="rm-burst" d="M0 -1V-44" stroke="#66ebff" stroke-width="1.8" pathLength="100" stroke-linecap="round" style="animation-delay:-3.55s"/>
+        </g>
+        <g transform="rotate(282.9)">
+          <path class="rm-burst" d="M0 -1V-33" stroke="#66ebff" stroke-width="1.8" pathLength="100" stroke-linecap="round" style="animation-delay:-3.55s"/>
+        </g>
+        <g transform="rotate(308.6)">
+          <path class="rm-burst" d="M0 -1V-27" stroke="#66ebff" stroke-width="1.8" pathLength="100" stroke-linecap="round" style="animation-delay:-3.55s"/>
+        </g>
+        <g transform="rotate(334.3)">
+          <path class="rm-burst" d="M0 -1V-44" stroke="#66ebff" stroke-width="1.8" pathLength="100" stroke-linecap="round" style="animation-delay:-3.55s"/>
+        </g>
+      </g>
+      <g transform="translate(183 41)">
+        <g transform="rotate(0.0)">
+          <path class="rm-burst" d="M0 -1V-44" stroke="#99afff" stroke-width="1.8" pathLength="100" stroke-linecap="round" style="animation-delay:-5.4s"/>
+        </g>
+        <g transform="rotate(25.7)">
+          <path class="rm-burst" d="M0 -1V-43" stroke="#99afff" stroke-width="1.8" pathLength="100" stroke-linecap="round" style="animation-delay:-5.4s"/>
+        </g>
+        <g transform="rotate(51.4)">
+          <path class="rm-burst" d="M0 -1V-26" stroke="#99afff" stroke-width="1.8" pathLength="100" stroke-linecap="round" style="animation-delay:-5.4s"/>
+        </g>
+        <g transform="rotate(77.1)">
+          <path class="rm-burst" d="M0 -1V-38" stroke="#99afff" stroke-width="1.8" pathLength="100" stroke-linecap="round" style="animation-delay:-5.4s"/>
+        </g>
+        <g transform="rotate(102.9)">
+          <path class="rm-burst" d="M0 -1V-27" stroke="#99afff" stroke-width="1.8" pathLength="100" stroke-linecap="round" style="animation-delay:-5.4s"/>
+        </g>
+        <g transform="rotate(128.6)">
+          <path class="rm-burst" d="M0 -1V-44" stroke="#99afff" stroke-width="1.8" pathLength="100" stroke-linecap="round" style="animation-delay:-5.4s"/>
+        </g>
+        <g transform="rotate(154.3)">
+          <path class="rm-burst" d="M0 -1V-32" stroke="#99afff" stroke-width="1.8" pathLength="100" stroke-linecap="round" style="animation-delay:-5.4s"/>
+        </g>
+        <g transform="rotate(180.0)">
+          <path class="rm-burst" d="M0 -1V-25" stroke="#99afff" stroke-width="1.8" pathLength="100" stroke-linecap="round" style="animation-delay:-5.4s"/>
+        </g>
+        <g transform="rotate(205.7)">
+          <path class="rm-burst" d="M0 -1V-45" stroke="#99afff" stroke-width="1.8" pathLength="100" stroke-linecap="round" style="animation-delay:-5.4s"/>
+        </g>
+        <g transform="rotate(231.4)">
+          <path class="rm-burst" d="M0 -1V-45" stroke="#99afff" stroke-width="1.8" pathLength="100" stroke-linecap="round" style="animation-delay:-5.4s"/>
+        </g>
+        <g transform="rotate(257.1)">
+          <path class="rm-burst" d="M0 -1V-33" stroke="#99afff" stroke-width="1.8" pathLength="100" stroke-linecap="round" style="animation-delay:-5.4s"/>
+        </g>
+        <g transform="rotate(282.9)">
+          <path class="rm-burst" d="M0 -1V-44" stroke="#99afff" stroke-width="1.8" pathLength="100" stroke-linecap="round" style="animation-delay:-5.4s"/>
+        </g>
+        <g transform="rotate(308.6)">
+          <path class="rm-burst" d="M0 -1V-31" stroke="#99afff" stroke-width="1.8" pathLength="100" stroke-linecap="round" style="animation-delay:-5.4s"/>
+        </g>
+        <g transform="rotate(334.3)">
+          <path class="rm-burst" d="M0 -1V-37" stroke="#99afff" stroke-width="1.8" pathLength="100" stroke-linecap="round" style="animation-delay:-5.4s"/>
+        </g>
+      </g>
+      <g transform="translate(565 39)">
+        <g transform="rotate(0.0)">
+          <path class="rm-burst" d="M0 -1V-41" stroke="#ffa1bb" stroke-width="1.8" pathLength="100" stroke-linecap="round" style="animation-delay:-0.3s"/>
+        </g>
+        <g transform="rotate(25.7)">
+          <path class="rm-burst" d="M0 -1V-43" stroke="#ffa1bb" stroke-width="1.8" pathLength="100" stroke-linecap="round" style="animation-delay:-0.3s"/>
+        </g>
+        <g transform="rotate(51.4)">
+          <path class="rm-burst" d="M0 -1V-44" stroke="#ffa1bb" stroke-width="1.8" pathLength="100" stroke-linecap="round" style="animation-delay:-0.3s"/>
+        </g>
+        <g transform="rotate(77.1)">
+          <path class="rm-burst" d="M0 -1V-42" stroke="#ffa1bb" stroke-width="1.8" pathLength="100" stroke-linecap="round" style="animation-delay:-0.3s"/>
+        </g>
+        <g transform="rotate(102.9)">
+          <path class="rm-burst" d="M0 -1V-38" stroke="#ffa1bb" stroke-width="1.8" pathLength="100" stroke-linecap="round" style="animation-delay:-0.3s"/>
+        </g>
+        <g transform="rotate(128.6)">
+          <path class="rm-burst" d="M0 -1V-41" stroke="#ffa1bb" stroke-width="1.8" pathLength="100" stroke-linecap="round" style="animation-delay:-0.3s"/>
+        </g>
+        <g transform="rotate(154.3)">
+          <path class="rm-burst" d="M0 -1V-28" stroke="#ffa1bb" stroke-width="1.8" pathLength="100" stroke-linecap="round" style="animation-delay:-0.3s"/>
+        </g>
+        <g transform="rotate(180.0)">
+          <path class="rm-burst" d="M0 -1V-26" stroke="#ffa1bb" stroke-width="1.8" pathLength="100" stroke-linecap="round" style="animation-delay:-0.3s"/>
+        </g>
+        <g transform="rotate(205.7)">
+          <path class="rm-burst" d="M0 -1V-35" stroke="#ffa1bb" stroke-width="1.8" pathLength="100" stroke-linecap="round" style="animation-delay:-0.3s"/>
+        </g>
+        <g transform="rotate(231.4)">
+          <path class="rm-burst" d="M0 -1V-38" stroke="#ffa1bb" stroke-width="1.8" pathLength="100" stroke-linecap="round" style="animation-delay:-0.3s"/>
+        </g>
+        <g transform="rotate(257.1)">
+          <path class="rm-burst" d="M0 -1V-39" stroke="#ffa1bb" stroke-width="1.8" pathLength="100" stroke-linecap="round" style="animation-delay:-0.3s"/>
+        </g>
+        <g transform="rotate(282.9)">
+          <path class="rm-burst" d="M0 -1V-41" stroke="#ffa1bb" stroke-width="1.8" pathLength="100" stroke-linecap="round" style="animation-delay:-0.3s"/>
+        </g>
+        <g transform="rotate(308.6)">
+          <path class="rm-burst" d="M0 -1V-45" stroke="#ffa1bb" stroke-width="1.8" pathLength="100" stroke-linecap="round" style="animation-delay:-0.3s"/>
+        </g>
+        <g transform="rotate(334.3)">
+          <path class="rm-burst" d="M0 -1V-33" stroke="#ffa1bb" stroke-width="1.8" pathLength="100" stroke-linecap="round" style="animation-delay:-0.3s"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <rect x="3" y="3" width="754" height="149" rx="12" stroke="#8356b5" fill="none" opacity=".66"/>
+  <path d="M3 23V15Q3 3 15 3H27 M733 3H745Q757 3 757 15V23 M3 132V140Q3 152 15 152H27 M733 152H745Q757 152 757 140V132" stroke="#f7e3ff" fill="none" stroke-width="1.2"/>
+</svg>

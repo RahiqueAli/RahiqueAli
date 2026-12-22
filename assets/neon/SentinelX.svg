@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="256" viewBox="0 0 840 256">
+<title>SentinelX — Replay 13 events and trace eight alerts back to a single security incident.</title>
+<defs>
+  <linearGradient id="base" x2="0.4" y2="1">
+    <stop stop-color="#100620"/><stop offset="0.66" stop-color="#200936"/><stop offset="1" stop-color="#120620"/>
+  </linearGradient>
+  <radialGradient id="aura" cx=".80" cy=".27" r=".47">
+    <stop stop-color="#7330bb" stop-opacity=".51"/><stop offset="1" stop-color="#7330bb" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<style>.art text {font:12px Consolas,monospace;fill:#f0dcff}
+.bids rect {transform-box:fill-box;transform-origin:bottom;animation:ra-first 6.5s ease-in-out infinite}
+.bids rect:nth-child(2) {animation-name:ra-second}
+.bids rect:nth-child(3) {animation-name:ra-third}
+.bids rect:nth-child(4) {animation-name:ra-fourth}
+@keyframes ra-first {0%,100%{transform:scaleY(.25)}11%,83%{transform:scaleY(1)}}
+@keyframes ra-second {0%,12%,100%{transform:scaleY(.15)}24%,83%{transform:scaleY(1)}}
+@keyframes ra-third {0%,25%,100%{transform:scaleY(.11)}37%,83%{transform:scaleY(1)}}
+@keyframes ra-fourth {0%,38%,100%{transform:scaleY(.075)}51%,83%{transform:scaleY(1)}}
+.bid-points circle:nth-child(2) {--offer:.85s}
+.bid-points circle:nth-child(3) {--offer:1.7s}
+.bid-points circle:nth-child(4) {--offer:2.55s}
+.bid-trace {stroke-dasharray:100;animation:ra-bid-line 6.5s linear infinite}
+@keyframes ra-bid-line {
+  0%,11%{stroke-dashoffset:100;opacity:1}
+  51%,76%{stroke-dashoffset:0;opacity:1}
+  83%,100%{stroke-dashoffset:0;opacity:0}
+}
+.bid-points circle {animation:ra-offer 6.5s ease var(--offer,0s) infinite backwards}
+@keyframes ra-offer {
+  0%,10%,40%,100%{opacity:0}
+  12%,23%{opacity:1;filter:drop-shadow(0 0 4px #ffcbee)}
+}
+.sweep {animation:ra-radar 5s linear infinite}
+@keyframes ra-radar {to{transform:rotate(360deg)}}
+.radar circle:nth-child(1) {--ping:-4.32s}
+.radar circle:nth-child(2) {--ping:-2.78s}
+.radar circle:nth-child(3) {--ping:-1.07s}
+.blips circle {animation:ra-ping 5s ease-out var(--ping) infinite}
+.echoes circle {transform-box:fill-box;transform-origin:center;animation:ra-echo 5s ease-out var(--ping) infinite}
+@keyframes ra-echo {0%{opacity:.95;transform:scale(.6)}29%,100%{opacity:0;transform:scale(3.2)}}
+@keyframes ra-ping {
+  0%,100% {opacity:.36}
+  3%,10% {opacity:1;filter:drop-shadow(0 0 5px #ff9bea)}
+  55% {opacity:.4}
+}
+.passage {
+  offset-path:path("M20 104C41 30 82 114 113 71S179 90 207 25");
+  filter:drop-shadow(0 0 5px #ffc5ff);
+  animation:ra-travel 4.8s linear infinite;
+}
+.route-light {stroke-dasharray:12 112;animation:ra-trace 4.8s linear infinite}
+@keyframes ra-travel {0%,8%{offset-distance:0}43%,53%{offset-distance:49%}86%,100%{offset-distance:100%}}
+@keyframes ra-trace {0%,8%{stroke-dashoffset:12}43%,53%{stroke-dashoffset:-37}86%,100%{stroke-dashoffset:-88}}
+.sources circle {
+  transform-box:fill-box;transform-origin:center;
+  animation:ra-source 4.8s ease-in-out infinite;
+}
+.sources circle:nth-child(2) {animation-delay:-2.78s}
+.sources circle:nth-child(3) {animation-delay:-.72s}
+@keyframes ra-source {
+  0%,22%,100%{transform:scale(1)}
+  8%{transform:scale(1.45);fill:#e379ef;filter:drop-shadow(0 0 4px #d781ff)}
+}
+.auth text {font:600 14px Consolas,monospace}
+.step rect {fill:#160826;stroke:#7e4eaa}
+.step circle {fill:#38164f;stroke:#be84e7}
+.step path {fill:none;stroke:#ffb7ed;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.step {--wait:0s}
+.step:nth-of-type(2) {--wait:1.25s}
+.step:nth-of-type(3) {--wait:2.5s}
+.request-path {stroke-dasharray:100;animation:ra-request 6s linear infinite}
+@keyframes ra-request {0%,12%{stroke-dashoffset:100}34%,38%{stroke-dashoffset:50}56%,90%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+.step path {stroke-dasharray:14;animation:ra-check 6s ease infinite}
+.step:nth-of-type(2) path {animation-name:ra-login}
+.step:nth-of-type(3) path {animation-name:ra-profile}
+.step rect {animation:ra-auth 6s ease var(--wait) infinite backwards}
+@keyframes ra-check {0%,5%,100%{stroke-dashoffset:14}13%,88%{stroke-dashoffset:0}}
+@keyframes ra-login {0%,26%,100%{stroke-dashoffset:14}34%,88%{stroke-dashoffset:0}}
+@keyframes ra-profile {0%,47%,100%{stroke-dashoffset:14}55%,88%{stroke-dashoffset:0}}
+@keyframes ra-auth {0%,29%,100%{stroke:#7e4eaa;fill:#160826}8%,17%{stroke:#ff8ace;fill:#441d66}}
+
+.rim{fill:none;stroke:#ffd0ef;stroke-width:1.6;stroke-dasharray:8 92;stroke-linecap:round;animation:rim 11s linear infinite}
+@keyframes rim{to{stroke-dashoffset:-100}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.rim{display:none}.passage{offset-distance:50%}}
+</style>
+<rect x="2" y="2" width="836" height="252" rx="19" fill="url(#base)" stroke="#762569" stroke-width="2"/>
+<rect x="2" y="2" width="836" height="252" rx="19" fill="url(#aura)"/>
+<rect class="rim" x="2" y="2" width="836" height="252" rx="19" pathLength="100" style="animation-delay:-2.4s"/>
+<text x="34" y="40" font-family="monospace" font-weight="bold" letter-spacing="1.6" font-size="14" fill="#ff78bb">SECURITY · ANALYTICS</text>
+<text x="33" y="92" font-family="Georgia,serif" font-size="45" fill="#fff4ff">SentinelX</text>
+<path d="M789 43l17-17m-16 0h16v16" fill="none" stroke="#f5c4fa" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<g font-family="Arial,sans-serif" font-size="18" fill="#eadcf1"><text x="34" y="126">Replay 13 events and trace eight alerts back to</text><text x="34" y="149">a single security incident.</text></g>
+<g font-family="monospace"><rect x="34" y="196" width="147.20000000000002" height="29" rx="14" fill="#281338" stroke="#683679"/><text x="46" y="215" font-size="14" fill="#ecd9ff">JavaScript 86%</text><rect x="189.20000000000002" y="196" width="68.0" height="29" rx="14" fill="#281338" stroke="#683679"/><text x="201.20000000000002" y="215" font-size="14" fill="#ecd9ff">React</text><rect x="265.20000000000005" y="196" width="76.80000000000001" height="29" rx="14" fill="#281338" stroke="#683679"/><text x="277.20000000000005" y="215" font-size="14" fill="#ecd9ff">Python</text></g>
+<svg x="513" y="44" width="278" height="176" class="art radar" viewBox="0 0 228 144" aria-hidden="true">
+        <defs>
+          <linearGradient id="radar-beam" x1="0" y1="0" x2="1" y2="0">
+            <stop stop-color="#a767ff" stop-opacity="0"/><stop offset="1" stop-color="#cf8dff" stop-opacity=".8"/>
+          </linearGradient>
+        </defs>
+        <g transform="translate(114 72)">
+          <g fill="none" stroke="#cfa4ff" stroke-width=".9">
+            <circle r="64" opacity=".35"/><circle r="43" opacity=".24"/><circle r="22" opacity=".27"/>
+            <path d="M-69 0H69M0 -69V69" opacity=".18" stroke-dasharray="3 4"/>
+            <circle r="68" stroke-dasharray="1 7" opacity=".35"/>
+          </g>
+          <g class="sweep">
+            <path d="M0 0 -58 -27A64 64 0 0 1 0 -64Z" fill="url(#radar-beam)"/>
+            <path d="M0 0V-64" stroke="#f7deff" stroke-width="1.3"/>
+          </g>
+          <circle r="2.6" fill="#ffdbfa"/>
+          <g class="echoes" fill="none" stroke="#ffa3d9">
+            <circle cx="33" cy="-29" r="5"/><circle cx="10" cy="27" r="5"/><circle cx="-47" cy="-11" r="5"/>
+          </g>
+          <g class="blips" fill="#ffbdef">
+            <circle cx="33" cy="-29" r="3.6"/><circle cx="10" cy="27" r="3.2"/><circle cx="-47" cy="-11" r="3.4"/>
+          </g>
+        </g>
+      </svg>
+</svg>

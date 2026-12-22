@@ -1,138 +1,109 @@
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:115e59,100:0284c7&height=210&text=Rahique%20Ali&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-stack%20development%20%7C%20Security%20analytics%20%7C%20Mobile%20apps&descAlignY=59&descSize=17" alt="Rahique Ali • Full-stack development, security analytics and mobile apps">
+  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/skyline.svg"><img width="100%" src="assets/neon/skyline.svg" alt="Rahique Ali · Neon Skyline"></a>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=1200&color=38BDF8&center=true&vCenter=true&width=650&lines=Connecting+security+alerts+with+SentinelX;Building+live+auctions+with+Flutter;Writing+APIs+with+TypeScript" alt="I build security dashboards, live auctions and TypeScript APIs.">
+  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/about.svg"><img width="100%" src="assets/neon/about.svg" alt="I’m Rahique Ali, a B.Tech CSE student at the Institute of Engineering and Management. I work on full-stack development for web and mobile."></a>
+</p>
+
+## What I’m working on
+
+<p align="center">
+  <a href="https://github.com/RahiqueAli/bidlive-app"><img width="100%" src="assets/neon/bidlive-app.svg" alt="BidLive — Follow the leading price, place a bid, or set a maximum and let auto-bidding take over."></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/RahiqueAli"><img src="https://img.shields.io/badge/GitHub-RahiqueAli-181717?style=for-the-badge&logo=github" alt="GitHub @RahiqueAli"></a>
-  <a href="https://github.com/RahiqueAli?tab=followers"><img src="https://img.shields.io/github/followers/RahiqueAli?label=Followers&style=for-the-badge&color=0f766e" alt="GitHub followers"></a>
+  <a href="https://github.com/RahiqueAli/SentinelX"><img width="100%" src="assets/neon/SentinelX.svg" alt="SentinelX — Replay 13 events and trace eight alerts back to a single security incident."></a>
 </p>
 
-## 👋 About me
+<p align="center">
+  <a href="https://github.com/RahiqueAli/NeuralOS"><img width="100%" src="assets/neon/NeuralOS.svg" alt="NeuralOS — Ask about a syllabus or exam notice and see the exact passage behind the answer."></a>
+</p>
 
-I'm Rahique. I build web and mobile apps that help people follow events as they happen. In **SentinelX**, an analyst can trace a suspicious login through a series of related alerts. In **BidLive**, bidders can watch the price change as the clock runs down.
+<p align="center">
+  <a href="https://github.com/RahiqueAli/bidlive-api"><img width="100%" src="assets/neon/bidlive-api.svg" alt="BidLive API — Trace registration, sign-in, and authenticated profile requests through Express."></a>
+</p>
 
-I work across the stack, from training an anomaly detection model in Python to writing Firebase functions and building Flutter screens.
+<details>
+<summary>Project walkthroughs and source files</summary>
 
-### ⚡ Areas I explore
-
-Live auctions and mobile interfaces · Event-driven backends · Security analytics · Data visualization
-
-## 🚧 What I’m working on
-
-| Project | A path through the code |
-| --- | --- |
-| [NeuralOS](https://github.com/RahiqueAli/NeuralOS) | Trace a syllabus question from document retrieval to a cited answer. |
-| [BidLive](https://github.com/RahiqueAli/bidlive-app) | Follow a bid from the Flutter screen to a Firestore update, then watch the leading price change. |
-| [BidLive API](https://github.com/RahiqueAli/bidlive-api) | Trace registration, login, and authenticated profile requests through Express. |
-| [SentinelX](https://github.com/RahiqueAli/SentinelX) | Replay an incident and see which events belong in the same investigation. |
-
-## 🚀 Featured projects
-
-### [NeuralOS](https://github.com/RahiqueAli/NeuralOS)
-
-![NeuralOS Rewind comparing two versions of the Atlas launch notes](https://raw.githubusercontent.com/RahiqueAli/NeuralOS/main/preview.png)
-
-I built NeuralOS so students can ask questions about a syllabus or exam notice and see the passage behind the answer. Its Windows desktop app also supports saved chats and web lookup.
-
-The [College retrieval code](https://github.com/RahiqueAli/NeuralOS/blob/main/college.py) combines keyword and vector search. I use a [50-question evaluation](https://github.com/RahiqueAli/NeuralOS/blob/main/evaluate_college.py) to check answer accuracy, unsupported answers, and response time.
-
-**Built with** Python · React · Tauri · MiniLM
-
-### 🔨 [BidLive](https://github.com/RahiqueAli/bidlive-app)
+### How BidLive handles an auction
 
 In the [Flutter app](https://github.com/RahiqueAli/bidlive-app/tree/HEAD/bidlive), bidders can follow the leading price, place a bid, or set a maximum and let auto-bidding take over.
 
-- **Auction timing** — [Firebase Cloud Functions](https://github.com/RahiqueAli/bidlive-app/blob/HEAD/bidlive/functions/src/index.ts) start and close auctions on schedule and send reminders before bidding ends.
-- **Administration** — A separate [web console](https://github.com/RahiqueAli/bidlive-app/tree/HEAD/bidlive_admin) lets admins manage listings, user roles, and wallet balances.
-
-[![BidLive admin console sign-in screen](assets/bidlive-admin.png)](https://github.com/RahiqueAli/bidlive-app/tree/HEAD/bidlive_admin)
+[Firebase Cloud Functions](https://github.com/RahiqueAli/bidlive-app/blob/HEAD/bidlive/functions/src/index.ts) start and close auctions on schedule and send reminders before bidding ends. A separate [web console](https://github.com/RahiqueAli/bidlive-app/tree/HEAD/bidlive_admin) lets admins manage listings, user roles, and wallet balances.
 
 **Built with** Flutter · Dart · Firebase Auth · Firestore · TypeScript · JavaScript
 
-### ⚙️ [BidLive API](https://github.com/RahiqueAli/bidlive-api)
+### Investigating an incident in SentinelX
 
-A separate authentication API for BidLive. Its [Express routes](https://github.com/RahiqueAli/bidlive-api/blob/HEAD/src/routes/auth.ts) handle registration, login, and fetching the signed-in user profile. Auction events run through Firebase Cloud Functions in the app repository.
+In this security monitoring lab, you can replay an incident, compare detection rules with statistical outliers, and document how you resolved the case.
 
-**Built with** TypeScript · Express · PostgreSQL · Drizzle ORM
+In the [browser demo](https://rahiqueali.github.io/SentinelX/), open **Cases → Replay 13 events**. Follow the trail from failed sign-ins to a permission change and an unusual transfer.
 
-[Explore the server code](https://github.com/RahiqueAli/bidlive-api/tree/HEAD/src)
+13 events → 8 alerts → 1 case
 
----
-
-### 🛡️ [SentinelX](https://github.com/RahiqueAli/SentinelX)
-
-A security monitoring lab where you can replay an incident, compare detection rules with statistical outliers, and document how you resolved the case.
-
-[![SentinelX dashboard overview](https://raw.githubusercontent.com/RahiqueAli/SentinelX/HEAD/overview.png)](https://rahiqueali.github.io/SentinelX/)
-
-**Try the replay** in the [browser demo](https://rahiqueali.github.io/SentinelX/). Open **Cases → Replay 13 events** and follow the trail from failed sign-ins to a permission change and an unusual transfer.
-
-```text
-13 events  →  8 alerts  →  1 case
-```
-
-My [Python training script](https://github.com/RahiqueAli/SentinelX/blob/HEAD/ml/train.py) uses **Isolation Forest** from scikit-learn to flag unusual activity for review alongside rule-based alerts.
+My [Python training script](https://github.com/RahiqueAli/SentinelX/blob/HEAD/ml/train.py) uses scikit-learn’s Isolation Forest to flag unusual activity for review alongside rule-based alerts.
 
 **Built with** Python · scikit-learn · React · Node.js · Express · Socket.IO · Recharts · PostgreSQL
 
----
+### How NeuralOS finds a source
 
-## 🛠️ Tech stack
+I built NeuralOS so students can ask questions about a syllabus or exam notice and see the passage behind the answer. The Windows app also supports saved chats and web lookup.
 
-**Languages**
+The [retrieval code](https://github.com/RahiqueAli/NeuralOS/blob/main/college.py) combines keyword and vector search. I use a [50-question evaluation](https://github.com/RahiqueAli/NeuralOS/blob/main/evaluate_college.py) to check answer accuracy, unsupported answers, and response time.
 
-![JavaScript, TypeScript, Dart and Python](https://skillicons.dev/icons?i=js,ts,dart,py)
+**Built with** Python · React · Tauri · MiniLM
 
-**Web and mobile**
+### Signing in with the BidLive API
 
-![React, Flutter, Node.js and Express](https://skillicons.dev/icons?i=react,flutter,nodejs,express)
+BidLive uses a separate authentication API. Its [Express routes](https://github.com/RahiqueAli/bidlive-api/blob/HEAD/src/routes/auth.ts) handle registration, login, and fetching the signed-in user’s profile. Auction events run through Firebase Cloud Functions in the app repository.
 
-**Data and machine learning**
+Register → Sign in → Load profile
 
-![Python and scikit-learn](https://skillicons.dev/icons?i=python,sklearn)
+[Explore the server code ↗](https://github.com/RahiqueAli/bidlive-api/tree/HEAD/src)
 
-**Databases and tools**
+**Built with** TypeScript · Express · PostgreSQL · Drizzle ORM
 
-![PostgreSQL, Firebase, Docker and GitHub](https://skillicons.dev/icons?i=postgres,firebase,docker,github)
-
-## 📚 Learning through my projects
-
-<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&color=3FB950&center=true&vCenter=true&width=620&lines=Event-driven+auctions+with+Firestore;Anomaly+detection+with+Isolation+Forest;Authentication+with+Express+and+PostgreSQL" alt="Firestore event handling, anomaly detection, and API authentication"></p>
-
-## 📊 GitHub statistics
+</details>
 
 <p align="center">
-  <img width="53%" src="https://github-stats-extended.vercel.app/api?username=RahiqueAli&show_icons=true&theme=github_dark&hide_border=true" alt="Rahique Ali's GitHub statistics">
-  <img width="42%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=RahiqueAli&layout=compact&theme=github_dark&hide_border=true" alt="Most used repository languages">
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=RahiqueAli&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak">
+  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/toolkit.svg"><img width="100%" src="assets/neon/toolkit.svg" alt="My tech stack includes Dart, Flutter, JavaScript, TypeScript, React, Node.js, Express, Python, scikit-learn, PostgreSQL, Firebase, Docker and GitHub."></a>
 </p>
 
-## 📈 Contribution activity
-
-![Weekly GitHub contribution totals](https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/output/contribution-activity.svg?v=2)
-
-## 🐍 Contribution Snake
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/output/github-contribution-grid-snake-dark.svg?v=2">
-  <img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/output/github-contribution-grid-snake.svg?v=2" alt="Animated snake tracing Rahique Ali’s GitHub contributions">
-</picture>
-
-## 💭 Developer quote
-
-> “Talk is cheap. Show me the code.” — Linus Torvalds
-
-## 🤝 Connect with me
-
-Have a question about the replay or an idea for BidLive? Open an issue on [SentinelX](https://github.com/RahiqueAli/SentinelX/issues) or [BidLive](https://github.com/RahiqueAli/bidlive-app/issues).
+<p align="center">
+  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/billboards.svg"><img width="100%" src="assets/neon/billboards.svg" alt="Top languages by code volume · Dart 32%, JavaScript 30%, Python 14%, TypeScript 12% and CSS 7%."></a>
+</p>
 
 <p align="center">
-  <a href="https://github.com/RahiqueAli?tab=repositories">Browse all my repositories →</a>
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0284c7,50:115e59,100:0d1117&height=110&section=footer&text=Thanks%20for%20visiting!&fontSize=20&fontColor=ffffff&fontAlignY=70" alt="Thanks for visiting!">
+  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/nightlife.svg"><img width="100%" src="assets/neon/nightlife.svg" alt="Activity over 26 weeks · longest streak of 3 days"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/signal-flight.svg"><img width="100%" src="assets/neon/signal-flight.svg" alt="Signal flight over the contribution grid"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/profile-signal.svg"><img width="100%" src="assets/neon/profile-signal.svg" alt="GitHub on December 22, 2026 · 22 contributions, 5 repositories and 2 followers."></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/snake.svg"><img width="100%" src="assets/neon/snake.svg" alt="Contribution Snake"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/quote.svg"><img width="100%" src="assets/neon/quote.svg" alt="“Talk is cheap. Show me the code.” — Linus Torvalds"></a>
+</p>
+
+## Connect with me
+
+<p align="center">
+  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/linkedin.svg"><img src="assets/neon/linkedin.svg" width="48%" alt="Rahique Ali on LinkedIn"></a>
+  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/mail.svg"><img src="assets/neon/mail.svg" width="48%" alt="Email rahiqueali1@gmail.com"></a>
+</p>
+
+[LinkedIn](https://www.linkedin.com/in/rahique-ali-78104a290/) · [rahiqueali1@gmail.com](mailto:rahiqueali1@gmail.com) · [GitHub](https://github.com/RahiqueAli) · [Browse my repositories](https://github.com/RahiqueAli?tab=repositories)
+
+<p align="center">
+  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/farewell.svg"><img width="100%" src="assets/neon/farewell.svg" alt="Thanks for visiting!"></a>
 </p>

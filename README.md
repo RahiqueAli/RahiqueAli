@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/skyline.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/d1ab2e8d0f19d266150d3904a5882b5cdf6ea3d4/assets/neon/skyline.svg?v=9566fb2f8dc4" alt="Rahique Ali · Neon Skyline"></a>
+  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/skyline.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/282f5c557704486a15332b3285bfd8c1a7201944/assets/neon/skyline.svg?v=c5ceb8a2c14a" alt="Rahique Ali · Neon Skyline"></a>
 </p>
 
 <p align="center">
@@ -84,7 +84,7 @@ Register → Sign in → Load profile
 </p>
 
 <p align="center">
-  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/billboards.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/71874c835d3022b3688a0c4ca1d52133946466bd/assets/neon/billboards.svg?v=bda149646513" alt="Top languages by code volume across my public repositories"></a>
+  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/billboards.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/282f5c557704486a15332b3285bfd8c1a7201944/assets/neon/billboards.svg?v=cecf5697a82b" alt="Top languages by code volume across my public repositories"></a>
 </p>
 
 <p align="center">

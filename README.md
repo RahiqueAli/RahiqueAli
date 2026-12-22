@@ -1,27 +1,27 @@
 <p align="center">
-  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/skyline.svg"><img width="100%" src="assets/neon/skyline.svg" alt="Rahique Ali · Neon Skyline"></a>
+  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/skyline.svg"><img width="100%" src="assets/neon/skyline.svg?v=28321fede68f" alt="Rahique Ali · Neon Skyline"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/about.svg"><img width="100%" src="assets/neon/about.svg" alt="I’m Rahique Ali, a B.Tech CSE student at the Institute of Engineering and Management. I work on full-stack development for web and mobile."></a>
+  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/about.svg"><img width="100%" src="assets/neon/about.svg?v=3b431168357a" alt="I’m Rahique Ali, a B.Tech CSE student at the Institute of Engineering and Management. I work on full-stack development for web and mobile."></a>
 </p>
 
 ## What I’m working on
 
 <p align="center">
-  <a href="https://github.com/RahiqueAli/bidlive-app"><img width="100%" src="assets/neon/bidlive-app.svg" alt="BidLive — Follow the leading price, place a bid, or set a maximum and let auto-bidding take over."></a>
+  <a href="https://github.com/RahiqueAli/bidlive-app"><img width="100%" src="assets/neon/bidlive-app.svg?v=79377f50875b" alt="BidLive — Follow the leading price, place a bid, or set a maximum and let auto-bidding take over."></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/RahiqueAli/SentinelX"><img width="100%" src="assets/neon/SentinelX.svg" alt="SentinelX — Replay 13 events and trace eight alerts back to a single security incident."></a>
+  <a href="https://github.com/RahiqueAli/SentinelX"><img width="100%" src="assets/neon/SentinelX.svg?v=9ee7bad3034e" alt="SentinelX — Replay 13 events and trace eight alerts back to a single security incident."></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/RahiqueAli/NeuralOS"><img width="100%" src="assets/neon/NeuralOS.svg" alt="NeuralOS — Ask about a syllabus or exam notice and see the exact passage behind the answer."></a>
+  <a href="https://github.com/RahiqueAli/NeuralOS"><img width="100%" src="assets/neon/NeuralOS.svg?v=13de5423b45c" alt="NeuralOS — Ask about a syllabus or exam notice and see the exact passage behind the answer."></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/RahiqueAli/bidlive-api"><img width="100%" src="assets/neon/bidlive-api.svg" alt="BidLive API — Trace registration, sign-in, and authenticated profile requests through Express."></a>
+  <a href="https://github.com/RahiqueAli/bidlive-api"><img width="100%" src="assets/neon/bidlive-api.svg?v=fd4103a6d8be" alt="BidLive API — Trace registration, sign-in, and authenticated profile requests through Express."></a>
 </p>
 
 <details>
@@ -72,11 +72,11 @@ Register → Sign in → Load profile
 </p>
 
 <p align="center">
-  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/billboards.svg"><img width="100%" src="assets/neon/billboards.svg" alt="Top languages by code volume across my public repositories"></a>
+  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/billboards.svg"><img width="100%" src="assets/neon/billboards.svg?v=bda149646513" alt="Top languages by code volume across my public repositories"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/nightlife.svg"><img width="100%" src="assets/neon/nightlife.svg" alt="My last 26 weeks of GitHub activity and contribution streaks"></a>
+  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/nightlife.svg"><img width="100%" src="assets/neon/nightlife.svg?v=df9950ec88f2" alt="My last 26 weeks of GitHub activity and contribution streaks"></a>
 </p>
 
 <p align="center">
@@ -89,11 +89,11 @@ Register → Sign in → Load profile
 </p>
 
 <p align="center">
-  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/profile-signal.svg"><img width="100%" src="assets/neon/profile-signal.svg" alt="My GitHub statistics and weekly contribution totals for the last year"></a>
+  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/profile-signal.svg"><img width="100%" src="assets/neon/profile-signal.svg?v=9a2b2de6ef49" alt="My GitHub statistics and weekly contribution totals for the last year"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/snake.svg"><img width="100%" src="assets/neon/snake.svg" alt="Contribution Snake"></a>
+  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/snake.svg"><img width="100%" src="assets/neon/snake.svg?v=bd24ac60fc12" alt="Contribution Snake"></a>
 </p>
 
 <p align="center">

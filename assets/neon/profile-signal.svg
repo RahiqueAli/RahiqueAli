@@ -43,7 +43,7 @@ svg svg {overflow:visible;fill:none;stroke:currentColor;stroke-width:1.8;stroke-
 .issue .pulse {transform-origin:14px 14px;animation:ra-issue 3.2s ease-out infinite}
 @keyframes ra-issue {0%{transform:scale(.4);opacity:.95}85%,100%{transform:scale(2.5);opacity:0}}
 .activity-dot {
-  offset-path:path("M0.0 102.0 L14.2 102.0 L28.3 102.0 L42.5 102.0 L56.6 102.0 L70.8 102.0 L84.9 102.0 L99.1 102.0 L113.2 102.0 L127.4 102.0 L141.5 102.0 L155.7 102.0 L169.8 102.0 L184.0 102.0 L198.2 102.0 L212.3 102.0 L226.5 102.0 L240.6 102.0 L254.8 102.0 L268.9 102.0 L283.1 66.6 L297.2 87.8 L311.4 102.0 L325.5 102.0 L339.7 102.0 L353.8 102.0 L368.0 102.0 L382.2 102.0 L396.3 102.0 L410.5 102.0 L424.6 102.0 L438.8 102.0 L452.9 102.0 L467.1 102.0 L481.2 102.0 L495.4 102.0 L509.5 102.0 L523.7 102.0 L537.8 102.0 L552.0 102.0 L566.2 102.0 L580.3 102.0 L594.5 102.0 L608.6 102.0 L622.8 102.0 L636.9 102.0 L651.1 102.0 L665.2 102.0 L679.4 102.0 L693.5 102.0 L707.7 102.0 L721.8 17.1 L736.0 10.0");
+  offset-path:path("M0.0 102.0 L14.2 102.0 L28.3 102.0 L42.5 102.0 L56.6 102.0 L70.8 102.0 L84.9 102.0 L99.1 102.0 L113.2 102.0 L127.4 102.0 L141.5 102.0 L155.7 102.0 L169.8 102.0 L184.0 102.0 L198.2 102.0 L212.3 102.0 L226.5 102.0 L240.6 102.0 L254.8 102.0 L268.9 102.0 L283.1 71.3 L297.2 89.7 L311.4 102.0 L325.5 102.0 L339.7 102.0 L353.8 102.0 L368.0 102.0 L382.2 102.0 L396.3 102.0 L410.5 102.0 L424.6 102.0 L438.8 102.0 L452.9 102.0 L467.1 102.0 L481.2 102.0 L495.4 102.0 L509.5 102.0 L523.7 102.0 L537.8 102.0 L552.0 102.0 L566.2 102.0 L580.3 102.0 L594.5 102.0 L608.6 102.0 L622.8 102.0 L636.9 102.0 L651.1 102.0 L665.2 102.0 L679.4 102.0 L693.5 102.0 L707.7 102.0 L721.8 28.4 L736.0 10.0");
   filter:drop-shadow(0 0 5px var(--tube));animation:ra-weekly 10s linear infinite;
 }
 @keyframes ra-weekly {0%{offset-distance:0;opacity:0}5%,92%{opacity:1}100%{offset-distance:100%;opacity:0}}
@@ -135,7 +135,7 @@ svg svg {overflow:visible;fill:none;stroke:currentColor;stroke-width:1.8;stroke-
     </svg>
     <rect x="208" y="86" width="166" height="94" rx="11" fill="#170b2b" stroke="#744284" class="rm-stat" style="animation-delay:-7.22s" />
     <text x="220" y="107" font-size="13" fill="#e4cfff" font-family="monospace">Contributions</text>
-    <text x="220" y="162" font-size="28" fill="#fff" font-family="sans-serif" font-weight="bold" id="contributions">32</text>
+    <text x="220" y="162" font-size="28" fill="#fff" font-family="sans-serif" font-weight="bold" id="contributions">34</text>
     <svg class="squares" viewBox="0 0 28 28" aria-hidden="true" x="327" y="136" width="29" height="29">
       <rect x="4" y="4" width="8" height="8" rx="2" />
       <rect x="16" y="4" width="8" height="8" rx="2" />
@@ -164,7 +164,7 @@ svg svg {overflow:visible;fill:none;stroke:currentColor;stroke-width:1.8;stroke-
     </svg>
     <rect x="32" y="191" width="166" height="94" rx="11" fill="#170b2b" stroke="#744284" class="rm-stat" style="animation-delay:-4.88s" />
     <text x="44" y="212" font-size="13" fill="#e4cfff" font-family="monospace">Commits · 12 mo</text>
-    <text x="44" y="267" font-size="28" fill="#fff" font-family="sans-serif" font-weight="bold" id="commits">26</text>
+    <text x="44" y="267" font-size="28" fill="#fff" font-family="sans-serif" font-weight="bold" id="commits">28</text>
     <svg class="commit" viewBox="0 0 28 28" aria-hidden="true" x="151" y="241" width="29" height="29">
       <path d="M1 14H27" />
       <circle cx="14" cy="14" r="5.5" fill="#281632" />
@@ -198,8 +198,8 @@ svg svg {overflow:visible;fill:none;stroke:currentColor;stroke-width:1.8;stroke-
       <circle cx="14" cy="22" r="3" />
     </svg>
     <text x="32" y="326" font-size="17" fill="#fff" font-family="sans-serif">Weekly contributions</text>
-    <text x="728" y="326" font-size="15" fill="#ecceff" font-family="monospace" id="weekly-total" text-anchor="end">32 total</text>
-    <svg viewBox="0 0 736 113" role="img" aria-label="Weekly contributions from 2025-12-24 to 2026-12-23, 32 total" x="32" y="346" width="696" height="107" id="weekly">
+    <text x="728" y="326" font-size="15" fill="#ecceff" font-family="monospace" id="weekly-total" text-anchor="end">34 total</text>
+    <svg viewBox="0 0 736 113" role="img" aria-label="Weekly contributions from 2025-12-24 to 2026-12-23, 34 total" x="32" y="346" width="696" height="107" id="weekly">
       <defs>
         <linearGradient id="ra-activity" x2="0" y2="1">
           <stop stop-color="#ff69b5" stop-opacity=".56" />
@@ -207,12 +207,12 @@ svg svg {overflow:visible;fill:none;stroke:currentColor;stroke-width:1.8;stroke-
         </linearGradient>
       </defs>
       <path d="M0 10H736M0 56H736M0 102H736" stroke="#603260" stroke-dasharray="4 6" />
-      <path d="M0.0 102.0 L14.2 102.0 L28.3 102.0 L42.5 102.0 L56.6 102.0 L70.8 102.0 L84.9 102.0 L99.1 102.0 L113.2 102.0 L127.4 102.0 L141.5 102.0 L155.7 102.0 L169.8 102.0 L184.0 102.0 L198.2 102.0 L212.3 102.0 L226.5 102.0 L240.6 102.0 L254.8 102.0 L268.9 102.0 L283.1 66.6 L297.2 87.8 L311.4 102.0 L325.5 102.0 L339.7 102.0 L353.8 102.0 L368.0 102.0 L382.2 102.0 L396.3 102.0 L410.5 102.0 L424.6 102.0 L438.8 102.0 L452.9 102.0 L467.1 102.0 L481.2 102.0 L495.4 102.0 L509.5 102.0 L523.7 102.0 L537.8 102.0 L552.0 102.0 L566.2 102.0 L580.3 102.0 L594.5 102.0 L608.6 102.0 L622.8 102.0 L636.9 102.0 L651.1 102.0 L665.2 102.0 L679.4 102.0 L693.5 102.0 L707.7 102.0 L721.8 17.1 L736.0 10.0 L736 102 H0 Z" fill="url(#ra-activity)" id="area" />
-      <path d="M0.0 102.0 L14.2 102.0 L28.3 102.0 L42.5 102.0 L56.6 102.0 L70.8 102.0 L84.9 102.0 L99.1 102.0 L113.2 102.0 L127.4 102.0 L141.5 102.0 L155.7 102.0 L169.8 102.0 L184.0 102.0 L198.2 102.0 L212.3 102.0 L226.5 102.0 L240.6 102.0 L254.8 102.0 L268.9 102.0 L283.1 66.6 L297.2 87.8 L311.4 102.0 L325.5 102.0 L339.7 102.0 L353.8 102.0 L368.0 102.0 L382.2 102.0 L396.3 102.0 L410.5 102.0 L424.6 102.0 L438.8 102.0 L452.9 102.0 L467.1 102.0 L481.2 102.0 L495.4 102.0 L509.5 102.0 L523.7 102.0 L537.8 102.0 L552.0 102.0 L566.2 102.0 L580.3 102.0 L594.5 102.0 L608.6 102.0 L622.8 102.0 L636.9 102.0 L651.1 102.0 L665.2 102.0 L679.4 102.0 L693.5 102.0 L707.7 102.0 L721.8 17.1 L736.0 10.0" fill="none" stroke="var(--tube)" stroke-width="2" stroke-linejoin="round" vector-effect="non-scaling-stroke" id="curve" />
+      <path d="M0.0 102.0 L14.2 102.0 L28.3 102.0 L42.5 102.0 L56.6 102.0 L70.8 102.0 L84.9 102.0 L99.1 102.0 L113.2 102.0 L127.4 102.0 L141.5 102.0 L155.7 102.0 L169.8 102.0 L184.0 102.0 L198.2 102.0 L212.3 102.0 L226.5 102.0 L240.6 102.0 L254.8 102.0 L268.9 102.0 L283.1 71.3 L297.2 89.7 L311.4 102.0 L325.5 102.0 L339.7 102.0 L353.8 102.0 L368.0 102.0 L382.2 102.0 L396.3 102.0 L410.5 102.0 L424.6 102.0 L438.8 102.0 L452.9 102.0 L467.1 102.0 L481.2 102.0 L495.4 102.0 L509.5 102.0 L523.7 102.0 L537.8 102.0 L552.0 102.0 L566.2 102.0 L580.3 102.0 L594.5 102.0 L608.6 102.0 L622.8 102.0 L636.9 102.0 L651.1 102.0 L665.2 102.0 L679.4 102.0 L693.5 102.0 L707.7 102.0 L721.8 28.4 L736.0 10.0 L736 102 H0 Z" fill="url(#ra-activity)" id="area" />
+      <path d="M0.0 102.0 L14.2 102.0 L28.3 102.0 L42.5 102.0 L56.6 102.0 L70.8 102.0 L84.9 102.0 L99.1 102.0 L113.2 102.0 L127.4 102.0 L141.5 102.0 L155.7 102.0 L169.8 102.0 L184.0 102.0 L198.2 102.0 L212.3 102.0 L226.5 102.0 L240.6 102.0 L254.8 102.0 L268.9 102.0 L283.1 71.3 L297.2 89.7 L311.4 102.0 L325.5 102.0 L339.7 102.0 L353.8 102.0 L368.0 102.0 L382.2 102.0 L396.3 102.0 L410.5 102.0 L424.6 102.0 L438.8 102.0 L452.9 102.0 L467.1 102.0 L481.2 102.0 L495.4 102.0 L509.5 102.0 L523.7 102.0 L537.8 102.0 L552.0 102.0 L566.2 102.0 L580.3 102.0 L594.5 102.0 L608.6 102.0 L622.8 102.0 L636.9 102.0 L651.1 102.0 L665.2 102.0 L679.4 102.0 L693.5 102.0 L707.7 102.0 L721.8 28.4 L736.0 10.0" fill="none" stroke="var(--tube)" stroke-width="2" stroke-linejoin="round" vector-effect="non-scaling-stroke" id="curve" />
       <g fill="#ffbde1" id="markers">
-        <circle cx="283.1" cy="66.6" r="4" />
-        <circle cx="297.2" cy="87.8" r="4" />
-        <circle cx="721.8" cy="17.1" r="4" />
+        <circle cx="283.1" cy="71.3" r="4" />
+        <circle cx="297.2" cy="89.7" r="4" />
+        <circle cx="721.8" cy="28.4" r="4" />
         <circle cx="736.0" cy="10.0" r="4" />
       </g>
       <circle class="activity-dot" r="5" fill="#fff7fc" />

@@ -27,10 +27,8 @@ def draw(weeks):
 </svg>"""
 
 
-if __name__ == "__main__":
-    query = """query($login:String!){user(login:$login){contributionsCollection{
-      contributionCalendar{weeks{contributionDays{date contributionCount}}}}}}"""
-    payload = {"query": query, "variables": {"login": os.environ["GITHUB_USER"]}}
+def github(query, **variables):
+    payload = {"query": query, "variables": variables}
     request = Request("https://api.github.com/graphql", json.dumps(payload).encode(),
                       headers={"Authorization": "Bearer " + os.environ["GITHUB_TOKEN"],
                                "Content-Type": "application/json"})
@@ -38,7 +36,17 @@ if __name__ == "__main__":
         result = json.load(response)
     if result.get("errors"):
         raise RuntimeError(result["errors"][0]["message"])
-    calendar = result["data"]["user"]["contributionsCollection"]["contributionCalendar"]
+    return result["data"]["user"]
+
+
+def write_activity(calendar):
     output = Path("dist/contribution-activity.svg")
     output.parent.mkdir(exist_ok=True)
     output.write_text(draw(calendar["weeks"]), encoding="utf-8")
+
+
+if __name__ == "__main__":
+    query = """query($login:String!){user(login:$login){contributionsCollection{
+      contributionCalendar{weeks{contributionDays{date contributionCount}}}}}}"""
+    write_activity(github(query, login=os.environ["GITHUB_USER"])
+                   ["contributionsCollection"]["contributionCalendar"])

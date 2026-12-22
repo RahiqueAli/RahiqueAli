@@ -72,11 +72,11 @@ Register → Sign in → Load profile
 </p>
 
 <p align="center">
-  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/billboards.svg"><img width="100%" src="assets/neon/billboards.svg" alt="Top languages by code volume · Dart 32%, JavaScript 30%, Python 14%, TypeScript 12% and CSS 7%."></a>
+  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/billboards.svg"><img width="100%" src="assets/neon/billboards.svg" alt="Top languages by code volume across my public repositories"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/nightlife.svg"><img width="100%" src="assets/neon/nightlife.svg" alt="Activity over 26 weeks · longest streak of 3 days"></a>
+  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/nightlife.svg"><img width="100%" src="assets/neon/nightlife.svg" alt="My last 26 weeks of GitHub activity and contribution streaks"></a>
 </p>
 
 <p align="center">
@@ -89,7 +89,7 @@ Register → Sign in → Load profile
 </p>
 
 <p align="center">
-  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/profile-signal.svg"><img width="100%" src="assets/neon/profile-signal.svg" alt="GitHub on December 22, 2026 · 22 contributions, 5 repositories and 2 followers."></a>
+  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/profile-signal.svg"><img width="100%" src="assets/neon/profile-signal.svg" alt="My GitHub statistics and weekly contribution totals for the last year"></a>
 </p>
 
 <p align="center">

@@ -1,0 +1,270 @@
+"""Refresh the public data in the neon README without replacing its artwork."""
+from collections import Counter
+from copy import deepcopy
+from datetime import date
+from hashlib import sha256
+from pathlib import Path
+import os
+import re
+import xml.etree.ElementTree as ET
+
+from generate_activity import github, write_activity
+
+
+ASSETS = Path("assets/neon")
+SVG = "{http://www.w3.org/2000/svg}"
+ET.register_namespace("", SVG[1:-1])
+ET.register_namespace("xlink", "http://www.w3.org/1999/xlink")
+
+QUERY = """
+query Profile($login: String!, $cursor: String) {
+  user(login: $login) {
+    login
+    followers { totalCount }
+    contributionsCollection {
+      totalCommitContributions
+      totalPullRequestContributions
+      totalIssueContributions
+      totalRepositoriesWithContributedCommits
+      contributionCalendar {
+        totalContributions
+        weeks { contributionDays { date contributionCount weekday } }
+      }
+    }
+    repositories(first: 50, after: $cursor, ownerAffiliations: [OWNER], privacy: PUBLIC) {
+      totalCount
+      pageInfo { hasNextPage endCursor }
+      nodes {
+        name isFork stargazerCount
+        languages(first: 100, orderBy: {field: SIZE, direction: DESC}) {
+          totalSize
+          edges { size node { name } }
+        }
+      }
+    }
+  }
+}
+"""
+
+
+def fetch(login):
+    profile = github(QUERY, login=login, cursor=None)
+    repos = profile["repositories"]
+    page = repos
+    while page["pageInfo"]["hasNextPage"]:
+        page = github(QUERY, login=login, cursor=page["pageInfo"]["endCursor"])["repositories"]
+        repos["nodes"].extend(page["nodes"])
+    return profile
+
+
+def streaks(days):
+    run = longest = 0
+    for day in days:
+        run = run + 1 if day["contributionCount"] else 0
+        longest = max(longest, run)
+    return run, longest
+
+
+def read_card(name):
+    return ET.parse(ASSETS / (name + ".svg")).getroot()
+
+
+def field(root, key):
+    node = root.find(f".//*[@id='{key}']")
+    if node is None:
+        raise ValueError(f"Missing SVG field {key}")
+    return node
+
+
+def encode(root):
+    ET.indent(root)
+    return ET.tostring(root, encoding="unicode", short_empty_elements=True)
+
+
+def timeline(card, totals, first, last):
+    peak = max(1, max(totals))
+    points = [(736 * i / max(1, len(totals) - 1), 102 - n * 92 / peak)
+              for i, n in enumerate(totals)]
+    path = "M" + " L".join(f"{x:.1f} {y:.1f}" for x, y in points)
+    graph = field(card, "weekly")
+    graph.set("aria-label", f"Weekly contributions from {first} to {last}, {sum(totals)} total")
+    field(graph, "area").set("d", path + " L736 102 H0 Z")
+    field(graph, "curve").set("d", path)
+    markers = field(graph, "markers")
+    markers[:] = []
+    markers.text = None
+    for (x, y), count in zip(points, totals):
+        if count:
+            ET.SubElement(markers, SVG + "circle", cx=f"{x:.1f}", cy=f"{y:.1f}", r="4")
+    style = card.find(SVG + "style")
+    style.text = re.sub(r'offset-path:path\("[^"]+"\)', f'offset-path:path("{path}")', style.text)
+    for key, day in (("first-day", first), ("last-day", last)):
+        field(card, key).text = date.fromisoformat(day).strftime("%b %d, %Y")
+
+
+def city(card, totals):
+    # Keep the sign and the language billboards clear even during busy weeks.
+    skyline = field(card, "weeks")
+    skyline[:] = []
+    skyline.text = None
+    step = 738 / len(totals)
+    peak = max(1, max(totals))
+    for i, count in enumerate(totals):
+        x = 11 + i * step
+        height = 18 + round((132 if x > 700 else 77) * count / peak)
+        color = ("#ff6db1", "#29d0ed", "#bc69ff")[i % 3]
+        block = ET.SubElement(skyline, SVG + "g", transform=f"translate({x:.1f} 333)")
+        tower = ET.SubElement(block, SVG + "g", {"class": "tower", "style": f"animation-delay:{i*.023:.2f}s"})
+        ET.SubElement(tower, SVG + "rect", {
+            "y": str(-height), "width": f"{step-.7:.1f}", "height": str(height),
+            "fill": "#100823", "stroke": color, "stroke-opacity": ".45"})
+        for j in range(6, height - 3, 9):
+            if count or (i + j) % 3:
+                ET.SubElement(tower, SVG + "rect", {
+                    "class": "window", "x": str(3 + ((i+j) % 2)*5), "y": str(j-height),
+                    "width": "2.5", "height": "3", "fill": color,
+                    "style": f"animation-delay:-{(i+j)%8}s"})
+    field(card, "sky-count").text = f"{len(totals)} weeks · {sum(totals)} contributions"
+
+
+def calendar_grid(card, weeks):
+    recent = weeks[-26:]
+    counts = {(i + 26 - len(recent), d["weekday"]): d["contributionCount"]
+              for i, week in enumerate(recent) for d in week["contributionDays"]}
+    peak = max(1, max(counts.values()))
+    for index, cell in enumerate(field(card, "days")):
+        col, row = divmod(index, 7)
+        count = counts.get((col, row), 0)
+        if count:
+            cell.set("class", "lit")
+            cell.set("fill", ("#9347f2", "#cf32c9", "#ff69b5")[min(2, count*3//peak)])
+            cell.attrib.pop("style", None)
+        else:
+            cell.set("class", "rm-tile")
+            cell.set("fill", "#35204c")
+            cell.set("style", f"animation-delay:{col*.092+abs(row-3)*.085-2:.2f}s")
+
+
+def language_cards(sky, board, repositories, changes):
+    usage = Counter()
+    total = 0
+    for repo in repositories:
+        if repo["isFork"]:
+            continue
+        langs = repo["languages"]
+        sizes = {edge["node"]["name"]: edge["size"] for edge in langs["edges"]}
+        usage.update(sizes)
+        total += langs["totalSize"]
+        name = repo["name"]
+        if name in ("bidlive-app", "bidlive-api", "NeuralOS", "SentinelX") and sizes:
+            # The project badges describe one named language each.
+            text = (ASSETS / (name + ".svg")).read_text(encoding="utf8")
+            def percent(match):
+                language = match[1]
+                return f">{language} {sizes.get(language, 0)/langs['totalSize']:.0%}</text>"
+            changes[name] = re.sub(r">(\w+) \d+%</text>", percent, text)
+
+    top = usage.most_common(5)
+    colors = {"Dart": "#00bcb2", "JavaScript": "#f7e358", "Python": "#478bc8",
+              "TypeScript": "#4886eb", "CSS": "#ba9bda"}
+    for i in range(5):
+        name, size = top[i] if i < len(top) else ("", 0)
+        percent = f"{size/max(1, total):.0%}" if name else ""
+        color = colors.get(name, ("#f980c4", "#96dfed", "#ad97fe")[i%3])
+        width = 454 * size / max(1, top[0][1] if top else 0)
+        field(board, f"lang{i}").text = name[:15]
+        field(board, f"percent{i}").text = percent
+        field(board, f"bar{i}").attrib.update(width=f"{width:.2f}", fill=color)
+        field(board, f"dot{i}").set("style", f"--run:{max(0,width-10):.2f}px;animation-delay:{i*.44:.2f}s;opacity:0")
+        for card in ([board, sky] if i < 3 else [board]):
+            icon = field(card, f"icon{i}")
+            icon[:] = []
+            icon.text = None
+            if name in colors:
+                icon.extend(deepcopy(list(field(board, "logo-" + name))))
+            elif name:
+                ET.SubElement(icon, SVG+"circle", cx="12", cy="12", r="9", fill=color)
+        if i < 3:
+            sign = field(sky, f"sign{i}")
+            sign.set("stroke", color)
+            sign.set("style", f"filter:drop-shadow(0 0 4px {color})")
+            label = field(sky, f"label{i}")
+            label.text = f"{name[:12]} {percent}".strip()
+            label.set("font-size", str(min(13, int((int(sign.get("width"))-43)*1.6/max(1,len(label.text))))))
+
+
+def snake_card(path):
+    wrapper = read_card("snake")
+    slot = field(wrapper, "ra-snake")
+    generated = ET.parse(path).getroot()
+    style = generated.find(SVG+"style")
+    style.text = style.text.replace(":root", "#ra-snake")
+    slot.set("viewBox", generated.get("viewBox"))
+    slot[:] = list(generated)
+    return encode(wrapper)
+
+
+def render(user, snake_path):
+    collection = user["contributionsCollection"]
+    calendar = collection["contributionCalendar"]
+    weeks = calendar["weeks"]
+    days = [d for w in weeks for d in w["contributionDays"]]
+    totals = [sum(d["contributionCount"] for d in w["contributionDays"]) for w in weeks]
+    count = calendar["totalContributions"]
+    if not days or sum(totals) != count:
+        raise ValueError("Inconsistent contribution calendar")
+    first, last = days[0]["date"], days[-1]["date"]
+    current, longest = streaks(days)
+    repos = user["repositories"]
+    followers = user["followers"]["totalCount"]
+    values = {
+        "stars": sum(r["stargazerCount"] for r in repos["nodes"]),
+        "contributions": count, "repos": repos["totalCount"], "followers": followers,
+        "commits": collection["totalCommitContributions"],
+        "prs": collection["totalPullRequestContributions"],
+        "issues": collection["totalIssueContributions"],
+        "contributed": collection["totalRepositoriesWithContributedCommits"],
+        "weekly-total": f"{count} total",
+    }
+    sky, board, night, stats = map(read_card, ("skyline", "billboards", "nightlife", "profile-signal"))
+    for key, value in values.items():
+        field(stats, key).text = str(value)
+    field(stats, "weekly-total").attrib.update(x="728", **{"text-anchor": "end"})
+    stats.find(SVG+"title").text = f"GitHub statistics · {last}"
+    timeline(stats, totals, first, last)
+    city(sky, totals)
+    calendar_grid(night, weeks)
+    for key, n in (("current", current), ("longest", longest)):
+        field(night, key).text = f"{n} day" + ("" if n == 1 else "s")
+    field(night, "night-total").text = str(count)
+    about = (ASSETS / "about.svg").read_text(encoding="utf8")
+    changes = {"about": re.sub(r"\d+ followers?", f"{followers} follower" + ("" if followers==1 else "s"), about)}
+    language_cards(sky, board, repos["nodes"], changes)
+    changes.update({"skyline": encode(sky), "profile-signal": encode(stats),
+                    "nightlife": encode(night), "billboards": encode(board)})
+    if snake_path.exists():
+        changes["snake"] = snake_card(snake_path)
+    for svg in changes.values():
+        ET.fromstring(svg)
+    print(f"{user['login']}: {count} contributions, {first} through {last}")
+    return changes
+
+
+def update_files(changes):
+    readme = Path("README.md")
+    text = readme.read_text(encoding="utf8")
+    for key, svg in changes.items():
+        path = ASSETS / (key + ".svg")
+        if path.read_text(encoding="utf8") != svg:
+            path.write_text(svg, encoding="utf8")
+        # Change image URLs only when their contents change, so caches refresh.
+        version = sha256(svg.encode()).hexdigest()[:12]
+        src = f'src="{path.as_posix()}'
+        text = re.sub(re.escape(src) + r'(\?v=[0-9a-f]+)?"', f'{src}?v={version}"', text)
+    readme.write_text(text, encoding="utf8")
+
+
+if __name__ == "__main__":
+    profile = fetch(os.environ["GITHUB_USER"])
+    write_activity(profile["contributionsCollection"]["contributionCalendar"])
+    update_files(render(profile, Path("dist/github-contribution-grid-snake-dark.svg")))

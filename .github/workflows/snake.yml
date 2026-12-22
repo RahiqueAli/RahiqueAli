@@ -3,8 +3,12 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: "17,47 * * * *"
+    # Push events only cover this repository. Poll the whole account as well.
+    - cron: "3-58/5 * * * *"
   workflow_dispatch:
+  watch:
+    types: [started]
+  fork:
 
 permissions:
   contents: write
@@ -20,22 +24,14 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - name: Generate snake SVGs
-        id: snake
-        continue-on-error: true
-        uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
       - name: Refresh the neon cards from GitHub
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USER: ${{ github.repository_owner }}
+          PROFILE_TZ: Asia/Kolkata
         run: python3 refresh_profile.py
       - name: Publish changed cards and README
+        id: publish
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -51,9 +47,10 @@ jobs:
           fi
           if [ "$(git rev-parse HEAD)" != "$GITHUB_SHA" ]; then
             git push origin HEAD:main
+            echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
       - name: Publish to output branch
-        if: steps.snake.outcome == 'success'
+        if: steps.publish.outputs.changed == 'true'
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output

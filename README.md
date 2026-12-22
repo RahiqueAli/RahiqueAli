@@ -24,6 +24,9 @@
   <a href="https://github.com/RahiqueAli/bidlive-api"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/71874c835d3022b3688a0c4ca1d52133946466bd/assets/neon/bidlive-api.svg?v=fd4103a6d8be" alt="BidLive API — Trace registration, sign-in, and authenticated profile requests through Express."></a>
 </p>
 
+<!-- pushes:start -->
+<!-- pushes:end -->
+
 <details>
 <summary>Project walkthroughs and source files</summary>
 

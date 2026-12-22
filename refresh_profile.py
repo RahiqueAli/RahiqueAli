@@ -1,7 +1,7 @@
 """Refresh the public data in the neon README without replacing its artwork."""
 from collections import Counter
 from copy import deepcopy
-from datetime import date
+from datetime import date, datetime, timedelta
 from hashlib import sha256
 from pathlib import Path
 import json
@@ -9,8 +9,10 @@ import os
 import re
 import sys
 import xml.etree.ElementTree as ET
+from zoneinfo import ZoneInfo
 
 import flight
+import contribution_snake
 from generate_activity import github, write_activity
 
 
@@ -21,11 +23,11 @@ ET.register_namespace("", SVG[1:-1])
 ET.register_namespace("xlink", "http://www.w3.org/1999/xlink")
 
 QUERY = """
-query Profile($login: String!, $cursor: String) {
+query Profile($login: String!, $cursor: String, $start: DateTime!, $end: DateTime!) {
   user(login: $login) {
     login
     followers { totalCount }
-    contributionsCollection {
+    contributionsCollection(from: $start, to: $end) {
       totalCommitContributions
       totalPullRequestContributions
       totalIssueContributions
@@ -39,7 +41,7 @@ query Profile($login: String!, $cursor: String) {
       totalCount
       pageInfo { hasNextPage endCursor }
       nodes {
-        name isFork stargazerCount
+        name isFork stargazerCount pushedAt
         languages(first: 100, orderBy: {field: SIZE, direction: DESC}) {
           totalSize
           edges { size node { name } }
@@ -51,12 +53,22 @@ query Profile($login: String!, $cursor: String) {
 """
 
 
+def calendar_window(today):
+    # GitHub groups commits by the date in their author timestamp. Give
+    # GraphQL the whole local calendar day, even before midnight UTC.
+    return {"start": f"{today - timedelta(days=364)}T00:00:00Z",
+            "end": f"{today}T23:59:59Z"}
+
+
 def fetch(login):
-    profile = github(QUERY, login=login, cursor=None)
+    tz = os.getenv("PROFILE_TZ")
+    today = datetime.now(ZoneInfo(tz) if tz else None).date()
+    window = calendar_window(today)
+    profile = github(QUERY, login=login, cursor=None, **window)
     repos = profile["repositories"]
     page = repos
     while page["pageInfo"]["hasNextPage"]:
-        page = github(QUERY, login=login, cursor=page["pageInfo"]["endCursor"])["repositories"]
+        page = github(QUERY, login=login, cursor=page["pageInfo"]["endCursor"], **window)["repositories"]
         repos["nodes"].extend(page["nodes"])
     return profile
 
@@ -150,6 +162,7 @@ def calendar_grid(card, weeks):
 
 
 def language_cards(sky, board, repositories, changes):
+    projects = project_cards()
     usage = Counter()
     total = 0
     for repo in repositories:
@@ -160,7 +173,7 @@ def language_cards(sky, board, repositories, changes):
         usage.update(sizes)
         total += langs["totalSize"]
         name = repo["name"]
-        if name in ("bidlive-app", "bidlive-api", "NeuralOS", "SentinelX") and sizes:
+        if sizes and name in projects and (ASSETS / (name + ".svg")).is_file():
             # The project badges describe one named language each.
             text = (ASSETS / (name + ".svg")).read_text(encoding="utf8")
             def percent(match):
@@ -197,18 +210,28 @@ def language_cards(sky, board, repositories, changes):
             label.set("font-size", str(min(13, int((int(sign.get("width"))-43)*1.6/max(1,len(label.text))))))
 
 
-def snake_card(path):
-    wrapper = read_card("snake")
-    slot = field(wrapper, "ra-snake")
-    generated = ET.parse(path).getroot()
-    style = generated.find(SVG+"style")
-    style.text = style.text.replace(":root", "#ra-snake")
-    slot.set("viewBox", generated.get("viewBox"))
-    slot[:] = list(generated)
-    return encode(wrapper)
+def project_cards():
+    text = Path("README.md").read_text(encoding="utf8")
+    return set(re.findall(r'<a href="https://github.com/[\w-]+/([\w.-]+)"><img ', text))
 
 
-def render(user, snake_path):
+def recent_pushes(user):
+    # Exclude the profile itself, since the refresh bot regularly pushes there.
+    repos = [r for r in user["repositories"]["nodes"]
+             if r["name"].lower() != user["login"].lower() and r.get("pushedAt")]
+    repos.sort(key=lambda r: (r["pushedAt"], r["name"]), reverse=True)
+    lines = ["<details>", "<summary>Latest public repository pushes</summary>", ""]
+    for r in repos[:5]:
+        name = r["name"]
+        if not re.fullmatch(r"[\w.-]+", name):
+            raise ValueError("Unexpected repository name")
+        ts = datetime.fromisoformat(r["pushedAt"].replace("Z", "+00:00"))
+        lines.append(f"- [`{name}`](https://github.com/{user['login']}/{name}) · {ts:%d %b %Y, %H:%M} UTC")
+    lines.extend(["", "</details>"])
+    return "\n".join(lines) if repos else ""
+
+
+def render(user):
     collection = user["contributionsCollection"]
     calendar = collection["contributionCalendar"]
     weeks = calendar["weeks"]
@@ -246,16 +269,29 @@ def render(user, snake_path):
     language_cards(sky, board, repos["nodes"], changes)
     changes.update({"skyline": encode(sky), "profile-signal": encode(stats),
                     "nightlife": encode(night), "billboards": encode(board)})
-    if snake_path.exists():
-        changes["snake"] = snake_card(snake_path)
+    snake = read_card("snake")
+    contribution_snake.draw(field(snake, "ra-snake"), weeks, count)
+    changes["snake"] = encode(snake)
     level = flight.calendar_level(days)
     preview = read_card("signal-flight")
     flight.animate(preview, level)
     changes["signal-flight"] = encode(preview)
+    # Fail the refresh before publishing a mismatched or incomplete level.
+    by_date = Counter()
+    for wave in level["waves"]:
+        for lane in wave:
+            by_date[lane["date"]] += lane["count"]
+    if by_date != Counter({d["date"]: d["contributionCount"] for d in days if d["contributionCount"]}):
+        raise ValueError("Signal Flight does not match the contribution calendar")
     flight.DATA.write_text(json.dumps(level, indent=2) + "\n", encoding="utf8")
     for svg in changes.values():
         ET.fromstring(svg)
     print(f"{user['login']}: {count} contributions, {first} through {last}")
+    if os.getenv("GITHUB_STEP_SUMMARY"):
+        with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf8") as summary:
+            print(f"### {user['login']} · {first} through {last}\n", file=summary)
+            print(f"{count} contributions · {values['commits']} commits · {values['repos']} public "
+                  f"repositories · {sum(by_date.values())} Signal Flight boxes", file=summary)
     return changes
 
 
@@ -264,6 +300,14 @@ def update_files(changes):
         path = ASSETS / (key + ".svg")
         if path.read_text(encoding="utf8") != svg:
             path.write_text(svg, encoding="utf8")
+
+
+def update_pushes(user):
+    path = Path("README.md")
+    text = path.read_text(encoding="utf8")
+    section = "<!-- pushes:start -->\n" + recent_pushes(user) + "\n<!-- pushes:end -->"
+    text = re.sub(r'(?s)<!-- pushes:start -->.*?<!-- pushes:end -->', section, text)
+    path.write_text(text, encoding="utf8")
 
 
 def pin_images(commit):
@@ -285,12 +329,9 @@ def pin_images(commit):
     text, matches = re.subn(pattern, pin, readme.read_text(encoding="utf8"))
     if not matches:
         raise ValueError("No generated cards found in README.md")
-    # The game and the animation must use the same GitHub calendar snapshot.
+    # A bookmark must keep following the live profile after the next push.
     game = "https://rahiqueali.github.io/RahiqueAli/"
-    snapshot = re.search(re.escape(RAW) + r"([0-9a-f]{40})/assets/neon/signal-flight\.svg", text)
-    if snapshot:
-        text = re.sub(re.escape(game) + r'(?:\?calendar=[0-9a-f]+)?"',
-                      f'{game}?calendar={snapshot[1]}"', text)
+    text = re.sub(re.escape(game) + r'(?:\?calendar=[0-9a-f]+)?"', f'{game}"', text)
     readme.write_text(text, encoding="utf8")
 
 
@@ -300,4 +341,6 @@ if __name__ == "__main__":
         sys.exit(0)
     profile = fetch(os.environ["GITHUB_USER"])
     write_activity(profile["contributionsCollection"]["contributionCalendar"])
-    update_files(render(profile, Path("dist/github-contribution-grid-snake-dark.svg")))
+    update_files(render(profile))
+    contribution_snake.export(field(read_card("snake"), "ra-snake"))
+    update_pushes(profile)

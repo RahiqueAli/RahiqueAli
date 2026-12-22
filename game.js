@@ -42,43 +42,64 @@ $("sound").addEventListener("click", () => {
   } catch { $("sound").disabled = true }
 });
 
+let loading = false, checkedAt = 0, latest, current;
+const help = $("help").textContent;
 async function loadCalendar() {
-  const ref = new URLSearchParams(location.search).get("calendar");
-  const revision = /^[a-f0-9]{40}$/.test(ref) ? ref : "main";
-  const url = "https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/" + revision + "/signal-flight/calendar.json";
-  $("reset").disabled = true;
-  setControls();
-  for (const source of [url, "calendar.json"]) {
+  if (loading) return;
+  loading = true;
+  checkedAt = Date.now();
+  // Even an old bookmark must look up the latest published calendar.
+  for (const source of [
+    "https://api.github.com/repos/RahiqueAli/RahiqueAli/contents/signal-flight/calendar.json?ref=main",
+    "https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/main/signal-flight/calendar.json"
+  ]) {
     try {
-      const response = await fetch(source, {signal: AbortSignal.timeout(8000)});
+      const response = await fetch(source, {
+        cache:"no-store", signal:AbortSignal.timeout(8000),
+        headers:{Accept:"application/vnd.github.raw+json"}
+      });
       if (!response.ok) continue;
       const data = await response.json();
       if (!Array.isArray(data.waves) || !data.waves.every(w => Array.isArray(w) &&
           w.length > 0 && w.length <= 6 && w.every(t => Number.isInteger(t.count) &&
           t.count > 0 && t.count <= 7 && /^\d{4}-\d\d-\d\d$/.test(t.date)))) continue;
-      waves = data.waves;
-      total = waves.flat().reduce((n, lane) => n + lane.count, 0);
-      $("date").textContent = (source === url ? "Through " : "Saved calendar · ") + data.through;
+      if (!/^\d{4}-\d\d-\d\d$/.test(data.through)) continue;
+      if (!latest || data.through >= latest.through) latest = data;
       break;
-    } catch { /* Fall back only to the real calendar bundled with the game. */ }
+    } catch { /* Keep an active round intact if GitHub is temporarily offline. */ }
   }
+  loading = false;
+  if (!current || JSON.stringify(current) !== JSON.stringify(latest)) {
+    if (started == null) reset();
+    else $("date").textContent = "New calendar next round";
+  }
+}
+
+function reset() {
+  if (latest) {
+    current = latest;
+    waves = current.waves;
+    total = waves.flat().reduce((n, lane) => n + lane.count, 0);
+    $("date").textContent = "Through " + current.through;
+  }
+  $("reset").disabled = false;
   if (!total) {
+    targets = [];
+    $("targets").replaceChildren();
+    $("victory").hidden = true;
+    started = finished = null;
+    ctx.clearRect(0,0,canvas.width,canvas.height);
+    setControls();
     $("wave").textContent = waves ? "No contributions yet" : "Calendar unavailable";
     $("hits").textContent = waves ? "0 / 0" : "—";
     $("status").textContent = $("wave").textContent;
     $("help").textContent = waves ? "The next contribution will light up a box." : "Reload to retry the GitHub calendar.";
-    $("reset").disabled = false;
-    $("reset").onclick = () => location.reload();
     return;
   }
+  $("help").textContent = help;
   recordKey = "rahique-flight-v2:" + waves.map(w => w.map(t => t.count).join("")).join("-");
+  best = null;
   try { best = Number(localStorage.getItem(recordKey)) } catch {}
-  $("reset").disabled = false;
-  reset();
-}
-
-function reset() {
-  if (!total) return;
   queue = [];
   debris = [];
   started = finished = shot = transition = null;
@@ -437,7 +458,7 @@ function tick(now) {
 $("left").onclick = () => move(-1);
 $("right").onclick = () => move(1);
 $("fire").onclick = () => fire(aim);
-$("again").onclick = $("reset").onclick = reset;
+$("again").onclick = $("reset").onclick = () => total ? reset() : loadCalendar();
 document.addEventListener("keydown", e => {
   if (!total || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
   if (transition !== null) {
@@ -459,5 +480,11 @@ document.addEventListener("keydown", e => {
   }
 });
 new ResizeObserver(resize).observe(board);
+$("reset").disabled = true;
+setControls();
+document.addEventListener("visibilitychange", () => {
+  if (!document.hidden && Date.now()-checkedAt >= 60000) loadCalendar();
+});
+setInterval(() => { if (!document.hidden) loadCalendar(); }, 300000);
 loadCalendar();
 requestAnimationFrame(tick);

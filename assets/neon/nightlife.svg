@@ -295,4 +295,10 @@
     </g>
   </g>
   <rect x="3" y="3" width="754" height="245" stroke="#8356b5" fill="none" opacity=".66" />
+  <style>
+.rim{fill:none;stroke:#ffd0ef;stroke-width:1.6;stroke-dasharray:8 92;stroke-linecap:round;animation:rim 11s linear infinite}
+@keyframes rim{to{stroke-dashoffset:-100}}
+@media (prefers-reduced-motion:reduce){.rim{display:none}}
+  </style>
+  <rect class="rim" x="3" y="3" width="754" height="245" pathLength="100" style="animation-delay:-3.4s" />
 </svg>

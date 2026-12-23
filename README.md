@@ -93,12 +93,7 @@ Register → Sign in → Load profile
 </p>
 
 <p align="center">
-  <a href="https://rahiqueali.github.io/RahiqueAli/"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/a67bf9f635d00f47b1a01a302e1d66416990990b/assets/neon/signal-flight.svg?v=c88fa488d495" alt="Play Signal Flight. Each green square is an active day on my GitHub calendar. Shoot it to score that day's contributions."></a>
-</p>
-<p align="center">
-  <a href="https://rahiqueali.github.io/RahiqueAli/"><strong>Play Signal Flight ↗</strong></a> ·
-  <a href="https://github.com/RahiqueAli/RahiqueAli/tree/main/signal-flight">Game source</a> ·
-  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/signal-flight.svg">View animation</a>
+  <a href="https://rahiqueali.github.io/RahiqueAli/"><img align="left" width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/ab53e8ed12670267266a1d5d22f280e490564c19/assets/neon/signal-flight.svg?v=bfe13901152d" alt="Play Signal Flight. Shoot the green squares from my GitHub contribution calendar."></a><a href="https://github.com/RahiqueAli/RahiqueAli/tree/main/signal-flight"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/ab53e8ed12670267266a1d5d22f280e490564c19/assets/neon/flight-source.svg?v=9d24814516fa" alt="Signal Flight game source"></a>
 </p>
 
 <p align="center">

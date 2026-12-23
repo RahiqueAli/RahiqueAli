@@ -19,6 +19,11 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/RahiqueAli/SentinelX"><img src="https://img.shields.io/badge/Repository-SentinelX-351669?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;labelColor=100620" alt="Repository — SentinelX"></a>
+  <a href="https://sentinelx-bsow.onrender.com/demo.html"><img src="https://img.shields.io/badge/Live%20Demo-onrender.com-351669?style=for-the-badge&amp;logo=render&amp;logoColor=white&amp;labelColor=100620" alt="Live demo — onrender.com"></a>
+</p>
+
+<p align="center">
   <a href="https://github.com/RahiqueAli/NeuralOS"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/fce86ac5336a565f9971a2b1c905b9f7235a48a1/assets/neon/NeuralOS.svg?v=204cb785cf28" alt="NeuralOS — Ask about a syllabus or exam notice and see the exact passage behind the answer."></a>
 </p>
 

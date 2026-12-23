@@ -1,49 +1,125 @@
 {
+  "start": "2025-12-21",
   "through": "2026-12-23",
-  "waves": [
-    [
-      {
-        "date": "2026-12-23",
-        "count": 7
-      },
-      {
-        "date": "2026-12-22",
-        "count": 7
-      },
-      {
-        "date": "2026-12-20",
-        "count": 3
-      },
-      {
-        "date": "2026-12-19",
-        "count": 6
-      },
-      {
-        "date": "2026-12-18",
-        "count": 2
-      },
-      {
-        "date": "2026-12-15",
-        "count": 4
-      }
-    ],
-    [
-      {
-        "date": "2026-05-23",
-        "count": 2
-      },
-      {
-        "date": "2026-05-14",
-        "count": 4
-      },
-      {
-        "date": "2026-05-13",
-        "count": 1
-      },
-      {
-        "date": "2026-12-23",
-        "count": 2
-      }
-    ]
+  "columns": 53,
+  "lastRow": 3,
+  "months": [
+    {
+      "col": 0,
+      "label": "Dec"
+    },
+    {
+      "col": 2,
+      "label": "Jan"
+    },
+    {
+      "col": 6,
+      "label": "Feb"
+    },
+    {
+      "col": 10,
+      "label": "Mar"
+    },
+    {
+      "col": 15,
+      "label": "Apr"
+    },
+    {
+      "col": 19,
+      "label": "May"
+    },
+    {
+      "col": 24,
+      "label": "Jun"
+    },
+    {
+      "col": 28,
+      "label": "Jul"
+    },
+    {
+      "col": 32,
+      "label": "Aug"
+    },
+    {
+      "col": 37,
+      "label": "Sep"
+    },
+    {
+      "col": 41,
+      "label": "Oct"
+    },
+    {
+      "col": 45,
+      "label": "Nov"
+    },
+    {
+      "col": 50,
+      "label": "Dec"
+    }
+  ],
+  "targets": [
+    {
+      "date": "2026-05-14",
+      "col": 20,
+      "row": 4,
+      "count": 4,
+      "color": "#24a553"
+    },
+    {
+      "date": "2026-05-13",
+      "col": 20,
+      "row": 3,
+      "count": 1,
+      "color": "#137947"
+    },
+    {
+      "date": "2026-05-23",
+      "col": 21,
+      "row": 6,
+      "count": 2,
+      "color": "#137947"
+    },
+    {
+      "date": "2026-12-19",
+      "col": 51,
+      "row": 6,
+      "count": 6,
+      "color": "#42d26c"
+    },
+    {
+      "date": "2026-12-18",
+      "col": 51,
+      "row": 5,
+      "count": 2,
+      "color": "#137947"
+    },
+    {
+      "date": "2026-12-15",
+      "col": 51,
+      "row": 2,
+      "count": 4,
+      "color": "#24a553"
+    },
+    {
+      "date": "2026-12-23",
+      "col": 52,
+      "row": 3,
+      "count": 9,
+      "color": "#74fa89"
+    },
+    {
+      "date": "2026-12-22",
+      "col": 52,
+      "row": 2,
+      "count": 7,
+      "color": "#74fa89"
+    },
+    {
+      "date": "2026-12-20",
+      "col": 52,
+      "row": 0,
+      "count": 3,
+      "color": "#24a553"
+    }
   ]
 }

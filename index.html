@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#0b0615">
   <title>Signal Flight · Rahique Ali</title>
-  <meta name="description" content="Shoot through Rahique Ali’s GitHub calendar, one contribution at a time.">
+  <meta name="description" content="Shoot through Rahique Ali’s GitHub calendar, one active day at a time.">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 1 30 28 16 22 2 28Z' fill='%23d8a5ff'/%3E%3Cpath d='M12 24 20 24 16 32Z' fill='%23ff64b9'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="style.css?v=2">
-  <script src="game.js?v=3" defer></script>
+  <link rel="stylesheet" href="style.css?v=4">
+  <script src="game.js?v=4" defer></script>
 </head>
 <body>
   <main>
@@ -30,12 +30,12 @@
     <header>
       <h1>Signal <em>Flight</em></h1>
       <dl>
-        <div><dt>Cleared</dt><dd id="hits">—</dd></div>
+        <div><dt>Contributions</dt><dd id="hits">—</dd></div>
         <div><dt>Time</dt><dd id="clock">0.00s</dd></div>
         <div><dt>Best</dt><dd id="best">—</dd></div>
       </dl>
     </header>
-    <div class="manifest"><span id="wave">Loading calendar…</span><span id="date"></span></div>
+    <div class="manifest"><span id="days">Loading calendar…</span><span id="date"></span></div>
     <section id="board" aria-label="Signal Flight playfield" aria-describedby="help">
       <canvas aria-hidden="true"></canvas>
       <div id="targets"></div>
@@ -46,7 +46,7 @@
       </div>
     </section>
     <footer>
-      <p id="help">One box per GitHub contribution. Tap a stack to shoot, or aim with ← → and fire with Space.</p>
+      <p id="help">Each green square scores that day’s contributions. Tap a square or aim with ← → and fire with Space.</p>
       <div class="controls" role="group" aria-label="Ship controls">
         <button type="button" id="left" aria-label="Aim left" aria-keyshortcuts="ArrowLeft">
           <svg viewBox="0 0 24 24"><path d="M21 12H3m7-7-7 7 7 7"/></svg>

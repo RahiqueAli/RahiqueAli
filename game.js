@@ -6,18 +6,15 @@ const canvas = board.querySelector("canvas");
 const ctx = canvas.getContext("2d");
 const reduced = matchMedia("(prefers-reduced-motion: reduce)");
 const colors = ["#fc67c6", "#60edff", "#c18aff"];
-let recordKey, waves, total, wave, transition;
+let recordKey, total, transition, daysLeft;
 const grid = { cols: 0, dx: 0, dy: 0, top: 0 };
 let width, height, horizon, shipY, background;
 let targets = [], queue, aim, ship, shot, debris, started, finished, hits, best;
 let sound, lastFrame;
 const seconds = n => (n / 1000).toFixed(2) + "s";
-const columnX = col => width / 2 + (col - (grid.cols - 1) / 2) * grid.dx;
+const columnX = col => grid.left + col * grid.dx;
 const rowY = row => grid.top + row * grid.dy;
-const bottom = t => 6 - (t.count - t.remaining);
-const laneCol = t => targets.length === 1 ? (grid.cols-1)/2 :
-  Math.round(1 + t.index*(grid.cols-3)/(targets.length-1));
-const posX = t => columnX(laneCol(t));
+const posX = t => columnX(t.col);
 const mix = (a, b, t) => a + (b - a) * t;
 
 function tone(freq, duration = .12) {
@@ -44,6 +41,23 @@ $("sound").addEventListener("click", () => {
 
 let loading = false, checkedAt = 0, latest, current;
 const help = $("help").textContent;
+function validCalendar(data) {
+  const start = Date.parse(data.start);
+  const end = Date.parse(data.through);
+  if (new Date(start).getUTCDay() !== 0 || !(end >= start) ||
+      data.columns !== Math.floor((end-start)/604800000)+1 ||
+      data.lastRow !== new Date(end).getUTCDay() || !Array.isArray(data.months) ||
+      !Array.isArray(data.targets)) return false;
+  const dates = new Set();
+  for (const t of data.targets) {
+    const day = Date.parse(t.date);
+    if (!(day >= start && day <= end) || dates.has(t.date) ||
+        t.col !== Math.floor((day-start)/604800000) || t.row !== new Date(day).getUTCDay() ||
+        !Number.isInteger(t.count) || t.count < 1 || !/^#[a-f0-9]{6}$/i.test(t.color)) return false;
+    dates.add(t.date);
+  }
+  return true;
+}
 async function loadCalendar() {
   if (loading) return;
   loading = true;
@@ -60,16 +74,15 @@ async function loadCalendar() {
       });
       if (!response.ok) continue;
       const data = await response.json();
-      if (!Array.isArray(data.waves) || !data.waves.every(w => Array.isArray(w) &&
-          w.length > 0 && w.length <= 6 && w.every(t => Number.isInteger(t.count) &&
-          t.count > 0 && t.count <= 7 && /^\d{4}-\d\d-\d\d$/.test(t.date)))) continue;
-      if (!/^\d{4}-\d\d-\d\d$/.test(data.through)) continue;
-      if (!latest || data.through >= latest.through) latest = data;
+      if (!validCalendar(data)) continue;
+      if (!latest || data.through >= latest.through) {
+        latest = JSON.stringify(current) === JSON.stringify(data) ? current : data;
+      }
       break;
     } catch { /* Keep an active round intact if GitHub is temporarily offline. */ }
   }
   loading = false;
-  if (!current || JSON.stringify(current) !== JSON.stringify(latest)) {
+  if (!current || current !== latest) {
     if (started == null) reset();
     else $("date").textContent = "New calendar next round";
   }
@@ -78,9 +91,7 @@ async function loadCalendar() {
 function reset() {
   if (latest) {
     current = latest;
-    waves = current.waves;
-    total = waves.flat().reduce((n, lane) => n + lane.count, 0);
-    $("date").textContent = "Through " + current.through;
+    total = current.targets.reduce((n, t) => n + t.count, 0);
   }
   $("reset").disabled = false;
   if (!total) {
@@ -90,14 +101,15 @@ function reset() {
     started = finished = null;
     ctx.clearRect(0,0,canvas.width,canvas.height);
     setControls();
-    $("wave").textContent = waves ? "No contributions yet" : "Calendar unavailable";
-    $("hits").textContent = waves ? "0 / 0" : "—";
-    $("status").textContent = $("wave").textContent;
-    $("help").textContent = waves ? "The next contribution will light up a box." : "Reload to retry the GitHub calendar.";
+    $("days").textContent = current ? "No contributions yet" : "Calendar unavailable";
+    $("date").textContent = "";
+    $("hits").textContent = current ? "0 / 0" : "—";
+    $("status").textContent = $("days").textContent;
+    $("help").textContent = current ? "The next contribution will light up a box." : "Restart to retry the GitHub calendar.";
     return;
   }
   $("help").textContent = help;
-  recordKey = "rahique-flight-v2:" + waves.map(w => w.map(t => t.count).join("")).join("-");
+  recordKey = "rahique-flight-v3:" + current.targets.map(t => t.col*7+t.row).join("-");
   best = null;
   try { best = Number(localStorage.getItem(recordKey)) } catch {}
   queue = [];
@@ -109,35 +121,35 @@ function reset() {
   $("hits").textContent = "0 / " + total;
   $("clock").textContent = "0.00s";
   $("best").textContent = best ? seconds(best) : "—";
-  startWave(0);
-}
-function startWave(index) {
-  wave = index;
-  $("wave").textContent = "Wave " + (wave+1) + " / " + waves.length;
   $("targets").replaceChildren();
-  targets = waves[wave].map(({date, count}, i) => {
+  targets = current.targets.map((day, i) => {
     const button = document.createElement("button");
     button.type = "button";
     button.addEventListener("click", () => fire(i));
     $("targets").append(button);
-    const label = new Date(date+"T00:00:00Z").toLocaleDateString("en-US",
-      {month:"short", day:"2-digit", timeZone:"UTC"});
-    return {date, label, button, count, remaining:count, pending:0, color:colors[i % 3], index:i};
+    const label = new Date(day.date).toLocaleDateString("en-US",
+      {weekday:"short",month:"short", day:"numeric", timeZone:"UTC"});
+    button.title = label + " · " + day.count + (day.count===1 ? " contribution" : " contributions");
+    button.setAttribute("aria-label", "Shoot " + button.title);
+    return {...day, label, button, state:"ready"};
   });
+  daysLeft = targets.length;
   aim = 0;
-  $("status").textContent = $("wave").textContent + ". Aiming at " + targets[aim].date;
+  $("status").textContent = daysLeft + " active days. Aiming at " + targets[aim].date;
   setControls();
   resize();
 }
 
-function available(t) { return t && t.remaining > t.pending }
+function available(t) { return t?.state === "ready" }
 function setControls() {
   $("left").disabled = $("right").disabled = !targets.some(available);
   $("fire").disabled = !available(targets[aim]);
-  for (const t of targets) {
-    t.button.disabled = !available(t);
-    t.button.setAttribute("aria-label", "Shoot " + t.date + ", " + t.remaining + " remaining");
-  }
+  for (const t of targets) t.button.disabled = !available(t);
+  if (!targets.length) return;
+  $("days").textContent = daysLeft + (daysLeft === 1 ? " day left" : " days left");
+  const t = targets[aim];
+  $("date").textContent = latest !== current ? "New calendar next round" :
+    available(t) ? t.label + " · +" + t.count : "Through " + current.through;
 }
 function move(step) {
   for (let n=1; n<=targets.length; n++) {
@@ -155,9 +167,10 @@ function fire(index) {
   if (finished !== null || !available(t)) return;
   started ??= performance.now();
   queue.push(t);
-  t.pending++;
+  t.state = "queued";
   aim = index;
-  setControls();
+  if (targets.some(available)) move(1);
+  else setControls();
   tone(260);
 }
 function finish() {
@@ -174,13 +187,15 @@ function finish() {
   tone(880, .45);
 }
 function impact(t) {
-  const y = rowY(bottom(t));
-  t.remaining--;
-  t.pending--;
-  hits++;
+  const y = rowY(t.row);
+  t.state = "cleared";
+  t.button.hidden = true;
+  daysLeft--;
+  hits += t.count;
   $("hits").textContent = hits + " / " + total;
   $("status").textContent = t.date + " hit. " + hits + " of " + total + " cleared";
   if (!reduced.matches) {
+    debris.push({x:posX(t),y,vx:0,vy:-52,life:.7,points:t.count});
     for (let n=0; n<16; n++) {
       const angle = n * Math.PI / 8;
       const speed = 50 + (n*37 % 97);
@@ -188,13 +203,9 @@ function impact(t) {
         vy:Math.sin(angle)*speed, life:.42, color:n % 3 ? t.color : "#fff"});
     }
   }
-  if (!t.remaining) t.button.hidden = true;
-  else positionButton(t);
-  if (!targets.some(t => t.remaining)) {
-    if (hits === total) {
-      finished = performance.now() - started;
-      $("clock").textContent = seconds(finished);
-    }
+  if (!daysLeft) {
+    finished = performance.now() - started;
+    $("clock").textContent = seconds(finished);
     transition = .5;
   }
   setControls();
@@ -203,8 +214,7 @@ function impact(t) {
 function advance(now, dt) {
   if (transition !== null && (transition -= dt) <= 0) {
     transition = null;
-    if (hits === total) finish();
-    else startWave(wave + 1);
+    finish();
   }
   if (started !== null && finished === null) $("clock").textContent = seconds(Math.max(0, now - started));
   const destination = shot?.target ?? queue[0] ?? targets[aim];
@@ -214,7 +224,7 @@ function advance(now, dt) {
     shot = {target:queue.shift(), progress:0};
   }
   if (shot) {
-    shot.progress += dt / (.13 + (6-bottom(shot.target))*.018);
+    shot.progress += dt / (.14 + (6-shot.target.row)*.018);
     if (shot.progress >= 1) {
       impact(shot.target);
       shot = null;
@@ -223,7 +233,7 @@ function advance(now, dt) {
   for (const p of debris) {
     p.x += dt * p.vx;
     p.y += dt * p.vy;
-    p.vy += 140 * dt;
+    if (!p.points) p.vy += 140 * dt;
     p.life -= dt;
   }
   debris = debris.filter(p => p.life > 0);
@@ -307,12 +317,28 @@ function drawBackground(scale) {
   c.stroke();
   c.fillStyle="#d97aff";
   c.fillRect(0,horizon,width,1.2);
-  const cell = Math.min(grid.dx,grid.dy)*.77;
+  if (!current) return;
+  const cell = Math.min(grid.dx,grid.dy)*.78;
+  c.fillStyle = "#e9d7ff";
+  c.font = (width < 580 ? 10 : 12) + "px monospace";
+  c.textAlign = "right";
+  for (const [row,label] of [[1,"Mon"],[3,"Wed"],[5,"Fri"]]) {
+    c.fillText(label,grid.left - cell/2 - 7,rowY(row)+4);
+  }
+  c.textAlign = "left";
+  let previous = -Infinity;
+  for (const month of current.months) {
+    const x = columnX(month.col)-cell/2;
+    if (x-previous < (width < 580 ? 22 : 26)) continue;
+    c.fillText(month.label,x,grid.top-cell/2-12);
+    previous=x;
+  }
+  const occupied = new Set(targets.map(t => t.col*7 + t.row));
   for (let col=0;col<grid.cols;col++) for (let row=0;row<7;row++) {
-    if (targets.some(t => laneCol(t) === col && row > 6-t.count)) continue;
+    if (occupied.has(col*7+row) || (col===grid.cols-1 && row>current.lastRow)) continue;
     c.beginPath();
     c.roundRect(columnX(col)-cell/2,rowY(row)-cell/2,cell,cell,cell*.19);
-    c.fillStyle = "#482367a6";
+    c.fillStyle = "#392052";
     c.fill();
     c.strokeStyle="#bd81fd26";
     c.stroke();
@@ -320,9 +346,9 @@ function drawBackground(scale) {
 }
 function positionButton(t) {
   t.button.style.left = posX(t)+"px";
-  t.button.style.top = rowY(bottom(t)-(t.remaining-1)/2)+"px";
-  t.button.style.width = Math.min(60,grid.dx*(grid.cols-3)/Math.max(1,targets.length-1))+"px";
-  t.button.style.height = Math.max(44, t.remaining*grid.dy)+"px";
+  t.button.style.top = rowY(t.row)+"px";
+  t.button.style.width = grid.dx+"px";
+  t.button.style.height = grid.dy+"px";
 }
 function resize() {
   width = board.clientWidth;
@@ -333,10 +359,11 @@ function resize() {
   ctx.setTransform(scale,0,0,scale,0,0);
   horizon = Math.round(height*.82);
   shipY = height*.895;
-  grid.cols = width < 530 ? 13 : width < 800 ? 23 : 33;
-  grid.dx = (width - Math.max(26,width*.04))/(grid.cols-1);
-  grid.dy = height*.067;
-  grid.top = height*.17;
+  grid.cols = current?.columns || 0;
+  grid.left = width < 580 ? 38 : 56;
+  grid.dx = (width-grid.left-32)/Math.max(1,grid.cols-1);
+  grid.dy = Math.min(height*.057,Math.max(13,grid.dx*1.1));
+  grid.top = height*.34-grid.dy*3;
   for (const t of targets) positionButton(t);
   drawBackground(scale);
 }
@@ -385,59 +412,48 @@ function draw(now) {
   }
   const r = Math.min(grid.dx,grid.dy)*.39;
   ctx.save();
-  ctx.font = "bold " + Math.min(14, Math.max(9,width/37)) + "px monospace";
+  ctx.font = "bold 15px monospace";
   ctx.textAlign = "center";
   for (const [i,t] of targets.entries()) {
-    const x = posX(t);
-    const selected = i===aim && available(t);
-    ctx.fillStyle = t.remaining ? t.color : "#a48aba";
-    ctx.fillText(t.label, x, grid.top-grid.dy);
-    for (let j=0;j<t.remaining;j++) {
-      const y = rowY(bottom(t)-j);
-      ctx.save();
-      ctx.translate(x,y);
-      ctx.shadowBlur=12;
-      ctx.shadowColor=t.color;
-      ctx.fillStyle=j < t.pending ? "#fff" : t.color;
-      ctx.beginPath();
-      ctx.roundRect(-r,-r,r*2,r*2,r*.35);
-      ctx.fill();
-      ctx.shadowBlur=0;
-      ctx.fillStyle="#ffffff99";
-      ctx.fillRect(-r*.65,-r*.67,1.3*r,2);
-      if (selected && j===0) {
-        ctx.strokeStyle="#fff";
-        ctx.lineWidth=2;
-        ctx.beginPath();
-        const size = r + 3 + Math.sin(time*.005);
-        ctx.roundRect(-size,-size,size*2,size*2,5);
-        ctx.stroke();
-        ctx.fillStyle="#fff";
-        ctx.beginPath();
-        ctx.moveTo(-5,r+16); ctx.lineTo(0,r+11); ctx.lineTo(5,r+16);
-        ctx.fill();
-      }
-      ctx.restore();
-    }
+    if (t.state==="cleared") continue;
+    ctx.shadowColor=t.color;
+    ctx.shadowBlur=8;
+    ctx.fillStyle=t.state==="queued" ? "#fff" : t.color;
+    ctx.beginPath();
+    ctx.roundRect(posX(t)-r,rowY(t.row)-r,r*2,r*2,r*.35);
+    ctx.fill();
+    ctx.shadowBlur=0;
   }
   if (!shot && !queue.length && available(targets[aim])) {
     const t = targets[aim];
+    ctx.strokeStyle="#fff";
+    ctx.lineWidth=1.6;
+    ctx.beginPath();
+    ctx.arc(posX(t),rowY(t.row),r+3+Math.sin(time*.005),0,Math.PI*2);
+    ctx.stroke();
+    ctx.lineWidth=1;
     ctx.setLineDash([3,6]);
     ctx.strokeStyle="#f3dfffbb";
     ctx.beginPath();
-    ctx.moveTo(posX(t),rowY(bottom(t))+r+21);
+    ctx.moveTo(posX(t),rowY(t.row)+r+5);
     ctx.lineTo(posX(t),shipY-32);
     ctx.stroke();
   }
   if (shot) {
     const x = posX(shot.target);
-    const y = mix(shipY-20,rowY(bottom(shot.target)),shot.progress);
+    const y = mix(shipY-20,rowY(shot.target.row),shot.progress);
     ctx.shadowColor=shot.target.color;
     ctx.shadowBlur=12;
     ctx.fillStyle="#fff";
     ctx.fillRect(x-2,y,4,20);
   }
   for (const p of debris) {
+    if (p.points) {
+      ctx.globalAlpha = Math.min(1,p.life*3);
+      ctx.fillStyle="#ebfff0";
+      ctx.fillText("+"+p.points,p.x,p.y-10);
+      continue;
+    }
     ctx.globalAlpha = p.life/.42;
     ctx.fillStyle=p.color;
     ctx.fillRect(p.x,p.y,p.life*13,p.life*13);

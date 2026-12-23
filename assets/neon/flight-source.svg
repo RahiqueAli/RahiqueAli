@@ -20,7 +20,7 @@
     <g transform="translate(568 6)">
       <rect x="0" y="0" width="160" height="38" rx="9" fill="#190926" stroke="#e597fa" stroke-width="1.5" style="filter:drop-shadow(0 0 3px #a646c6)"/>
       <path d="M21 13l-6 6 6 6m10-12 6 6-6 6m-3-14-4 16" fill="none" stroke="#73f4ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-      <text x="46" y="24" font-family="Arial,sans-serif" font-weight="bold" font-size="15" fill="#f8e6ff">Game source</text>
+      <text x="44" y="24" font-family="Arial,sans-serif" font-weight="bold" font-size="14" fill="#f8e6ff">Game source</text>
       <path d="M139 24l9-9h-8m8 0v8" fill="none" stroke="#ff9adb" stroke-width="1.8" stroke-linecap="round"/>
     </g>
   </g>

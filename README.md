@@ -1,9 +1,9 @@
 <p align="center">
-  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/skyline.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/c18654e1fa58a2c2f19eebe59be2c33b5b219f94/assets/neon/skyline.svg?v=7f632c052549" alt="Rahique Ali · Neon Skyline"></a>
+  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/skyline.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/11fa5b34f50b35c26f7faf48792ac5417b7a45b1/assets/neon/skyline.svg?v=bfad54f837e1" alt="Rahique Ali · Neon Skyline"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/about.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/fce86ac5336a565f9971a2b1c905b9f7235a48a1/assets/neon/about.svg?v=f6625e83d441" alt="I’m Rahique Ali, a B.Tech CSE student at the Institute of Engineering and Management. I work on full-stack development for web and mobile."></a>
+  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/about.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/11fa5b34f50b35c26f7faf48792ac5417b7a45b1/assets/neon/about.svg?v=8bdaf100644b" alt="I’m Rahique Ali, a B.Tech CSE student at the Institute of Engineering and Management. I work on full-stack development for web and mobile."></a>
 </p>
 
 ## What I’m working on
@@ -80,19 +80,19 @@ Register → Sign in → Load profile
 </details>
 
 <p align="center">
-  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/toolkit.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/fce86ac5336a565f9971a2b1c905b9f7235a48a1/assets/neon/toolkit.svg?v=6c9bd8e5ead2" alt="My tech stack includes Dart, Flutter, JavaScript, TypeScript, React, Node.js, Express, Python, scikit-learn, PostgreSQL, Firebase, Docker and GitHub."></a>
+  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/toolkit.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/11fa5b34f50b35c26f7faf48792ac5417b7a45b1/assets/neon/toolkit.svg?v=157803bd53ac" alt="My tech stack includes Dart, Flutter, JavaScript, TypeScript, React, Node.js, Express, Python, scikit-learn, PostgreSQL, Firebase, Docker and GitHub."></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/billboards.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/fce86ac5336a565f9971a2b1c905b9f7235a48a1/assets/neon/billboards.svg?v=2b9b4e11a332" alt="Top languages by code volume across my public repositories"></a>
+  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/billboards.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/11fa5b34f50b35c26f7faf48792ac5417b7a45b1/assets/neon/billboards.svg?v=1d4bab7bd1c0" alt="Top languages by code volume across my public repositories"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/nightlife.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/c18654e1fa58a2c2f19eebe59be2c33b5b219f94/assets/neon/nightlife.svg?v=8edd19f17eb8" alt="My last 26 weeks of GitHub activity and contribution streaks"></a>
+  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/nightlife.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/11fa5b34f50b35c26f7faf48792ac5417b7a45b1/assets/neon/nightlife.svg?v=837a3c5de31b" alt="My last 26 weeks of GitHub activity and contribution streaks"></a>
 </p>
 
 <p align="center">
-  <a href="https://rahiqueali.github.io/RahiqueAli/"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/c18654e1fa58a2c2f19eebe59be2c33b5b219f94/assets/neon/signal-flight.svg?v=f261c241e13f" alt="Play Signal Flight. Each glowing box represents one of my GitHub contributions. Tap a stack or aim with the arrows and fire with Space."></a>
+  <a href="https://rahiqueali.github.io/RahiqueAli/"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/11fa5b34f50b35c26f7faf48792ac5417b7a45b1/assets/neon/signal-flight.svg?v=33f5a814bbe9" alt="Play Signal Flight. Each glowing box represents one of my GitHub contributions. Tap a stack or aim with the arrows and fire with Space."></a>
 </p>
 <p align="center">
   <a href="https://rahiqueali.github.io/RahiqueAli/"><strong>Play Signal Flight ↗</strong></a> ·
@@ -101,26 +101,26 @@ Register → Sign in → Load profile
 </p>
 
 <p align="center">
-  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/profile-signal.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/c18654e1fa58a2c2f19eebe59be2c33b5b219f94/assets/neon/profile-signal.svg?v=e6f0953cbf34" alt="My GitHub statistics and weekly contribution totals for the last year"></a>
+  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/profile-signal.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/11fa5b34f50b35c26f7faf48792ac5417b7a45b1/assets/neon/profile-signal.svg?v=eaa94cbbc258" alt="My GitHub statistics and weekly contribution totals for the last year"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/snake.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/c18654e1fa58a2c2f19eebe59be2c33b5b219f94/assets/neon/snake.svg?v=cf98941db619" alt="Contribution Snake"></a>
+  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/snake.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/11fa5b34f50b35c26f7faf48792ac5417b7a45b1/assets/neon/snake.svg?v=2ac4dbe896bc" alt="Contribution Snake"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/quote.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/fce86ac5336a565f9971a2b1c905b9f7235a48a1/assets/neon/quote.svg?v=49daccc937be" alt="“Talk is cheap. Show me the code.” — Linus Torvalds"></a>
+  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/quote.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/11fa5b34f50b35c26f7faf48792ac5417b7a45b1/assets/neon/quote.svg?v=8cf1715b38a4" alt="“Talk is cheap. Show me the code.” — Linus Torvalds"></a>
 </p>
 
 ## Connect with me
 
 <p align="center">
-  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/linkedin.svg"><img src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/fce86ac5336a565f9971a2b1c905b9f7235a48a1/assets/neon/linkedin.svg?v=4f810a475f27" width="48%" alt="Rahique Ali on LinkedIn"></a>
-  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/mail.svg"><img src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/fce86ac5336a565f9971a2b1c905b9f7235a48a1/assets/neon/mail.svg?v=a03afa41695f" width="48%" alt="Email rahiqueali1@gmail.com"></a>
+  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/linkedin.svg"><img src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/11fa5b34f50b35c26f7faf48792ac5417b7a45b1/assets/neon/linkedin.svg?v=561d64a61250" width="48%" alt="Rahique Ali on LinkedIn"></a>
+  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/mail.svg"><img src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/11fa5b34f50b35c26f7faf48792ac5417b7a45b1/assets/neon/mail.svg?v=69a948ac79ba" width="48%" alt="Email rahiqueali1@gmail.com"></a>
 </p>
 
 [LinkedIn](https://www.linkedin.com/in/rahique-ali-78104a290/) · [rahiqueali1@gmail.com](mailto:rahiqueali1@gmail.com) · [GitHub](https://github.com/RahiqueAli) · [Browse my repositories](https://github.com/RahiqueAli?tab=repositories)
 
 <p align="center">
-  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/farewell.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/fce86ac5336a565f9971a2b1c905b9f7235a48a1/assets/neon/farewell.svg?v=ca379436cfff" alt="Thanks for visiting!"></a>
+  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/farewell.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/11fa5b34f50b35c26f7faf48792ac5417b7a45b1/assets/neon/farewell.svg?v=9dd113588f49" alt="Thanks for visiting!"></a>
 </p>

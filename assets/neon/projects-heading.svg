@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="88" viewBox="0 0 760 88" role="img">
+  <title>What I’m working on</title>
+  <defs>
+    <linearGradient id="night" x2=".15" y2="1"><stop stop-color="#110820"/><stop offset="1" stop-color="#230d37"/></linearGradient>
+    <radialGradient id="glow" cx=".78" cy=".23" r=".63"><stop stop-color="#7535c5" stop-opacity=".63"/><stop offset="1" stop-color="#482494" stop-opacity="0"/></radialGradient>
+    <linearGradient id="aurora" x2=".94" y2=".38"><stop stop-color="#93faff"/><stop offset=".55" stop-color="#dbb2ff"/><stop offset="1" stop-color="#ff91d9"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#cfadff" opacity=".06"/></pattern>
+    <path id="star" d="M0-7Q.6-.6 5 0Q.6.6 0 7Q-.6.6-5 0Q-.6-.6 0-7"/>
+  </defs>
+  <style>
+    .lit, .signal {filter:drop-shadow(0 0 4px #d578ff)}
+    .signal {animation: send 3.6s linear infinite}
+    .twinkle {animation: shine 3s ease-in-out infinite alternate}
+    .accent {animation: tint 4.6s ease-in-out infinite alternate}
+    .edge {animation: trace 12s ease-in-out infinite alternate}
+    @keyframes send {to {stroke-dashoffset:-314}}
+    @keyframes shine {from {opacity:.3} to {opacity:1}}
+    @keyframes tint {0% {fill:#dcb3ff} 50% {fill:#ffacdf} 100% {fill:#9fedff}}
+    @keyframes trace {to {stroke-dashoffset:-644}}
+    .left, .right {animation: open 3.6s ease-in-out infinite}
+    .slash {animation: type 3.6s ease-in-out infinite}
+    @keyframes open {0%,75%,100% {transform:translateX(0)} 86% {transform:translateX(-6px)}}
+    @keyframes type {0%,75%,100% {stroke-dashoffset:0} 86% {stroke-dashoffset:39}}
+    @media (prefers-reduced-motion:reduce) {* {animation:none !important}}
+  </style>
+  <rect x="3" y="3" width="754" height="82" fill="url(#night)"/>
+  <rect x="3" y="3" width="754" height="82" fill="url(#glow)"/>
+  <rect x="3" y="3" width="754" height="82" fill="url(#grid)" stroke="#8356b5"/>
+  <path class="edge" d="M3 3H757M757 85H3" stroke="#ffd0ef" stroke-width="1.8" stroke-dasharray="110 644"/>
+  <g fill="#fff0ff">
+    <circle cx="443" cy="78" r="1" opacity="0.28"/>
+    <circle cx="595" cy="17" r="0.6" opacity="0.65"/>
+    <circle cx="695" cy="19" r="0.6" opacity="0.28"/>
+    <circle cx="669" cy="19" r="1" opacity="0.65"/>
+    <circle cx="172" cy="75" r="1" opacity="0.65"/>
+    <circle cx="181" cy="20" r="0.8" opacity="0.28"/>
+    <circle cx="455" cy="14" r="0.8" opacity="0.28"/>
+    <circle cx="717" cy="11" r="0.6" opacity="0.65"/>
+    <circle cx="157" cy="69" r="1" opacity="0.42"/>
+    <circle cx="308" cy="13" r="1" opacity="0.65"/>
+    <circle cx="555" cy="74" r="0.6" opacity="0.65"/>
+    <circle cx="628" cy="13" r="0.6" opacity="0.65"/>
+    <circle cx="519" cy="71" r="0.8" opacity="0.28"/>
+    <circle cx="387" cy="77" r="0.6" opacity="0.28"/>
+    <circle cx="337" cy="9" r="0.6" opacity="0.65"/>
+    <circle cx="573" cy="74" r="1" opacity="0.28"/>
+    <circle cx="104" cy="77" r="1" opacity="0.65"/>
+    <circle cx="118" cy="9" r="0.8" opacity="0.42"/>
+    <circle cx="573" cy="12" r="0.8" opacity="0.42"/>
+    <circle cx="436" cy="17" r="1" opacity="0.28"/>
+    <circle cx="668" cy="78" r="1" opacity="0.28"/>
+    <use class="twinkle" href="#star" x="380" y="30"/>
+    <use class="twinkle" style="animation-delay:-2s" href="#star" x="620" y="20"/>
+    <use class="twinkle" style="animation-delay:-1s" href="#star" x="642" y="68"/>
+  </g>
+  <text x="32" y="55" font-family="Georgia,serif" font-size="33" fill="#fff6ff">What I’m <tspan class="accent" font-style="italic" fill="#ddb7ff">working on</tspan></text>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M414 44H492L509 27H567L584 44H639M510 61H547L556 52H609" stroke="#c999fc" stroke-opacity=".47" stroke-width="1.5"/>
+    <path d="M414 44H492L509 27H567L584 44H639M510 61H547L556 52H609" class="signal" stroke="#82f7ff" stroke-width="2.3" stroke-dasharray="24 290"/>
+    <g fill="#ffd0fa"><circle cx="414" cy="44" r="2.5"/><circle cx="510" cy="61" r="2.5"/><circle cx="609" cy="52" r="2.5"/><circle cx="639" cy="44" r="3"/></g>
+    <g stroke-width="4" class="lit">
+      <path class="left" stroke="#82f7ff" d="M678 32L664 44L678 56"/>
+      <path class="slash" stroke="#fff1ff" stroke-dasharray="39" d="M697 27L685 61"/>
+      <g transform="translate(1382 0) scale(-1 1)"><path class="right" stroke="#ff90d9" d="M678 32L664 44L678 56"/></g>
+    </g>
+  </g>
+</svg>

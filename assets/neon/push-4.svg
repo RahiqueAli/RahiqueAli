@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="65" viewBox="0 264 760 65" role="img">
+  <title>bidlive-api · 14 May 2026, 17:09 UTC</title>
+  <defs>
+    <linearGradient id="night" x2=".15" y2="1"><stop stop-color="#110820"/><stop offset="1" stop-color="#230d37"/></linearGradient>
+    <radialGradient id="glow" cx=".78" cy=".23" r=".63"><stop stop-color="#7535c5" stop-opacity=".63"/><stop offset="1" stop-color="#482494" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#cfadff" opacity=".06"/></pattern>
+  </defs>
+  <g>
+    <rect x="3" y="3" width="754" height="323" fill="url(#night)"/>
+    <rect x="3" y="3" width="754" height="323" fill="url(#glow)"/>
+    <rect x="3" y="3" width="754" height="323" fill="url(#grid)"/>
+    <path d="M3 3V326M757 3V326" stroke="#8356b5"/>
+    
+    <g transform="translate(0 288)">
+      <path d="M45 -24V0" stroke="#9263cb" stroke-width="2"/>
+      <circle cx="45" r="7" stroke="#90efff" stroke-width="1.6" fill="#211137"/>
+      <circle cx="45" r="3" fill="#90efff" style="filter:drop-shadow(0 0 3px #90efff)"/>
+      <text x="72" y="6" font-family="monospace" font-size="17" fill="#fff5ff">bidlive-api</text>
+      <text x="679" y="5" text-anchor="end" font-family="monospace" font-size="15" fill="#e1c8ff">14 May 2026, 17:09 UTC</text>
+      <path d="M710 7l14-14m-13 0h13V6" fill="none" stroke="#90efff" stroke-width="2"/>
+      <g transform="translate(0 -24)"></g>
+    </g>
+    <path d="M3 326H757" stroke="#8356b5"/>
+  </g>
+</svg>

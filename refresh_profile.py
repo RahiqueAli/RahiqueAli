@@ -265,20 +265,83 @@ def project_cards():
     return set(re.findall(r'<a href="https://github.com/[\w-]+/([\w.-]+)"><img ', text))
 
 
+def push_card_row(index, name, stamp, last):
+    # Separate, flush SVG slices let every repository keep its own README link.
+    y = 0 if index == 0 else 72 + index * 48
+    height = 48 + (72 if not index else 0) + (17 if last else 0)
+    center = 96 if not index else y + 24
+    header = """
+    <text x="32" y="46" fill="#fff6ff" font-family="Georgia,serif" font-size="30">Latest <tspan fill="#ddb7ff" font-style="italic">public pushes</tspan></text>
+    <g fill="none" stroke="#f894df" stroke-width="2" stroke-linecap="round">
+      <path d="M605 34h29l8-10 9 21 11-29 10 18h42"/>
+      <circle cx="720" cy="34" r="5" fill="#ff93de"/>
+    </g>
+    <path d="M32 63H728" stroke="#8764a2" opacity=".65"/>
+    <path d="M3 3H757" stroke="#8356b5"/>
+    <path d="M45 3H151" stroke="#ffd0ef" stroke-width="1.8"/>
+    """ if not index else ""
+    bottom = f'<path d="M3 {y+height-3}H757" stroke="#8356b5"/>' if last else ""
+    divider = "" if last else '<path d="M72 47.5H728" stroke="#aa83d6" opacity=".16"/>'
+    color = "#ff8bcb" if not index else "#90efff"
+    start, end = (0 if not index else -24), (0 if last else 24)
+    display = name if len(name) <= 31 else name[:30] + "…"
+    badge = """<rect x="336" y="12" width="74" height="24" rx="12" fill="#421d4c" stroke="#b4609f"/>
+        <text x="373" y="28" text-anchor="middle" font-family="monospace" font-size="12" fill="#ffb4e4">LATEST</text>""" if not index and len(name) <= 22 else ""
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="760" height="{height}" viewBox="0 {y} 760 {height}" role="img">
+  <title>{name} · {stamp}</title>
+  <defs>
+    <linearGradient id="night" x2=".15" y2="1"><stop stop-color="#110820"/><stop offset="1" stop-color="#230d37"/></linearGradient>
+    <radialGradient id="glow" cx=".78" cy=".23" r=".63"><stop stop-color="#7535c5" stop-opacity=".63"/><stop offset="1" stop-color="#482494" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#cfadff" opacity=".06"/></pattern>
+  </defs>
+  <g>
+    <rect x="3" y="3" width="754" height="323" fill="url(#night)"/>
+    <rect x="3" y="3" width="754" height="323" fill="url(#glow)"/>
+    <rect x="3" y="3" width="754" height="323" fill="url(#grid)"/>
+    <path d="M3 3V326M757 3V326" stroke="#8356b5"/>
+    {header}
+    <g transform="translate(0 {center})">
+      <path d="M45 {start}V{end}" stroke="#9263cb" stroke-width="2"/>
+      <circle cx="45" r="7" stroke="{color}" stroke-width="1.6" fill="#211137"/>
+      <circle cx="45" r="3" fill="{color}" style="filter:drop-shadow(0 0 3px {color})"/>
+      <text x="72" y="6" font-family="monospace" font-size="17" fill="#fff5ff">{display}</text>
+      <text x="679" y="5" text-anchor="end" font-family="monospace" font-size="15" fill="#e1c8ff">{stamp}</text>
+      <path d="M710 7l14-14m-13 0h13V6" fill="none" stroke="{color}" stroke-width="2"/>
+      <g transform="translate(0 -24)">{badge}{divider}</g>
+    </g>
+    {bottom}
+  </g>
+</svg>"""
+
+
 def recent_pushes(user):
     # Exclude the profile itself, since the refresh bot regularly pushes there.
     repos = [r for r in user["repositories"]["nodes"]
              if r["name"].lower() != user["login"].lower() and r.get("pushedAt")]
     repos.sort(key=lambda r: (r["pushedAt"], r["name"]), reverse=True)
-    lines = ["<details>", "<summary>Latest public repository pushes</summary>", ""]
-    for r in repos[:5]:
-        name = r["name"]
+    previous = Path("README.md").read_text(encoding="utf8")
+    rows = []
+    for i, repo in enumerate(repos[:5]):
+        name = repo["name"]
         if not re.fullmatch(r"[\w.-]+", name):
             raise ValueError("Unexpected repository name")
-        ts = datetime.fromisoformat(r["pushedAt"].replace("Z", "+00:00"))
-        lines.append(f"- [`{name}`](https://github.com/{user['login']}/{name}) · {ts:%d %b %Y, %H:%M} UTC")
-    lines.extend(["", "</details>"])
-    return "\n".join(lines) if repos else ""
+        ts = datetime.fromisoformat(repo["pushedAt"].replace("Z", "+00:00"))
+        stamp = ts.strftime("%d %b %Y, %H:%M UTC")
+        last = i == min(len(repos), 5) - 1
+        svg = push_card_row(i, name, stamp, last)
+        ET.fromstring(svg)
+        key = f"push-{i}"
+        path = ASSETS / (key + ".svg")
+        path.write_text(svg, encoding="utf8")
+        version = sha256(svg.encode()).hexdigest()[:12]
+        suffix = f"/{path.as_posix()}?v={version}"
+        pinned = re.search(re.escape(RAW) + r"[0-9a-f]{40}" + re.escape(suffix), previous)
+        src = pinned[0] if pinned else RAW + "main" + suffix
+        align = "" if last else ' align="left"'
+        link = f"https://github.com/{user['login']}/{name}"
+        rows.append(f'<a title="Open {name}" href="{link}"><img{align} width="100%" '
+                    f'src="{src}" alt="{name} · {stamp}"></a>')
+    return '<p align="center">\n  ' + "".join(rows) + '\n</p>' if rows else ""
 
 
 def render(user):

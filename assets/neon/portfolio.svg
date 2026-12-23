@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="748" height="96" viewBox="0 0 748 96" role="img">
+  <title>Portfolio · Drive the Night Circuit</title>
+  <defs>
+    <linearGradient id="night" x2=".15" y2="1">
+      <stop stop-color="#110820"/>
+      <stop offset="1" stop-color="#230d37"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".78" cy=".23" r=".63">
+      <stop stop-color="#7535c5" stop-opacity=".63"/>
+      <stop offset="1" stop-color="#482494" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="line">
+      <stop stop-color="#d8b5ff" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#994dee" stop-opacity=".04"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#cfadff" opacity=".06"/>
+    </pattern>
+    <clipPath id="outline">
+      <rect x="3" y="3" width="742" height="90"/>
+    </clipPath>
+  </defs>
+  <style>
+.trace{stroke-dasharray:24 295;animation:lap 4.8s linear infinite;filter:drop-shadow(0 0 3px #ff69b5)}
+@keyframes lap{from{stroke-dashoffset:24}to{stroke-dashoffset:-295}}
+@media(prefers-reduced-motion:reduce){.trace{animation:none}}
+  </style>
+  <g clip-path="url(#outline)">
+    <rect width="748" height="96" fill="url(#night)"/>
+    <rect width="748" height="96" fill="url(#glow)"/>
+    <rect width="748" height="96" fill="url(#grid)"/>
+    <g fill="#ead8ff" opacity=".65">
+      <circle cx="151" cy="14" r="1"/><circle cx="326" cy="23" r="1.4"/>
+      <circle cx="456" cy="68" r="1.1"/><circle cx="591" cy="14" r="1"/>
+      <circle cx="605" cy="77" r="1.4"/><circle cx="692" cy="21" r="1.1"/>
+      <path d="M396 18l1 4 4 1-4 1-1 4-1-4-4-1 4-1zM264 72l1 4 4 1-4 1-1 4-1-4-4-1 4-1z"/>
+    </g>
+    <g transform="translate(25 30)" fill="none" stroke="#ff82cf" stroke-width="2.6" stroke-linejoin="round">
+      <rect width="39" height="33" rx="5" fill="#190926"/>
+      <path d="M0 10h39M6 5h3m3 0h3M9 16l6 5-6 5m10 0h10"/>
+    </g>
+    <text x="82" y="38" font-size="14" fill="#fa98d1" font-family="monospace" letter-spacing="1.2">PORTFOLIO</text>
+    <text x="82" y="66" font-size="19" fill="#fff" font-family="sans-serif">Drive the Night Circuit ↗</text>
+    <g fill="none" stroke-linecap="round">
+      <path id="road" d="M356 59h85C477 59 460 31 500 31h38C573 31 566 59 602 59H661" stroke="#ac70e4" stroke-width="2"/>
+      <path d="M356 59h85C477 59 460 31 500 31h38C573 31 566 59 602 59H661" class="trace" pathLength="295" stroke="#ff8edb" stroke-width="3"/>
+      <path d="M356 67h85C477 67 460 39 500 39h38C573 39 566 67 602 67H661" stroke="#79efff" stroke-dasharray="5 6"/>
+    </g>
+    <path d="M674 25v46" stroke="#ff94d7" stroke-width="3"/>
+    <path fill="#fff5ff" d="M676 26h40v24h-40z"/>
+    <path fill="#281144" d="M676 26h8v8h-8zM692 26h8v8h-8zM708 26h8v8h-8zM684 34h8v8h-8zM700 34h8v8h-8zM676 42h8v8h-8zM692 42h8v8h-8zM708 42h8v8h-8z"/>
+  </g>
+  <rect x="3" y="3" width="742" height="90" stroke="#8356b5" fill="none" opacity=".66"/>
+  <style>
+.rim{fill:none;stroke:#ffd0ef;stroke-width:1.6;stroke-dasharray:8 92;stroke-linecap:round;animation:rim 11s linear infinite}
+@keyframes rim{to{stroke-dashoffset:-100}}
+@media (prefers-reduced-motion:reduce){.rim{display:none}}
+  </style>
+  <rect class="rim" x="3" y="3" width="742" height="90" pathLength="100" style="animation-delay:-4.4s" />
+</svg>

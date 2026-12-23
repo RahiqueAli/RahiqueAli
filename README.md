@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/skyline.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/1eaf107afecba3167e72826b3b7499b420841d79/assets/neon/skyline.svg?v=ce5c4da5583a" alt="Rahique Ali · Neon Skyline"></a>
+  <a href="https://rahiqueali.github.io/portfolio/"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/1b43bcd2bb4d63bf03557d2cc5744be977abf2d9/assets/neon/skyline.svg?v=c54fa95679f1" alt="Rahique Ali · Open my interactive portfolio"></a>
 </p>
 
 <p align="center">

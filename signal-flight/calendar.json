@@ -1,8 +1,8 @@
 {
   "start": "2025-12-21",
-  "through": "2026-12-23",
+  "through": "2026-12-24",
   "columns": 53,
-  "lastRow": 3,
+  "lastRow": 4,
   "months": [
     {
       "col": 0,
@@ -97,6 +97,13 @@
       "date": "2026-12-15",
       "col": 51,
       "row": 2,
+      "count": 5,
+      "color": "#74fa89"
+    },
+    {
+      "date": "2026-12-24",
+      "col": 52,
+      "row": 4,
       "count": 4,
       "color": "#42d26c"
     },

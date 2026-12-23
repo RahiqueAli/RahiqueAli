@@ -91,7 +91,7 @@
 <text x="33" y="92" font-family="Georgia,serif" font-size="45" fill="#fff4ff">BidLive</text>
 <path d="M789 43l17-17m-16 0h16v16" fill="none" stroke="#f5c4fa" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 <g font-family="Arial,sans-serif" font-size="18" fill="#eadcf1"><text x="34" y="126">Follow the leading price, place a bid, or set a</text><text x="34" y="149">maximum and let auto-bidding take over.</text></g>
-<g font-family="monospace"><rect x="34" y="196" width="94.4" height="29" rx="14" fill="#281338" stroke="#683679"/><text x="46" y="215" font-size="14" fill="#ecd9ff">Dart 74%</text><rect x="136.4" y="196" width="85.60000000000001" height="29" rx="14" fill="#281338" stroke="#683679"/><text x="148.4" y="215" font-size="14" fill="#ecd9ff">Flutter</text><rect x="230.0" y="196" width="94.4" height="29" rx="14" fill="#281338" stroke="#683679"/><text x="242.0" y="215" font-size="14" fill="#ecd9ff">Firebase</text></g>
+<g font-family="monospace"><rect x="34" y="196" width="94.4" height="29" rx="14" fill="#281338" stroke="#683679"/><text x="46" y="215" font-size="14" fill="#ecd9ff">Dart 73%</text><rect x="136.4" y="196" width="85.60000000000001" height="29" rx="14" fill="#281338" stroke="#683679"/><text x="148.4" y="215" font-size="14" fill="#ecd9ff">Flutter</text><rect x="230.0" y="196" width="94.4" height="29" rx="14" fill="#281338" stroke="#683679"/><text x="242.0" y="215" font-size="14" fill="#ecd9ff">Firebase</text></g>
 <svg x="513" y="44" width="278" height="176" class="art bids" viewBox="0 0 228 144" aria-hidden="true">
         <defs>
           <linearGradient id="bid-bars" x2="0" y2="1">

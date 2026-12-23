@@ -63,7 +63,7 @@
       "col": 20,
       "row": 4,
       "count": 4,
-      "color": "#24a553"
+      "color": "#74fa89"
     },
     {
       "date": "2026-05-13",
@@ -77,34 +77,34 @@
       "col": 21,
       "row": 6,
       "count": 2,
-      "color": "#137947"
+      "color": "#24a553"
     },
     {
       "date": "2026-12-19",
       "col": 51,
       "row": 6,
       "count": 6,
-      "color": "#24a553"
+      "color": "#74fa89"
     },
     {
       "date": "2026-12-18",
       "col": 51,
       "row": 5,
       "count": 2,
-      "color": "#137947"
+      "color": "#24a553"
     },
     {
       "date": "2026-12-15",
       "col": 51,
       "row": 2,
       "count": 4,
-      "color": "#24a553"
+      "color": "#74fa89"
     },
     {
       "date": "2026-12-23",
       "col": 52,
       "row": 3,
-      "count": 12,
+      "count": 16,
       "color": "#74fa89"
     },
     {
@@ -112,14 +112,14 @@
       "col": 52,
       "row": 2,
       "count": 7,
-      "color": "#42d26c"
+      "color": "#74fa89"
     },
     {
       "date": "2026-12-20",
       "col": 52,
       "row": 0,
       "count": 3,
-      "color": "#137947"
+      "color": "#42d26c"
     }
   ]
 }

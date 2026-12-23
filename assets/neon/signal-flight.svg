@@ -17,7 +17,7 @@
       <path d="M32 0H0V32" fill="none" stroke="#cfadff" opacity=".06" />
     </pattern>
     <clipPath id="outline">
-      <rect x="3" y="3" width="754" height="303" />
+      <rect x="3" y="3" width="754" height="306" />
     </clipPath>
   </defs>
   <style>#ra-ship{transform:translateX(380px);animation:flight 8.360s ease-in-out infinite}
@@ -676,11 +676,11 @@
       </g>
     </g>
   </g>
-  <rect x="3" y="3" width="754" height="303" stroke="#8356b5" fill="none" opacity=".66" />
+  <path d="M3 309V3H757V309" fill="none" stroke="#8356b5" opacity=".66" />
   <style>
 .rim{fill:none;stroke:#ffd0ef;stroke-width:1.6;stroke-dasharray:8 92;stroke-linecap:round;animation:rim 11s linear infinite}
 @keyframes rim{to{stroke-dashoffset:-100}}
 @media (prefers-reduced-motion:reduce){.rim{display:none}}
   </style>
-  <rect class="rim" x="3" y="3" width="754" height="303" pathLength="100" style="animation-delay:-5.8s" />
+  <path class="rim" d="M3 309V3H757V309" pathLength="100" style="animation-delay:-5.8s" />
 </svg>

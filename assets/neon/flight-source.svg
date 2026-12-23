@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="59" viewBox="0 0 760 59" role="img">
+  <title>Signal Flight · Game source</title>
+  <defs>
+    <linearGradient id="night" x2=".15" y2="1">
+      <stop stop-color="#110820"/><stop offset="1" stop-color="#230d37"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse" y="-21">
+      <path d="M32 0H0V32" fill="none" stroke="#cfadff" opacity=".06"/>
+    </pattern>
+    <linearGradient id="trace">
+      <stop stop-color="#743fb7" stop-opacity="0"/><stop offset="1" stop-color="#de94ff"/>
+    </linearGradient>
+    <clipPath id="panel"><rect x="3" y="0" width="754" height="56"/></clipPath>
+  </defs>
+  <g clip-path="url(#panel)">
+    <rect width="760" height="309" y="-253" fill="url(#night)"/>
+    <rect width="760" height="56" fill="url(#grid)"/>
+    <path d="M32 25H492l8-8 15 15 7-7h31" fill="none" stroke="url(#trace)" stroke-width="1.3"/>
+    <circle cx="553" cy="25" r="2.6" fill="#ffa3e2"/>
+    <g transform="translate(568 6)">
+      <rect x="0" y="0" width="160" height="38" rx="9" fill="#190926" stroke="#e597fa" stroke-width="1.5" style="filter:drop-shadow(0 0 3px #a646c6)"/>
+      <path d="M21 13l-6 6 6 6m10-12 6 6-6 6m-3-14-4 16" fill="none" stroke="#73f4ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="46" y="24" font-family="Arial,sans-serif" font-weight="bold" font-size="15" fill="#f8e6ff">Game source</text>
+      <path d="M139 24l9-9h-8m8 0v8" fill="none" stroke="#ff9adb" stroke-width="1.8" stroke-linecap="round"/>
+    </g>
+  </g>
+  <path d="M3 0V56H757V0" fill="none" stroke="#8356b5" opacity=".66"/>
+</svg>

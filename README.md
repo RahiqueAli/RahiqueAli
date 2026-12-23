@@ -115,7 +115,7 @@ Register → Sign in → Load profile
 ## Connect with me
 
 <p align="center">
-  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/linkedin.svg"><img src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/11fa5b34f50b35c26f7faf48792ac5417b7a45b1/assets/neon/linkedin.svg?v=561d64a61250" width="48%" alt="Rahique Ali on LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/rahique-ali-78104a290/"><img src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/11fa5b34f50b35c26f7faf48792ac5417b7a45b1/assets/neon/linkedin.svg?v=561d64a61250" width="48%" alt="Rahique Ali on LinkedIn"></a>
   <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/mail.svg"><img src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/11fa5b34f50b35c26f7faf48792ac5417b7a45b1/assets/neon/mail.svg?v=69a948ac79ba" width="48%" alt="Email rahiqueali1@gmail.com"></a>
 </p>
 

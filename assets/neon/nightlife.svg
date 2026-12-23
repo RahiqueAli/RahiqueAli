@@ -262,7 +262,7 @@
     <text x="516" y="150" font-size="13" fill="#d5b3ef" font-family="monospace">LONGEST RUN</text>
     <text x="516" y="174" font-size="21" fill="#fff" font-family="sans-serif" font-weight="700" id="longest">3 days</text>
     <text x="516" y="204" font-size="13" fill="#d5b3ef" font-family="monospace">LAST 12 MONTHS</text>
-    <text x="516" y="228" font-size="21" fill="#fff" font-family="sans-serif" font-weight="700" id="night-total">34</text>
+    <text x="516" y="228" font-size="21" fill="#fff" font-family="sans-serif" font-weight="700" id="night-total">36</text>
     <g transform="translate(586 10)">
       <g class="rm-luna">
         <path d="M111 4a17 17 0 1 0 15 27A16 16 0 0 1 111 4Z" fill="#ffdb94" />

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="309" viewBox="0 0 760 309" role="img">
-  <title>Signal Flight · 34 GitHub contributions</title>
+  <title>Signal Flight · 36 GitHub contributions</title>
   <defs>
     <linearGradient id="night" x2=".15" y2="1">
       <stop stop-color="#110820" />
@@ -20,94 +20,100 @@
       <rect x="3" y="3" width="754" height="303" />
     </clipPath>
   </defs>
-  <style>#ra-ship{transform:translateX(380px);animation:flight 12.038s ease-in-out infinite}
-@keyframes flight{0.0000%{transform:translateX(380px)}8.7224%{transform:translateX(80px)}20.1861%{transform:translateX(80px)}23.5089%{transform:translateX(200px)}40.6048%{transform:translateX(200px)}43.9276%{transform:translateX(320px)}50.3572%{transform:translateX(320px)}53.6800%{transform:translateX(440px)}67.8850%{transform:translateX(440px)}71.2078%{transform:translateX(560px)}75.3447%{transform:translateX(560px)}78.6676%{transform:translateX(680px)}87.5395%{transform:translateX(680px)}95.0158%{transform:translateX(380px)}}
+  <style>#ra-ship{transform:translateX(380px);animation:flight 12.716s ease-in-out infinite}
+@keyframes flight{0.0000%{transform:translateX(380px)}8.2573%{transform:translateX(80px)}24.4416%{transform:translateX(80px)}27.5873%{transform:translateX(200px)}43.7716%{transform:translateX(200px)}46.9173%{transform:translateX(320px)}53.0041%{transform:translateX(320px)}56.1497%{transform:translateX(440px)}69.5974%{transform:translateX(440px)}72.7430%{transform:translateX(560px)}76.6593%{transform:translateX(560px)}79.8050%{transform:translateX(680px)}88.2038%{transform:translateX(680px)}95.2815%{transform:translateX(380px)}}
 .bolt,.burst{opacity:0}.box{filter:drop-shadow(0 0 4px currentColor)}
 .jet{transform-origin:0 8px;animation:jet .2s ease-in-out alternate infinite}
 @keyframes jet{to{transform:scaleY(.55)}}
 .rm-warp{animation:warp 2s linear infinite;opacity:0}
 @keyframes warp{25%{opacity:.65}85%,100%{opacity:0;transform:translateY(45px)}}
-@keyframes bolt0{0%,8.7224%{opacity:0;transform:translateY(26px)}8.7639%{opacity:1}9.8023%{opacity:1;transform:translateY(0)}9.8438%,100%{opacity:0}}
-@keyframes box0{0%,9.7608%{opacity:1}9.8023%,100%{opacity:0}}
-@keyframes burst0{0%,9.7608%{opacity:0;transform:scale(.4)}9.8023%{opacity:1;transform:scale(.5)}12.1283%,100%{opacity:0;transform:scale(1.8)}}
-@keyframes bolt1{0%,10.7161%{opacity:0;transform:translateY(46px)}10.7576%{opacity:1}11.9455%{opacity:1;transform:translateY(0)}11.9870%,100%{opacity:0}}
-@keyframes box1{0%,11.9040%{opacity:1}11.9455%,100%{opacity:0}}
-@keyframes burst1{0%,11.9040%{opacity:0;transform:scale(.4)}11.9455%{opacity:1;transform:scale(.5)}14.2715%,100%{opacity:0;transform:scale(1.8)}}
-@keyframes bolt2{0%,12.8593%{opacity:0;transform:translateY(66px)}12.9008%{opacity:1}14.2382%{opacity:1;transform:translateY(0)}14.2798%,100%{opacity:0}}
-@keyframes box2{0%,14.1967%{opacity:1}14.2382%,100%{opacity:0}}
-@keyframes burst2{0%,14.1967%{opacity:0;transform:scale(.4)}14.2382%{opacity:1;transform:scale(.5)}16.5642%,100%{opacity:0;transform:scale(1.8)}}
-@keyframes bolt3{0%,15.1520%{opacity:0;transform:translateY(86px)}15.1936%{opacity:1}16.6805%{opacity:1;transform:translateY(0)}16.7220%,100%{opacity:0}}
-@keyframes box3{0%,16.6390%{opacity:1}16.6805%,100%{opacity:0}}
-@keyframes burst3{0%,16.6390%{opacity:0;transform:scale(.4)}16.6805%{opacity:1;transform:scale(.5)}19.0065%,100%{opacity:0;transform:scale(1.8)}}
-@keyframes bolt4{0%,17.5943%{opacity:0;transform:translateY(106px)}17.6358%{opacity:1}19.2723%{opacity:1;transform:translateY(0)}19.3138%,100%{opacity:0}}
-@keyframes box4{0%,19.2308%{opacity:1}19.2723%,100%{opacity:0}}
-@keyframes burst4{0%,19.2308%{opacity:0;transform:scale(.4)}19.2723%{opacity:1;transform:scale(.5)}21.5983%,100%{opacity:0;transform:scale(1.8)}}
-@keyframes bolt5{0%,23.5089%{opacity:0;transform:translateY(26px)}23.5504%{opacity:1}24.5888%{opacity:1;transform:translateY(0)}24.6303%,100%{opacity:0}}
-@keyframes box5{0%,24.5473%{opacity:1}24.5888%,100%{opacity:0}}
-@keyframes burst5{0%,24.5473%{opacity:0;transform:scale(.4)}24.5888%{opacity:1;transform:scale(.5)}26.9148%,100%{opacity:0;transform:scale(1.8)}}
-@keyframes bolt6{0%,25.5026%{opacity:0;transform:translateY(46px)}25.5441%{opacity:1}26.7320%{opacity:1;transform:translateY(0)}26.7736%,100%{opacity:0}}
-@keyframes box6{0%,26.6905%{opacity:1}26.7320%,100%{opacity:0}}
-@keyframes burst6{0%,26.6905%{opacity:0;transform:scale(.4)}26.7320%{opacity:1;transform:scale(.5)}29.0580%,100%{opacity:0;transform:scale(1.8)}}
-@keyframes bolt7{0%,27.6458%{opacity:0;transform:translateY(66px)}27.6873%{opacity:1}29.0248%{opacity:1;transform:translateY(0)}29.0663%,100%{opacity:0}}
-@keyframes box7{0%,28.9832%{opacity:1}29.0248%,100%{opacity:0}}
-@keyframes burst7{0%,28.9832%{opacity:0;transform:scale(.4)}29.0248%{opacity:1;transform:scale(.5)}31.3507%,100%{opacity:0;transform:scale(1.8)}}
-@keyframes bolt8{0%,29.9385%{opacity:0;transform:translateY(86px)}29.9801%{opacity:1}31.4670%{opacity:1;transform:translateY(0)}31.5086%,100%{opacity:0}}
-@keyframes box8{0%,31.4255%{opacity:1}31.4670%,100%{opacity:0}}
-@keyframes burst8{0%,31.4255%{opacity:0;transform:scale(.4)}31.4670%{opacity:1;transform:scale(.5)}33.7930%,100%{opacity:0;transform:scale(1.8)}}
-@keyframes bolt9{0%,32.3808%{opacity:0;transform:translateY(106px)}32.4223%{opacity:1}34.0588%{opacity:1;transform:translateY(0)}34.1003%,100%{opacity:0}}
-@keyframes box9{0%,34.0173%{opacity:1}34.0588%,100%{opacity:0}}
-@keyframes burst9{0%,34.0173%{opacity:0;transform:scale(.4)}34.0588%{opacity:1;transform:scale(.5)}36.3848%,100%{opacity:0;transform:scale(1.8)}}
-@keyframes bolt10{0%,34.9726%{opacity:0;transform:translateY(126px)}35.0141%{opacity:1}36.8001%{opacity:1;transform:translateY(0)}36.8417%,100%{opacity:0}}
-@keyframes box10{0%,36.7586%{opacity:1}36.8001%,100%{opacity:0}}
-@keyframes burst10{0%,36.7586%{opacity:0;transform:scale(.4)}36.8001%{opacity:1;transform:scale(.5)}39.1261%,100%{opacity:0;transform:scale(1.8)}}
-@keyframes bolt11{0%,37.7139%{opacity:0;transform:translateY(146px)}37.7554%{opacity:1}39.6910%{opacity:1;transform:translateY(0)}39.7325%,100%{opacity:0}}
-@keyframes box11{0%,39.6494%{opacity:1}39.6910%,100%{opacity:0}}
-@keyframes burst11{0%,39.6494%{opacity:0;transform:scale(.4)}39.6910%{opacity:1;transform:scale(.5)}42.0169%,100%{opacity:0;transform:scale(1.8)}}
-@keyframes bolt12{0%,43.9276%{opacity:0;transform:translateY(26px)}43.9691%{opacity:1}45.0075%{opacity:1;transform:translateY(0)}45.0490%,100%{opacity:0}}
-@keyframes box12{0%,44.9659%{opacity:1}45.0075%,100%{opacity:0}}
-@keyframes burst12{0%,44.9659%{opacity:0;transform:scale(.4)}45.0075%{opacity:1;transform:scale(.5)}47.3334%,100%{opacity:0;transform:scale(1.8)}}
-@keyframes bolt13{0%,45.9212%{opacity:0;transform:translateY(46px)}45.9628%{opacity:1}47.1507%{opacity:1;transform:translateY(0)}47.1922%,100%{opacity:0}}
-@keyframes box13{0%,47.1092%{opacity:1}47.1507%,100%{opacity:0}}
-@keyframes burst13{0%,47.1092%{opacity:0;transform:scale(.4)}47.1507%{opacity:1;transform:scale(.5)}49.4767%,100%{opacity:0;transform:scale(1.8)}}
-@keyframes bolt14{0%,48.0645%{opacity:0;transform:translateY(66px)}48.1060%{opacity:1}49.4434%{opacity:1;transform:translateY(0)}49.4850%,100%{opacity:0}}
-@keyframes box14{0%,49.4019%{opacity:1}49.4434%,100%{opacity:0}}
-@keyframes burst14{0%,49.4019%{opacity:0;transform:scale(.4)}49.4434%{opacity:1;transform:scale(.5)}51.7694%,100%{opacity:0;transform:scale(1.8)}}
-@keyframes bolt15{0%,53.6800%{opacity:0;transform:translateY(26px)}53.7215%{opacity:1}54.7599%{opacity:1;transform:translateY(0)}54.8015%,100%{opacity:0}}
-@keyframes box15{0%,54.7184%{opacity:1}54.7599%,100%{opacity:0}}
-@keyframes burst15{0%,54.7184%{opacity:0;transform:scale(.4)}54.7599%{opacity:1;transform:scale(.5)}57.0859%,100%{opacity:0;transform:scale(1.8)}}
-@keyframes bolt16{0%,55.6737%{opacity:0;transform:translateY(46px)}55.7152%{opacity:1}56.9031%{opacity:1;transform:translateY(0)}56.9447%,100%{opacity:0}}
-@keyframes box16{0%,56.8616%{opacity:1}56.9031%,100%{opacity:0}}
-@keyframes burst16{0%,56.8616%{opacity:0;transform:scale(.4)}56.9031%{opacity:1;transform:scale(.5)}59.2291%,100%{opacity:0;transform:scale(1.8)}}
-@keyframes bolt17{0%,57.8169%{opacity:0;transform:translateY(66px)}57.8584%{opacity:1}59.1959%{opacity:1;transform:translateY(0)}59.2374%,100%{opacity:0}}
-@keyframes box17{0%,59.1543%{opacity:1}59.1959%,100%{opacity:0}}
-@keyframes burst17{0%,59.1543%{opacity:0;transform:scale(.4)}59.1959%{opacity:1;transform:scale(.5)}61.5218%,100%{opacity:0;transform:scale(1.8)}}
-@keyframes bolt18{0%,60.1097%{opacity:0;transform:translateY(86px)}60.1512%{opacity:1}61.6381%{opacity:1;transform:translateY(0)}61.6797%,100%{opacity:0}}
-@keyframes box18{0%,61.5966%{opacity:1}61.6381%,100%{opacity:0}}
-@keyframes burst18{0%,61.5966%{opacity:0;transform:scale(.4)}61.6381%{opacity:1;transform:scale(.5)}63.9641%,100%{opacity:0;transform:scale(1.8)}}
-@keyframes bolt19{0%,62.5519%{opacity:0;transform:translateY(106px)}62.5935%{opacity:1}64.2299%{opacity:1;transform:translateY(0)}64.2715%,100%{opacity:0}}
-@keyframes box19{0%,64.1884%{opacity:1}64.2299%,100%{opacity:0}}
-@keyframes burst19{0%,64.1884%{opacity:0;transform:scale(.4)}64.2299%{opacity:1;transform:scale(.5)}66.5559%,100%{opacity:0;transform:scale(1.8)}}
-@keyframes bolt20{0%,65.1437%{opacity:0;transform:translateY(126px)}65.1852%{opacity:1}66.9713%{opacity:1;transform:translateY(0)}67.0128%,100%{opacity:0}}
-@keyframes box20{0%,66.9297%{opacity:1}66.9713%,100%{opacity:0}}
-@keyframes burst20{0%,66.9297%{opacity:0;transform:scale(.4)}66.9713%{opacity:1;transform:scale(.5)}69.2972%,100%{opacity:0;transform:scale(1.8)}}
-@keyframes bolt21{0%,71.2078%{opacity:0;transform:translateY(26px)}71.2494%{opacity:1}72.2878%{opacity:1;transform:translateY(0)}72.3293%,100%{opacity:0}}
-@keyframes box21{0%,72.2462%{opacity:1}72.2878%,100%{opacity:0}}
-@keyframes burst21{0%,72.2462%{opacity:0;transform:scale(.4)}72.2878%{opacity:1;transform:scale(.5)}74.6137%,100%{opacity:0;transform:scale(1.8)}}
-@keyframes bolt22{0%,73.2015%{opacity:0;transform:translateY(46px)}73.2431%{opacity:1}74.4310%{opacity:1;transform:translateY(0)}74.4725%,100%{opacity:0}}
-@keyframes box22{0%,74.3894%{opacity:1}74.4310%,100%{opacity:0}}
-@keyframes burst22{0%,74.3894%{opacity:0;transform:scale(.4)}74.4310%{opacity:1;transform:scale(.5)}76.7569%,100%{opacity:0;transform:scale(1.8)}}
-@keyframes bolt23{0%,78.6676%{opacity:0;transform:translateY(26px)}78.7091%{opacity:1}79.7475%{opacity:1;transform:translateY(0)}79.7890%,100%{opacity:0}}
-@keyframes box23{0%,79.7059%{opacity:1}79.7475%,100%{opacity:0}}
-@keyframes burst23{0%,79.7059%{opacity:0;transform:scale(.4)}79.7475%{opacity:1;transform:scale(.5)}82.0734%,100%{opacity:0;transform:scale(1.8)}}
-@keyframes bolt24{0%,80.6612%{opacity:0;transform:translateY(46px)}80.7028%{opacity:1}81.8907%{opacity:1;transform:translateY(0)}81.9322%,100%{opacity:0}}
-@keyframes box24{0%,81.8491%{opacity:1}81.8907%,100%{opacity:0}}
-@keyframes burst24{0%,81.8491%{opacity:0;transform:scale(.4)}81.8907%{opacity:1;transform:scale(.5)}84.2166%,100%{opacity:0;transform:scale(1.8)}}
-@keyframes bolt25{0%,82.8045%{opacity:0;transform:translateY(66px)}82.8460%{opacity:1}84.1834%{opacity:1;transform:translateY(0)}84.2250%,100%{opacity:0}}
-@keyframes box25{0%,84.1419%{opacity:1}84.1834%,100%{opacity:0}}
-@keyframes burst25{0%,84.1419%{opacity:0;transform:scale(.4)}84.1834%{opacity:1;transform:scale(.5)}86.5094%,100%{opacity:0;transform:scale(1.8)}}
-@keyframes bolt26{0%,85.0972%{opacity:0;transform:translateY(86px)}85.1387%{opacity:1}86.6257%{opacity:1;transform:translateY(0)}86.6672%,100%{opacity:0}}
-@keyframes box26{0%,86.5842%{opacity:1}86.6257%,100%{opacity:0}}
-@keyframes burst26{0%,86.5842%{opacity:0;transform:scale(.4)}86.6257%{opacity:1;transform:scale(.5)}88.9517%,100%{opacity:0;transform:scale(1.8)}}
+@keyframes bolt0{0%,8.2573%{opacity:0;transform:translateY(26px)}8.2966%{opacity:1}9.2796%{opacity:1;transform:translateY(0)}9.3190%,100%{opacity:0}}
+@keyframes box0{0%,9.2403%{opacity:1}9.2796%,100%{opacity:0}}
+@keyframes burst0{0%,9.2403%{opacity:0;transform:scale(.4)}9.2796%{opacity:1;transform:scale(.5)}11.4816%,100%{opacity:0;transform:scale(1.8)}}
+@keyframes bolt1{0%,10.1447%{opacity:0;transform:translateY(46px)}10.1840%{opacity:1}11.3086%{opacity:1;transform:translateY(0)}11.3479%,100%{opacity:0}}
+@keyframes box1{0%,11.2693%{opacity:1}11.3086%,100%{opacity:0}}
+@keyframes burst1{0%,11.2693%{opacity:0;transform:scale(.4)}11.3086%{opacity:1;transform:scale(.5)}13.5105%,100%{opacity:0;transform:scale(1.8)}}
+@keyframes bolt2{0%,12.1736%{opacity:0;transform:translateY(66px)}12.2130%{opacity:1}13.4791%{opacity:1;transform:translateY(0)}13.5184%,100%{opacity:0}}
+@keyframes box2{0%,13.4398%{opacity:1}13.4791%,100%{opacity:0}}
+@keyframes burst2{0%,13.4398%{opacity:0;transform:scale(.4)}13.4791%{opacity:1;transform:scale(.5)}15.6810%,100%{opacity:0;transform:scale(1.8)}}
+@keyframes bolt3{0%,14.3441%{opacity:0;transform:translateY(86px)}14.3835%{opacity:1}15.7911%{opacity:1;transform:translateY(0)}15.8304%,100%{opacity:0}}
+@keyframes box3{0%,15.7518%{opacity:1}15.7911%,100%{opacity:0}}
+@keyframes burst3{0%,15.7518%{opacity:0;transform:scale(.4)}15.7911%{opacity:1;transform:scale(.5)}17.9931%,100%{opacity:0;transform:scale(1.8)}}
+@keyframes bolt4{0%,16.6562%{opacity:0;transform:translateY(106px)}16.6955%{opacity:1}18.2447%{opacity:1;transform:translateY(0)}18.2841%,100%{opacity:0}}
+@keyframes box4{0%,18.2054%{opacity:1}18.2447%,100%{opacity:0}}
+@keyframes burst4{0%,18.2054%{opacity:0;transform:scale(.4)}18.2447%{opacity:1;transform:scale(.5)}20.4467%,100%{opacity:0;transform:scale(1.8)}}
+@keyframes bolt5{0%,19.1098%{opacity:0;transform:translateY(126px)}19.1491%{opacity:1}20.8399%{opacity:1;transform:translateY(0)}20.8792%,100%{opacity:0}}
+@keyframes box5{0%,20.8006%{opacity:1}20.8399%,100%{opacity:0}}
+@keyframes burst5{0%,20.8006%{opacity:0;transform:scale(.4)}20.8399%{opacity:1;transform:scale(.5)}23.0418%,100%{opacity:0;transform:scale(1.8)}}
+@keyframes bolt6{0%,21.7049%{opacity:0;transform:translateY(146px)}21.7443%{opacity:1}23.5766%{opacity:1;transform:translateY(0)}23.6159%,100%{opacity:0}}
+@keyframes box6{0%,23.5373%{opacity:1}23.5766%,100%{opacity:0}}
+@keyframes burst6{0%,23.5373%{opacity:0;transform:scale(.4)}23.5766%{opacity:1;transform:scale(.5)}25.7785%,100%{opacity:0;transform:scale(1.8)}}
+@keyframes bolt7{0%,27.5873%{opacity:0;transform:translateY(26px)}27.6266%{opacity:1}28.6096%{opacity:1;transform:translateY(0)}28.6489%,100%{opacity:0}}
+@keyframes box7{0%,28.5703%{opacity:1}28.6096%,100%{opacity:0}}
+@keyframes burst7{0%,28.5703%{opacity:0;transform:scale(.4)}28.6096%{opacity:1;transform:scale(.5)}30.8116%,100%{opacity:0;transform:scale(1.8)}}
+@keyframes bolt8{0%,29.4747%{opacity:0;transform:translateY(46px)}29.5140%{opacity:1}30.6386%{opacity:1;transform:translateY(0)}30.6779%,100%{opacity:0}}
+@keyframes box8{0%,30.5992%{opacity:1}30.6386%,100%{opacity:0}}
+@keyframes burst8{0%,30.5992%{opacity:0;transform:scale(.4)}30.6386%{opacity:1;transform:scale(.5)}32.8405%,100%{opacity:0;transform:scale(1.8)}}
+@keyframes bolt9{0%,31.5036%{opacity:0;transform:translateY(66px)}31.5429%{opacity:1}32.8091%{opacity:1;transform:translateY(0)}32.8484%,100%{opacity:0}}
+@keyframes box9{0%,32.7697%{opacity:1}32.8091%,100%{opacity:0}}
+@keyframes burst9{0%,32.7697%{opacity:0;transform:scale(.4)}32.8091%{opacity:1;transform:scale(.5)}35.0110%,100%{opacity:0;transform:scale(1.8)}}
+@keyframes bolt10{0%,33.6741%{opacity:0;transform:translateY(86px)}33.7134%{opacity:1}35.1211%{opacity:1;transform:translateY(0)}35.1604%,100%{opacity:0}}
+@keyframes box10{0%,35.0818%{opacity:1}35.1211%,100%{opacity:0}}
+@keyframes burst10{0%,35.0818%{opacity:0;transform:scale(.4)}35.1211%{opacity:1;transform:scale(.5)}37.3231%,100%{opacity:0;transform:scale(1.8)}}
+@keyframes bolt11{0%,35.9862%{opacity:0;transform:translateY(106px)}36.0255%{opacity:1}37.5747%{opacity:1;transform:translateY(0)}37.6140%,100%{opacity:0}}
+@keyframes box11{0%,37.5354%{opacity:1}37.5747%,100%{opacity:0}}
+@keyframes burst11{0%,37.5354%{opacity:0;transform:scale(.4)}37.5747%{opacity:1;transform:scale(.5)}39.7767%,100%{opacity:0;transform:scale(1.8)}}
+@keyframes bolt12{0%,38.4398%{opacity:0;transform:translateY(126px)}38.4791%{opacity:1}40.1699%{opacity:1;transform:translateY(0)}40.2092%,100%{opacity:0}}
+@keyframes box12{0%,40.1305%{opacity:1}40.1699%,100%{opacity:0}}
+@keyframes burst12{0%,40.1305%{opacity:0;transform:scale(.4)}40.1699%{opacity:1;transform:scale(.5)}42.3718%,100%{opacity:0;transform:scale(1.8)}}
+@keyframes bolt13{0%,41.0349%{opacity:0;transform:translateY(146px)}41.0742%{opacity:1}42.9066%{opacity:1;transform:translateY(0)}42.9459%,100%{opacity:0}}
+@keyframes box13{0%,42.8673%{opacity:1}42.9066%,100%{opacity:0}}
+@keyframes burst13{0%,42.8673%{opacity:0;transform:scale(.4)}42.9066%{opacity:1;transform:scale(.5)}45.1085%,100%{opacity:0;transform:scale(1.8)}}
+@keyframes bolt14{0%,46.9173%{opacity:0;transform:translateY(26px)}46.9566%{opacity:1}47.9396%{opacity:1;transform:translateY(0)}47.9789%,100%{opacity:0}}
+@keyframes box14{0%,47.9003%{opacity:1}47.9396%,100%{opacity:0}}
+@keyframes burst14{0%,47.9003%{opacity:0;transform:scale(.4)}47.9396%{opacity:1;transform:scale(.5)}50.1416%,100%{opacity:0;transform:scale(1.8)}}
+@keyframes bolt15{0%,48.8047%{opacity:0;transform:translateY(46px)}48.8440%{opacity:1}49.9685%{opacity:1;transform:translateY(0)}50.0079%,100%{opacity:0}}
+@keyframes box15{0%,49.9292%{opacity:1}49.9685%,100%{opacity:0}}
+@keyframes burst15{0%,49.9292%{opacity:0;transform:scale(.4)}49.9685%{opacity:1;transform:scale(.5)}52.1705%,100%{opacity:0;transform:scale(1.8)}}
+@keyframes bolt16{0%,50.8336%{opacity:0;transform:translateY(66px)}50.8729%{opacity:1}52.1390%{opacity:1;transform:translateY(0)}52.1784%,100%{opacity:0}}
+@keyframes box16{0%,52.0997%{opacity:1}52.1390%,100%{opacity:0}}
+@keyframes burst16{0%,52.0997%{opacity:0;transform:scale(.4)}52.1390%{opacity:1;transform:scale(.5)}54.3410%,100%{opacity:0;transform:scale(1.8)}}
+@keyframes bolt17{0%,56.1497%{opacity:0;transform:translateY(26px)}56.1891%{opacity:1}57.1721%{opacity:1;transform:translateY(0)}57.2114%,100%{opacity:0}}
+@keyframes box17{0%,57.1327%{opacity:1}57.1721%,100%{opacity:0}}
+@keyframes burst17{0%,57.1327%{opacity:0;transform:scale(.4)}57.1721%{opacity:1;transform:scale(.5)}59.3740%,100%{opacity:0;transform:scale(1.8)}}
+@keyframes bolt18{0%,58.0371%{opacity:0;transform:translateY(46px)}58.0764%{opacity:1}59.2010%{opacity:1;transform:translateY(0)}59.2403%,100%{opacity:0}}
+@keyframes box18{0%,59.1617%{opacity:1}59.2010%,100%{opacity:0}}
+@keyframes burst18{0%,59.1617%{opacity:0;transform:scale(.4)}59.2010%{opacity:1;transform:scale(.5)}61.4030%,100%{opacity:0;transform:scale(1.8)}}
+@keyframes bolt19{0%,60.0661%{opacity:0;transform:translateY(66px)}60.1054%{opacity:1}61.3715%{opacity:1;transform:translateY(0)}61.4108%,100%{opacity:0}}
+@keyframes box19{0%,61.3322%{opacity:1}61.3715%,100%{opacity:0}}
+@keyframes burst19{0%,61.3322%{opacity:0;transform:scale(.4)}61.3715%{opacity:1;transform:scale(.5)}63.5735%,100%{opacity:0;transform:scale(1.8)}}
+@keyframes bolt20{0%,62.2366%{opacity:0;transform:translateY(86px)}62.2759%{opacity:1}63.6835%{opacity:1;transform:translateY(0)}63.7229%,100%{opacity:0}}
+@keyframes box20{0%,63.6442%{opacity:1}63.6835%,100%{opacity:0}}
+@keyframes burst20{0%,63.6442%{opacity:0;transform:scale(.4)}63.6835%{opacity:1;transform:scale(.5)}65.8855%,100%{opacity:0;transform:scale(1.8)}}
+@keyframes bolt21{0%,64.5486%{opacity:0;transform:translateY(106px)}64.5879%{opacity:1}66.1372%{opacity:1;transform:translateY(0)}66.1765%,100%{opacity:0}}
+@keyframes box21{0%,66.0978%{opacity:1}66.1372%,100%{opacity:0}}
+@keyframes burst21{0%,66.0978%{opacity:0;transform:scale(.4)}66.1372%{opacity:1;transform:scale(.5)}68.3391%,100%{opacity:0;transform:scale(1.8)}}
+@keyframes bolt22{0%,67.0022%{opacity:0;transform:translateY(126px)}67.0415%{opacity:1}68.7323%{opacity:1;transform:translateY(0)}68.7716%,100%{opacity:0}}
+@keyframes box22{0%,68.6930%{opacity:1}68.7323%,100%{opacity:0}}
+@keyframes burst22{0%,68.6930%{opacity:0;transform:scale(.4)}68.7323%{opacity:1;transform:scale(.5)}70.9343%,100%{opacity:0;transform:scale(1.8)}}
+@keyframes bolt23{0%,72.7430%{opacity:0;transform:translateY(26px)}72.7823%{opacity:1}73.7653%{opacity:1;transform:translateY(0)}73.8047%,100%{opacity:0}}
+@keyframes box23{0%,73.7260%{opacity:1}73.7653%,100%{opacity:0}}
+@keyframes burst23{0%,73.7260%{opacity:0;transform:scale(.4)}73.7653%{opacity:1;transform:scale(.5)}75.9673%,100%{opacity:0;transform:scale(1.8)}}
+@keyframes bolt24{0%,74.6304%{opacity:0;transform:translateY(46px)}74.6697%{opacity:1}75.7943%{opacity:1;transform:translateY(0)}75.8336%,100%{opacity:0}}
+@keyframes box24{0%,75.7550%{opacity:1}75.7943%,100%{opacity:0}}
+@keyframes burst24{0%,75.7550%{opacity:0;transform:scale(.4)}75.7943%{opacity:1;transform:scale(.5)}77.9962%,100%{opacity:0;transform:scale(1.8)}}
+@keyframes bolt25{0%,79.8050%{opacity:0;transform:translateY(26px)}79.8443%{opacity:1}80.8273%{opacity:1;transform:translateY(0)}80.8666%,100%{opacity:0}}
+@keyframes box25{0%,80.7880%{opacity:1}80.8273%,100%{opacity:0}}
+@keyframes burst25{0%,80.7880%{opacity:0;transform:scale(.4)}80.8273%{opacity:1;transform:scale(.5)}83.0293%,100%{opacity:0;transform:scale(1.8)}}
+@keyframes bolt26{0%,81.6924%{opacity:0;transform:translateY(46px)}81.7317%{opacity:1}82.8562%{opacity:1;transform:translateY(0)}82.8956%,100%{opacity:0}}
+@keyframes box26{0%,82.8169%{opacity:1}82.8562%,100%{opacity:0}}
+@keyframes burst26{0%,82.8169%{opacity:0;transform:scale(.4)}82.8562%{opacity:1;transform:scale(.5)}85.0582%,100%{opacity:0;transform:scale(1.8)}}
+@keyframes bolt27{0%,83.7213%{opacity:0;transform:translateY(66px)}83.7606%{opacity:1}85.0267%{opacity:1;transform:translateY(0)}85.0661%,100%{opacity:0}}
+@keyframes box27{0%,84.9874%{opacity:1}85.0267%,100%{opacity:0}}
+@keyframes burst27{0%,84.9874%{opacity:0;transform:scale(.4)}85.0267%{opacity:1;transform:scale(.5)}87.2287%,100%{opacity:0;transform:scale(1.8)}}
+@keyframes bolt28{0%,85.8918%{opacity:0;transform:translateY(86px)}85.9311%{opacity:1}87.3388%{opacity:1;transform:translateY(0)}87.3781%,100%{opacity:0}}
+@keyframes box28{0%,87.2995%{opacity:1}87.3388%,100%{opacity:0}}
+@keyframes burst28{0%,87.2995%{opacity:0;transform:scale(.4)}87.3388%{opacity:1;transform:scale(.5)}89.5407%,100%{opacity:0;transform:scale(1.8)}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
   <g clip-path="url(#outline)">
     <rect x="0" y="0" width="760" height="309" rx="0" fill="url(#night)" />
@@ -163,8 +169,8 @@
       <rect width="696" height="1" fill="url(#line)" />
     </g>
     <g id="flight-board">
-      <desc>{"through":"2026-12-23","waves":[[{"date":"2026-12-23","count":5},{"date":"2026-12-22","count":7},{"date":"2026-12-20","count":3},{"date":"2026-12-19","count":6},{"date":"2026-12-18","count":2},{"date":"2026-12-15","count":4}],[{"date":"2026-05-23","count":2},{"date":"2026-05-14","count":4},{"date":"2026-05-13","count":1}]]}</desc>
-      <text x="541" y="40" fill="#f1ccff" text-anchor="end" font-family="monospace" font-size="12">WAVE 1/2   ·   34 CONTRIBUTIONS</text>
+      <desc>{"through":"2026-12-23","waves":[[{"date":"2026-12-23","count":7},{"date":"2026-12-22","count":7},{"date":"2026-12-20","count":3},{"date":"2026-12-19","count":6},{"date":"2026-12-18","count":2},{"date":"2026-12-15","count":4}],[{"date":"2026-05-23","count":2},{"date":"2026-05-14","count":4},{"date":"2026-05-13","count":1}]]}</desc>
+      <text x="541" y="40" fill="#f1ccff" text-anchor="end" font-family="monospace" font-size="12">WAVE 1/2   ·   36 CONTRIBUTIONS</text>
       <rect x="33" y="216" width="14" height="14" rx="3" fill="#482767" opacity=".58" />
       <rect x="33" y="196" width="14" height="14" rx="3" fill="#482767" opacity=".58" />
       <rect x="33" y="176" width="14" height="14" rx="3" fill="#482767" opacity=".58" />
@@ -179,8 +185,6 @@
       <rect x="53" y="136" width="14" height="14" rx="3" fill="#482767" opacity=".58" />
       <rect x="53" y="116" width="14" height="14" rx="3" fill="#482767" opacity=".58" />
       <rect x="53" y="96" width="14" height="14" rx="3" fill="#482767" opacity=".58" />
-      <rect x="73" y="116" width="14" height="14" rx="3" fill="#482767" opacity=".58" />
-      <rect x="73" y="96" width="14" height="14" rx="3" fill="#482767" opacity=".58" />
       <rect x="93" y="216" width="14" height="14" rx="3" fill="#482767" opacity=".58" />
       <rect x="93" y="196" width="14" height="14" rx="3" fill="#482767" opacity=".58" />
       <rect x="93" y="176" width="14" height="14" rx="3" fill="#482767" opacity=".58" />
@@ -390,12 +394,12 @@
       <text x="560" y="87" fill="#60edff" font-size="12" font-family="monospace" text-anchor="middle">Dec 18</text>
       <text x="680" y="87" fill="#c18aff" font-size="12" font-family="monospace" text-anchor="middle">Dec 15</text>
       <g transform="translate(80 223)">
-        <g color="#fc67c6" class="box" style="animation:box0 12.038s linear infinite">
+        <g color="#fc67c6" class="box" style="animation:box0 12.716s linear infinite">
           <rect x="-8" y="-8" width="16" height="16" rx="3" fill="#fc67c6" />
           <rect x="-5" y="-5" width="10" height="2" rx="1" fill="#fff" opacity=".55" />
         </g>
-        <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt0 12.038s linear infinite" />
-        <g class="burst" style="animation:burst0 12.038s linear infinite">
+        <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt0 12.716s linear infinite" />
+        <g class="burst" style="animation:burst0 12.716s linear infinite">
           <circle r="10" stroke="#fff" fill="none" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(0)" fill="#fff" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(45)" fill="#fc67c6" />
@@ -408,12 +412,12 @@
         </g>
       </g>
       <g transform="translate(80 203)">
-        <g color="#fc67c6" class="box" style="animation:box1 12.038s linear infinite">
+        <g color="#fc67c6" class="box" style="animation:box1 12.716s linear infinite">
           <rect x="-8" y="-8" width="16" height="16" rx="3" fill="#fc67c6" />
           <rect x="-5" y="-5" width="10" height="2" rx="1" fill="#fff" opacity=".55" />
         </g>
-        <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt1 12.038s linear infinite" />
-        <g class="burst" style="animation:burst1 12.038s linear infinite">
+        <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt1 12.716s linear infinite" />
+        <g class="burst" style="animation:burst1 12.716s linear infinite">
           <circle r="10" stroke="#fff" fill="none" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(0)" fill="#fff" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(45)" fill="#fc67c6" />
@@ -426,12 +430,12 @@
         </g>
       </g>
       <g transform="translate(80 183)">
-        <g color="#fc67c6" class="box" style="animation:box2 12.038s linear infinite">
+        <g color="#fc67c6" class="box" style="animation:box2 12.716s linear infinite">
           <rect x="-8" y="-8" width="16" height="16" rx="3" fill="#fc67c6" />
           <rect x="-5" y="-5" width="10" height="2" rx="1" fill="#fff" opacity=".55" />
         </g>
-        <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt2 12.038s linear infinite" />
-        <g class="burst" style="animation:burst2 12.038s linear infinite">
+        <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt2 12.716s linear infinite" />
+        <g class="burst" style="animation:burst2 12.716s linear infinite">
           <circle r="10" stroke="#fff" fill="none" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(0)" fill="#fff" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(45)" fill="#fc67c6" />
@@ -444,12 +448,12 @@
         </g>
       </g>
       <g transform="translate(80 163)">
-        <g color="#fc67c6" class="box" style="animation:box3 12.038s linear infinite">
+        <g color="#fc67c6" class="box" style="animation:box3 12.716s linear infinite">
           <rect x="-8" y="-8" width="16" height="16" rx="3" fill="#fc67c6" />
           <rect x="-5" y="-5" width="10" height="2" rx="1" fill="#fff" opacity=".55" />
         </g>
-        <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt3 12.038s linear infinite" />
-        <g class="burst" style="animation:burst3 12.038s linear infinite">
+        <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt3 12.716s linear infinite" />
+        <g class="burst" style="animation:burst3 12.716s linear infinite">
           <circle r="10" stroke="#fff" fill="none" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(0)" fill="#fff" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(45)" fill="#fc67c6" />
@@ -462,12 +466,48 @@
         </g>
       </g>
       <g transform="translate(80 143)">
-        <g color="#fc67c6" class="box" style="animation:box4 12.038s linear infinite">
+        <g color="#fc67c6" class="box" style="animation:box4 12.716s linear infinite">
           <rect x="-8" y="-8" width="16" height="16" rx="3" fill="#fc67c6" />
           <rect x="-5" y="-5" width="10" height="2" rx="1" fill="#fff" opacity=".55" />
         </g>
-        <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt4 12.038s linear infinite" />
-        <g class="burst" style="animation:burst4 12.038s linear infinite">
+        <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt4 12.716s linear infinite" />
+        <g class="burst" style="animation:burst4 12.716s linear infinite">
+          <circle r="10" stroke="#fff" fill="none" />
+          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(0)" fill="#fff" />
+          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(45)" fill="#fc67c6" />
+          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(90)" fill="#fff" />
+          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(135)" fill="#fc67c6" />
+          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(180)" fill="#fff" />
+          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(225)" fill="#fc67c6" />
+          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(270)" fill="#fff" />
+          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(315)" fill="#fc67c6" />
+        </g>
+      </g>
+      <g transform="translate(80 123)">
+        <g color="#fc67c6" class="box" style="animation:box5 12.716s linear infinite">
+          <rect x="-8" y="-8" width="16" height="16" rx="3" fill="#fc67c6" />
+          <rect x="-5" y="-5" width="10" height="2" rx="1" fill="#fff" opacity=".55" />
+        </g>
+        <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt5 12.716s linear infinite" />
+        <g class="burst" style="animation:burst5 12.716s linear infinite">
+          <circle r="10" stroke="#fff" fill="none" />
+          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(0)" fill="#fff" />
+          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(45)" fill="#fc67c6" />
+          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(90)" fill="#fff" />
+          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(135)" fill="#fc67c6" />
+          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(180)" fill="#fff" />
+          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(225)" fill="#fc67c6" />
+          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(270)" fill="#fff" />
+          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(315)" fill="#fc67c6" />
+        </g>
+      </g>
+      <g transform="translate(80 103)">
+        <g color="#fc67c6" class="box" style="animation:box6 12.716s linear infinite">
+          <rect x="-8" y="-8" width="16" height="16" rx="3" fill="#fc67c6" />
+          <rect x="-5" y="-5" width="10" height="2" rx="1" fill="#fff" opacity=".55" />
+        </g>
+        <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt6 12.716s linear infinite" />
+        <g class="burst" style="animation:burst6 12.716s linear infinite">
           <circle r="10" stroke="#fff" fill="none" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(0)" fill="#fff" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(45)" fill="#fc67c6" />
@@ -480,12 +520,12 @@
         </g>
       </g>
       <g transform="translate(200 223)">
-        <g color="#60edff" class="box" style="animation:box5 12.038s linear infinite">
+        <g color="#60edff" class="box" style="animation:box7 12.716s linear infinite">
           <rect x="-8" y="-8" width="16" height="16" rx="3" fill="#60edff" />
           <rect x="-5" y="-5" width="10" height="2" rx="1" fill="#fff" opacity=".55" />
         </g>
-        <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt5 12.038s linear infinite" />
-        <g class="burst" style="animation:burst5 12.038s linear infinite">
+        <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt7 12.716s linear infinite" />
+        <g class="burst" style="animation:burst7 12.716s linear infinite">
           <circle r="10" stroke="#fff" fill="none" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(0)" fill="#fff" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(45)" fill="#60edff" />
@@ -498,12 +538,12 @@
         </g>
       </g>
       <g transform="translate(200 203)">
-        <g color="#60edff" class="box" style="animation:box6 12.038s linear infinite">
+        <g color="#60edff" class="box" style="animation:box8 12.716s linear infinite">
           <rect x="-8" y="-8" width="16" height="16" rx="3" fill="#60edff" />
           <rect x="-5" y="-5" width="10" height="2" rx="1" fill="#fff" opacity=".55" />
         </g>
-        <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt6 12.038s linear infinite" />
-        <g class="burst" style="animation:burst6 12.038s linear infinite">
+        <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt8 12.716s linear infinite" />
+        <g class="burst" style="animation:burst8 12.716s linear infinite">
           <circle r="10" stroke="#fff" fill="none" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(0)" fill="#fff" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(45)" fill="#60edff" />
@@ -516,12 +556,12 @@
         </g>
       </g>
       <g transform="translate(200 183)">
-        <g color="#60edff" class="box" style="animation:box7 12.038s linear infinite">
+        <g color="#60edff" class="box" style="animation:box9 12.716s linear infinite">
           <rect x="-8" y="-8" width="16" height="16" rx="3" fill="#60edff" />
           <rect x="-5" y="-5" width="10" height="2" rx="1" fill="#fff" opacity=".55" />
         </g>
-        <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt7 12.038s linear infinite" />
-        <g class="burst" style="animation:burst7 12.038s linear infinite">
+        <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt9 12.716s linear infinite" />
+        <g class="burst" style="animation:burst9 12.716s linear infinite">
           <circle r="10" stroke="#fff" fill="none" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(0)" fill="#fff" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(45)" fill="#60edff" />
@@ -534,12 +574,12 @@
         </g>
       </g>
       <g transform="translate(200 163)">
-        <g color="#60edff" class="box" style="animation:box8 12.038s linear infinite">
+        <g color="#60edff" class="box" style="animation:box10 12.716s linear infinite">
           <rect x="-8" y="-8" width="16" height="16" rx="3" fill="#60edff" />
           <rect x="-5" y="-5" width="10" height="2" rx="1" fill="#fff" opacity=".55" />
         </g>
-        <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt8 12.038s linear infinite" />
-        <g class="burst" style="animation:burst8 12.038s linear infinite">
+        <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt10 12.716s linear infinite" />
+        <g class="burst" style="animation:burst10 12.716s linear infinite">
           <circle r="10" stroke="#fff" fill="none" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(0)" fill="#fff" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(45)" fill="#60edff" />
@@ -552,12 +592,12 @@
         </g>
       </g>
       <g transform="translate(200 143)">
-        <g color="#60edff" class="box" style="animation:box9 12.038s linear infinite">
+        <g color="#60edff" class="box" style="animation:box11 12.716s linear infinite">
           <rect x="-8" y="-8" width="16" height="16" rx="3" fill="#60edff" />
           <rect x="-5" y="-5" width="10" height="2" rx="1" fill="#fff" opacity=".55" />
         </g>
-        <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt9 12.038s linear infinite" />
-        <g class="burst" style="animation:burst9 12.038s linear infinite">
+        <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt11 12.716s linear infinite" />
+        <g class="burst" style="animation:burst11 12.716s linear infinite">
           <circle r="10" stroke="#fff" fill="none" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(0)" fill="#fff" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(45)" fill="#60edff" />
@@ -570,12 +610,12 @@
         </g>
       </g>
       <g transform="translate(200 123)">
-        <g color="#60edff" class="box" style="animation:box10 12.038s linear infinite">
+        <g color="#60edff" class="box" style="animation:box12 12.716s linear infinite">
           <rect x="-8" y="-8" width="16" height="16" rx="3" fill="#60edff" />
           <rect x="-5" y="-5" width="10" height="2" rx="1" fill="#fff" opacity=".55" />
         </g>
-        <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt10 12.038s linear infinite" />
-        <g class="burst" style="animation:burst10 12.038s linear infinite">
+        <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt12 12.716s linear infinite" />
+        <g class="burst" style="animation:burst12 12.716s linear infinite">
           <circle r="10" stroke="#fff" fill="none" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(0)" fill="#fff" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(45)" fill="#60edff" />
@@ -588,12 +628,12 @@
         </g>
       </g>
       <g transform="translate(200 103)">
-        <g color="#60edff" class="box" style="animation:box11 12.038s linear infinite">
+        <g color="#60edff" class="box" style="animation:box13 12.716s linear infinite">
           <rect x="-8" y="-8" width="16" height="16" rx="3" fill="#60edff" />
           <rect x="-5" y="-5" width="10" height="2" rx="1" fill="#fff" opacity=".55" />
         </g>
-        <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt11 12.038s linear infinite" />
-        <g class="burst" style="animation:burst11 12.038s linear infinite">
+        <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt13 12.716s linear infinite" />
+        <g class="burst" style="animation:burst13 12.716s linear infinite">
           <circle r="10" stroke="#fff" fill="none" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(0)" fill="#fff" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(45)" fill="#60edff" />
@@ -606,12 +646,12 @@
         </g>
       </g>
       <g transform="translate(320 223)">
-        <g color="#c18aff" class="box" style="animation:box12 12.038s linear infinite">
+        <g color="#c18aff" class="box" style="animation:box14 12.716s linear infinite">
           <rect x="-8" y="-8" width="16" height="16" rx="3" fill="#c18aff" />
           <rect x="-5" y="-5" width="10" height="2" rx="1" fill="#fff" opacity=".55" />
         </g>
-        <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt12 12.038s linear infinite" />
-        <g class="burst" style="animation:burst12 12.038s linear infinite">
+        <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt14 12.716s linear infinite" />
+        <g class="burst" style="animation:burst14 12.716s linear infinite">
           <circle r="10" stroke="#fff" fill="none" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(0)" fill="#fff" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(45)" fill="#c18aff" />
@@ -624,12 +664,12 @@
         </g>
       </g>
       <g transform="translate(320 203)">
-        <g color="#c18aff" class="box" style="animation:box13 12.038s linear infinite">
+        <g color="#c18aff" class="box" style="animation:box15 12.716s linear infinite">
           <rect x="-8" y="-8" width="16" height="16" rx="3" fill="#c18aff" />
           <rect x="-5" y="-5" width="10" height="2" rx="1" fill="#fff" opacity=".55" />
         </g>
-        <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt13 12.038s linear infinite" />
-        <g class="burst" style="animation:burst13 12.038s linear infinite">
+        <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt15 12.716s linear infinite" />
+        <g class="burst" style="animation:burst15 12.716s linear infinite">
           <circle r="10" stroke="#fff" fill="none" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(0)" fill="#fff" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(45)" fill="#c18aff" />
@@ -642,12 +682,12 @@
         </g>
       </g>
       <g transform="translate(320 183)">
-        <g color="#c18aff" class="box" style="animation:box14 12.038s linear infinite">
+        <g color="#c18aff" class="box" style="animation:box16 12.716s linear infinite">
           <rect x="-8" y="-8" width="16" height="16" rx="3" fill="#c18aff" />
           <rect x="-5" y="-5" width="10" height="2" rx="1" fill="#fff" opacity=".55" />
         </g>
-        <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt14 12.038s linear infinite" />
-        <g class="burst" style="animation:burst14 12.038s linear infinite">
+        <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt16 12.716s linear infinite" />
+        <g class="burst" style="animation:burst16 12.716s linear infinite">
           <circle r="10" stroke="#fff" fill="none" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(0)" fill="#fff" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(45)" fill="#c18aff" />
@@ -660,12 +700,12 @@
         </g>
       </g>
       <g transform="translate(440 223)">
-        <g color="#fc67c6" class="box" style="animation:box15 12.038s linear infinite">
+        <g color="#fc67c6" class="box" style="animation:box17 12.716s linear infinite">
           <rect x="-8" y="-8" width="16" height="16" rx="3" fill="#fc67c6" />
           <rect x="-5" y="-5" width="10" height="2" rx="1" fill="#fff" opacity=".55" />
         </g>
-        <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt15 12.038s linear infinite" />
-        <g class="burst" style="animation:burst15 12.038s linear infinite">
+        <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt17 12.716s linear infinite" />
+        <g class="burst" style="animation:burst17 12.716s linear infinite">
           <circle r="10" stroke="#fff" fill="none" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(0)" fill="#fff" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(45)" fill="#fc67c6" />
@@ -678,12 +718,12 @@
         </g>
       </g>
       <g transform="translate(440 203)">
-        <g color="#fc67c6" class="box" style="animation:box16 12.038s linear infinite">
+        <g color="#fc67c6" class="box" style="animation:box18 12.716s linear infinite">
           <rect x="-8" y="-8" width="16" height="16" rx="3" fill="#fc67c6" />
           <rect x="-5" y="-5" width="10" height="2" rx="1" fill="#fff" opacity=".55" />
         </g>
-        <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt16 12.038s linear infinite" />
-        <g class="burst" style="animation:burst16 12.038s linear infinite">
+        <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt18 12.716s linear infinite" />
+        <g class="burst" style="animation:burst18 12.716s linear infinite">
           <circle r="10" stroke="#fff" fill="none" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(0)" fill="#fff" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(45)" fill="#fc67c6" />
@@ -696,12 +736,12 @@
         </g>
       </g>
       <g transform="translate(440 183)">
-        <g color="#fc67c6" class="box" style="animation:box17 12.038s linear infinite">
+        <g color="#fc67c6" class="box" style="animation:box19 12.716s linear infinite">
           <rect x="-8" y="-8" width="16" height="16" rx="3" fill="#fc67c6" />
           <rect x="-5" y="-5" width="10" height="2" rx="1" fill="#fff" opacity=".55" />
         </g>
-        <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt17 12.038s linear infinite" />
-        <g class="burst" style="animation:burst17 12.038s linear infinite">
+        <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt19 12.716s linear infinite" />
+        <g class="burst" style="animation:burst19 12.716s linear infinite">
           <circle r="10" stroke="#fff" fill="none" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(0)" fill="#fff" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(45)" fill="#fc67c6" />
@@ -714,12 +754,12 @@
         </g>
       </g>
       <g transform="translate(440 163)">
-        <g color="#fc67c6" class="box" style="animation:box18 12.038s linear infinite">
+        <g color="#fc67c6" class="box" style="animation:box20 12.716s linear infinite">
           <rect x="-8" y="-8" width="16" height="16" rx="3" fill="#fc67c6" />
           <rect x="-5" y="-5" width="10" height="2" rx="1" fill="#fff" opacity=".55" />
         </g>
-        <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt18 12.038s linear infinite" />
-        <g class="burst" style="animation:burst18 12.038s linear infinite">
+        <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt20 12.716s linear infinite" />
+        <g class="burst" style="animation:burst20 12.716s linear infinite">
           <circle r="10" stroke="#fff" fill="none" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(0)" fill="#fff" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(45)" fill="#fc67c6" />
@@ -732,12 +772,12 @@
         </g>
       </g>
       <g transform="translate(440 143)">
-        <g color="#fc67c6" class="box" style="animation:box19 12.038s linear infinite">
+        <g color="#fc67c6" class="box" style="animation:box21 12.716s linear infinite">
           <rect x="-8" y="-8" width="16" height="16" rx="3" fill="#fc67c6" />
           <rect x="-5" y="-5" width="10" height="2" rx="1" fill="#fff" opacity=".55" />
         </g>
-        <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt19 12.038s linear infinite" />
-        <g class="burst" style="animation:burst19 12.038s linear infinite">
+        <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt21 12.716s linear infinite" />
+        <g class="burst" style="animation:burst21 12.716s linear infinite">
           <circle r="10" stroke="#fff" fill="none" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(0)" fill="#fff" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(45)" fill="#fc67c6" />
@@ -750,12 +790,12 @@
         </g>
       </g>
       <g transform="translate(440 123)">
-        <g color="#fc67c6" class="box" style="animation:box20 12.038s linear infinite">
+        <g color="#fc67c6" class="box" style="animation:box22 12.716s linear infinite">
           <rect x="-8" y="-8" width="16" height="16" rx="3" fill="#fc67c6" />
           <rect x="-5" y="-5" width="10" height="2" rx="1" fill="#fff" opacity=".55" />
         </g>
-        <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt20 12.038s linear infinite" />
-        <g class="burst" style="animation:burst20 12.038s linear infinite">
+        <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt22 12.716s linear infinite" />
+        <g class="burst" style="animation:burst22 12.716s linear infinite">
           <circle r="10" stroke="#fff" fill="none" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(0)" fill="#fff" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(45)" fill="#fc67c6" />
@@ -768,12 +808,12 @@
         </g>
       </g>
       <g transform="translate(560 223)">
-        <g color="#60edff" class="box" style="animation:box21 12.038s linear infinite">
+        <g color="#60edff" class="box" style="animation:box23 12.716s linear infinite">
           <rect x="-8" y="-8" width="16" height="16" rx="3" fill="#60edff" />
           <rect x="-5" y="-5" width="10" height="2" rx="1" fill="#fff" opacity=".55" />
         </g>
-        <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt21 12.038s linear infinite" />
-        <g class="burst" style="animation:burst21 12.038s linear infinite">
+        <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt23 12.716s linear infinite" />
+        <g class="burst" style="animation:burst23 12.716s linear infinite">
           <circle r="10" stroke="#fff" fill="none" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(0)" fill="#fff" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(45)" fill="#60edff" />
@@ -786,12 +826,12 @@
         </g>
       </g>
       <g transform="translate(560 203)">
-        <g color="#60edff" class="box" style="animation:box22 12.038s linear infinite">
+        <g color="#60edff" class="box" style="animation:box24 12.716s linear infinite">
           <rect x="-8" y="-8" width="16" height="16" rx="3" fill="#60edff" />
           <rect x="-5" y="-5" width="10" height="2" rx="1" fill="#fff" opacity=".55" />
         </g>
-        <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt22 12.038s linear infinite" />
-        <g class="burst" style="animation:burst22 12.038s linear infinite">
+        <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt24 12.716s linear infinite" />
+        <g class="burst" style="animation:burst24 12.716s linear infinite">
           <circle r="10" stroke="#fff" fill="none" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(0)" fill="#fff" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(45)" fill="#60edff" />
@@ -804,12 +844,12 @@
         </g>
       </g>
       <g transform="translate(680 223)">
-        <g color="#c18aff" class="box" style="animation:box23 12.038s linear infinite">
+        <g color="#c18aff" class="box" style="animation:box25 12.716s linear infinite">
           <rect x="-8" y="-8" width="16" height="16" rx="3" fill="#c18aff" />
           <rect x="-5" y="-5" width="10" height="2" rx="1" fill="#fff" opacity=".55" />
         </g>
-        <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt23 12.038s linear infinite" />
-        <g class="burst" style="animation:burst23 12.038s linear infinite">
+        <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt25 12.716s linear infinite" />
+        <g class="burst" style="animation:burst25 12.716s linear infinite">
           <circle r="10" stroke="#fff" fill="none" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(0)" fill="#fff" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(45)" fill="#c18aff" />
@@ -822,12 +862,12 @@
         </g>
       </g>
       <g transform="translate(680 203)">
-        <g color="#c18aff" class="box" style="animation:box24 12.038s linear infinite">
+        <g color="#c18aff" class="box" style="animation:box26 12.716s linear infinite">
           <rect x="-8" y="-8" width="16" height="16" rx="3" fill="#c18aff" />
           <rect x="-5" y="-5" width="10" height="2" rx="1" fill="#fff" opacity=".55" />
         </g>
-        <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt24 12.038s linear infinite" />
-        <g class="burst" style="animation:burst24 12.038s linear infinite">
+        <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt26 12.716s linear infinite" />
+        <g class="burst" style="animation:burst26 12.716s linear infinite">
           <circle r="10" stroke="#fff" fill="none" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(0)" fill="#fff" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(45)" fill="#c18aff" />
@@ -840,12 +880,12 @@
         </g>
       </g>
       <g transform="translate(680 183)">
-        <g color="#c18aff" class="box" style="animation:box25 12.038s linear infinite">
+        <g color="#c18aff" class="box" style="animation:box27 12.716s linear infinite">
           <rect x="-8" y="-8" width="16" height="16" rx="3" fill="#c18aff" />
           <rect x="-5" y="-5" width="10" height="2" rx="1" fill="#fff" opacity=".55" />
         </g>
-        <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt25 12.038s linear infinite" />
-        <g class="burst" style="animation:burst25 12.038s linear infinite">
+        <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt27 12.716s linear infinite" />
+        <g class="burst" style="animation:burst27 12.716s linear infinite">
           <circle r="10" stroke="#fff" fill="none" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(0)" fill="#fff" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(45)" fill="#c18aff" />
@@ -858,12 +898,12 @@
         </g>
       </g>
       <g transform="translate(680 163)">
-        <g color="#c18aff" class="box" style="animation:box26 12.038s linear infinite">
+        <g color="#c18aff" class="box" style="animation:box28 12.716s linear infinite">
           <rect x="-8" y="-8" width="16" height="16" rx="3" fill="#c18aff" />
           <rect x="-5" y="-5" width="10" height="2" rx="1" fill="#fff" opacity=".55" />
         </g>
-        <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt26 12.038s linear infinite" />
-        <g class="burst" style="animation:burst26 12.038s linear infinite">
+        <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt28 12.716s linear infinite" />
+        <g class="burst" style="animation:burst28 12.716s linear infinite">
           <circle r="10" stroke="#fff" fill="none" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(0)" fill="#fff" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(45)" fill="#c18aff" />

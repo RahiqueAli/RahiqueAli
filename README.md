@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://rahiqueali.github.io/portfolio/"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/a67bf9f635d00f47b1a01a302e1d66416990990b/assets/neon/skyline.svg?v=65edef4f5d18" alt="Rahique Ali · Open my interactive portfolio"></a>
+  <a href="https://rahiqueali.github.io/portfolio/"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/368b6807be3a4179992c22dbafbf9dd5dc799330/assets/neon/skyline.svg?v=9c7ddcc5a799" alt="Rahique Ali · Open my interactive portfolio"></a>
 </p>
 
 <p align="center">
@@ -89,19 +89,19 @@ Register → Sign in → Load profile
 </p>
 
 <p align="center">
-  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/nightlife.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/a67bf9f635d00f47b1a01a302e1d66416990990b/assets/neon/nightlife.svg?v=5c56eed30348" alt="My GitHub contribution calendar and streaks over the last year"></a>
+  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/nightlife.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/368b6807be3a4179992c22dbafbf9dd5dc799330/assets/neon/nightlife.svg?v=27fdfa3dcd7a" alt="My GitHub contribution calendar and streaks over the last year"></a>
 </p>
 
 <p align="center">
-  <a href="https://rahiqueali.github.io/RahiqueAli/"><img align="left" width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/ab53e8ed12670267266a1d5d22f280e490564c19/assets/neon/signal-flight.svg?v=bfe13901152d" alt="Play Signal Flight. Shoot the green squares from my GitHub contribution calendar."></a><a href="https://github.com/RahiqueAli/RahiqueAli/tree/main/signal-flight"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/ab53e8ed12670267266a1d5d22f280e490564c19/assets/neon/flight-source.svg?v=9d24814516fa" alt="Signal Flight game source"></a>
+  <a href="https://rahiqueali.github.io/RahiqueAli/"><img align="left" width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/368b6807be3a4179992c22dbafbf9dd5dc799330/assets/neon/signal-flight.svg?v=45e2001ee439" alt="Play Signal Flight. Shoot the green squares from my GitHub contribution calendar."></a><a href="https://github.com/RahiqueAli/RahiqueAli/tree/main/signal-flight"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/ab53e8ed12670267266a1d5d22f280e490564c19/assets/neon/flight-source.svg?v=9d24814516fa" alt="Signal Flight game source"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/profile-signal.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/a67bf9f635d00f47b1a01a302e1d66416990990b/assets/neon/profile-signal.svg?v=039a8f4d37d8" alt="My GitHub statistics and weekly contribution totals for the last year"></a>
+  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/profile-signal.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/368b6807be3a4179992c22dbafbf9dd5dc799330/assets/neon/profile-signal.svg?v=0ec9ec4315cc" alt="My GitHub statistics and weekly contribution totals for the last year"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/snake.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/a67bf9f635d00f47b1a01a302e1d66416990990b/assets/neon/snake.svg?v=cf68d2a50561" alt="Contribution Snake"></a>
+  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/snake.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/368b6807be3a4179992c22dbafbf9dd5dc799330/assets/neon/snake.svg?v=b7fdf8c77b3b" alt="Contribution Snake"></a>
 </p>
 
 <p align="center">

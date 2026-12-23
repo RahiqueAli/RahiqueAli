@@ -556,6 +556,15 @@
       <circle cx="15" cy="20.3" r="1" fill="#14223a" />
     </svg>
     <text x="609" y="212" font-size="13" fill="#fff" font-family="monospace" id="label2">Python 16%</text>
+    <g id="portfolio-badge" transform="translate(301 245)">
+      <rect width="161" height="42" rx="7" fill="#0a031a" stroke="#ff79c6" stroke-width="1.8" style="filter:drop-shadow(0 0 4px #ff57a3)" />
+      <g transform="translate(11 11)" fill="none" stroke="#ff92d2" stroke-width="1.7" stroke-linejoin="round">
+        <rect x="1" y="2" width="20" height="16" rx="2.5" />
+        <path d="M1 7h20M5 4.5h1m2 0h1M6 10l3 2.5L6 15m5 0h5" />
+      </g>
+      <text x="40" y="26" font-size="13" fill="#fff" font-family="monospace">My Portfolio</text>
+      <path d="M139 26l10-10m-9 0h9v9" fill="none" stroke="#ff92d2" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
     <text x="24" y="362" font-size="13" fill="#ead8ff" font-family="monospace" id="sky-count">53 weeks · 41 contributions</text>
     <rect x="0" y="345" width="29" height="2" rx="1" fill="#29f9ff" class="car" style="animation-delay:-0.0s" />
     <rect x="0" y="355" width="29" height="2" rx="1" fill="#ea73ff" class="car" style="animation-delay:-1.8s" />

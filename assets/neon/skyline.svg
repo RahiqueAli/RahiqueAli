@@ -17,7 +17,7 @@
       <path d="M32 0H0V32" fill="none" stroke="#cfadff" opacity=".06" />
     </pattern>
     <clipPath id="outline">
-      <rect x="3" y="3" width="754" height="370" rx="12" />
+      <rect x="3" y="3" width="754" height="370" />
     </clipPath>
   </defs>
   <style>
@@ -567,6 +567,5 @@
     <rect x="0" y="355" width="29" height="2" rx="1" fill="#ea73ff" class="car" style="animation-delay:-1.8s" />
     <rect x="0" y="365" width="29" height="2" rx="1" fill="#ceabff" class="car" style="animation-delay:-3.6s" />
   </g>
-  <rect x="3" y="3" width="754" height="370" rx="12" stroke="#8356b5" fill="none" opacity=".66" />
-  <path d="M3 23V15Q3 3 15 3H27 M733 3H745Q757 3 757 15V23 M3 353V361Q3 373 15 373H27 M733 373H745Q757 373 757 361V353" stroke="#f7e3ff" fill="none" stroke-width="1.2" />
+  <rect x="3" y="3" width="754" height="370" stroke="#8356b5" fill="none" opacity=".66" />
 </svg>

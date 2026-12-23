@@ -17,7 +17,7 @@
       <path d="M32 0H0V32" fill="none" stroke="#cfadff" opacity=".06" />
     </pattern>
     <clipPath id="outline">
-      <rect x="3" y="3" width="754" height="287" rx="12" />
+      <rect x="3" y="3" width="754" height="287" />
     </clipPath>
     <g id="logo-Dart">
       <path fill="#00dabf" d="M3 5 11 1l11 11v9h-9L2 10z" />
@@ -232,6 +232,5 @@
       </g>
     </g>
   </g>
-  <rect x="3" y="3" width="754" height="287" rx="12" stroke="#8356b5" fill="none" opacity=".66" />
-  <path d="M3 23V15Q3 3 15 3H27 M733 3H745Q757 3 757 15V23 M3 270V278Q3 290 15 290H27 M733 290H745Q757 290 757 278V270" stroke="#f7e3ff" fill="none" stroke-width="1.2" />
+  <rect x="3" y="3" width="754" height="287" stroke="#8356b5" fill="none" opacity=".66" />
 </svg>

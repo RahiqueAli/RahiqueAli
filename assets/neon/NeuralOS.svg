@@ -84,9 +84,9 @@
 @keyframes rim{to{stroke-dashoffset:-100}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}.rim{display:none}.passage{offset-distance:50%}}
 </style>
-<rect x="2" y="2" width="836" height="252" rx="19" fill="url(#base)" stroke="#762569" stroke-width="2"/>
-<rect x="2" y="2" width="836" height="252" rx="19" fill="url(#aura)"/>
-<rect class="rim" x="2" y="2" width="836" height="252" rx="19" pathLength="100" style="animation-delay:-4.8s"/>
+<rect x="2" y="2" width="836" height="252" fill="url(#base)" stroke="#762569" stroke-width="2"/>
+<rect x="2" y="2" width="836" height="252" fill="url(#aura)"/>
+<rect class="rim" x="2" y="2" width="836" height="252" pathLength="100" style="animation-delay:-4.8s"/>
 <text x="34" y="40" font-family="monospace" font-weight="bold" letter-spacing="1.6" font-size="14" fill="#ff78bb">DESKTOP · DOCUMENT SEARCH</text>
 <text x="33" y="92" font-family="Georgia,serif" font-size="45" fill="#fff4ff">NeuralOS</text>
 <path d="M789 43l17-17m-16 0h16v16" fill="none" stroke="#f5c4fa" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>

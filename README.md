@@ -118,9 +118,11 @@ Register → Sign in → Load profile
 <p align="center">
   <a href="https://www.linkedin.com/in/rahique-ali-78104a290/"><img src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/11fa5b34f50b35c26f7faf48792ac5417b7a45b1/assets/neon/linkedin.svg?v=561d64a61250" width="48%" alt="Rahique Ali on LinkedIn"></a>
   <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/mail.svg"><img src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/11fa5b34f50b35c26f7faf48792ac5417b7a45b1/assets/neon/mail.svg?v=69a948ac79ba" width="48%" alt="Email rahiqueali1@gmail.com"></a>
+  <br>
+  <a href="https://rahiqueali.github.io/portfolio/"><img src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/14e5e81702b322cc36c970f635fcd511d544ffcc/assets/neon/portfolio.svg?v=c2526cb4b00d" width="97%" alt="Portfolio · Drive the Night Circuit"></a>
 </p>
 
-[LinkedIn](https://www.linkedin.com/in/rahique-ali-78104a290/) · [rahiqueali1@gmail.com](mailto:rahiqueali1@gmail.com) · [GitHub](https://github.com/RahiqueAli) · [Browse my repositories](https://github.com/RahiqueAli?tab=repositories)
+[Portfolio](https://rahiqueali.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/rahique-ali-78104a290/) · [rahiqueali1@gmail.com](mailto:rahiqueali1@gmail.com) · [GitHub](https://github.com/RahiqueAli) · [Browse my repositories](https://github.com/RahiqueAli?tab=repositories)
 
 <p align="center">
   <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/farewell.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/11fa5b34f50b35c26f7faf48792ac5417b7a45b1/assets/neon/farewell.svg?v=9dd113588f49" alt="Thanks for visiting!"></a>

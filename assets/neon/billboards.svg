@@ -109,7 +109,7 @@
     <text x="65" y="105" font-size="16" fill="#faf1ff" font-family="sans-serif" id="lang0">JavaScript</text>
     <rect x="204" y="92" width="454" height="15" rx="7" fill="#421c4b" />
     <rect x="204" y="92" width="454.00" height="15" rx="7" fill="#f7e358" class="bar" style="animation-delay:0.0s" id="bar0" />
-    <text x="727" y="105" font-size="15" fill="#f6daff" font-family="monospace" text-anchor="end" id="percent0">32%</text>
+    <text x="727" y="105" font-size="15" fill="#f6daff" font-family="monospace" text-anchor="end" id="percent0">33%</text>
     <svg viewBox="0 0 24 24" aria-hidden="true" x="32" y="127" width="22" height="22" id="icon1">
       <path fill="#00dabf" d="M3 5 11 1l11 11v9h-9L2 10z" />
       <path fill="#039aab" d="M3 5h10l9 9v7h-3z" />
@@ -117,8 +117,8 @@
     </svg>
     <text x="65" y="144" font-size="16" fill="#faf1ff" font-family="sans-serif" id="lang1">Dart</text>
     <rect x="204" y="131" width="454" height="15" rx="7" fill="#421c4b" />
-    <rect x="204" y="131" width="395.88" height="15" rx="7" fill="#00bcb2" class="bar" style="animation-delay:0.15s" id="bar1" />
-    <text x="727" y="144" font-size="15" fill="#f6daff" font-family="monospace" text-anchor="end" id="percent1">28%</text>
+    <rect x="204" y="131" width="360.68" height="15" rx="7" fill="#00bcb2" class="bar" style="animation-delay:0.15s" id="bar1" />
+    <text x="727" y="144" font-size="15" fill="#f6daff" font-family="monospace" text-anchor="end" id="percent1">26%</text>
     <svg viewBox="0 0 24 24" aria-hidden="true" x="32" y="166" width="22" height="22" id="icon2">
       <path fill="#5196dc" d="M12 .9c-5.4 0-5.6 1.2-5.6 5h6v1H5c-5.9 0-5.5 10.3-1 10.3h1.7v-2.8c0-2.6 1.6-3.2 3.7-3.2h5.2c1.8 0 3-1.4 3-3.3V4c0-2.1-1.7-3.1-5.6-3.1" />
       <path fill="#fada6c" transform="rotate(180 12 12)" d="M12 .9c-5.4 0-5.6 1.2-5.6 5h6v1H5c-5.9 0-5.5 10.3-1 10.3h1.7v-2.8c0-2.6 1.6-3.2 3.7-3.2h5.2c1.8 0 3-1.4 3-3.3V4c0-2.1-1.7-3.1-5.6-3.1" />
@@ -127,7 +127,7 @@
     </svg>
     <text x="65" y="183" font-size="16" fill="#faf1ff" font-family="sans-serif" id="lang2">Python</text>
     <rect x="204" y="170" width="454" height="15" rx="7" fill="#421c4b" />
-    <rect x="204" y="170" width="217.45" height="15" rx="7" fill="#478bc8" class="bar" style="animation-delay:0.3s" id="bar2" />
+    <rect x="204" y="170" width="198.12" height="15" rx="7" fill="#478bc8" class="bar" style="animation-delay:0.3s" id="bar2" />
     <text x="727" y="183" font-size="15" fill="#f6daff" font-family="monospace" text-anchor="end" id="percent2">15%</text>
     <svg viewBox="0 0 24 24" aria-hidden="true" x="32" y="205" width="22" height="22" id="icon3">
       <rect x="1" y="1" width="22" height="22" rx="3" fill="#3178c6" />
@@ -135,30 +135,30 @@
     </svg>
     <text x="65" y="222" font-size="16" fill="#faf1ff" font-family="sans-serif" id="lang3">TypeScript</text>
     <rect x="204" y="209" width="454" height="15" rx="7" fill="#421c4b" />
-    <rect x="204" y="209" width="152.22" height="15" rx="7" fill="#4886eb" class="bar" style="animation-delay:0.44999999999999996s" id="bar3" />
-    <text x="727" y="222" font-size="15" fill="#f6daff" font-family="monospace" text-anchor="end" id="percent3">11%</text>
+    <rect x="204" y="209" width="166.43" height="15" rx="7" fill="#4886eb" class="bar" style="animation-delay:0.44999999999999996s" id="bar3" />
+    <text x="727" y="222" font-size="15" fill="#f6daff" font-family="monospace" text-anchor="end" id="percent3">12%</text>
     <svg viewBox="0 0 24 24" aria-hidden="true" x="32" y="244" width="22" height="22" id="icon4">
       <rect x="1" y="1" width="22" height="22" rx="3" fill="#a982ce" />
       <path fill="#fff" d="M5 5h14l-1.5 13L12 20l-5.5-2-.4-3.5h2.7l.2 1.5 3 1 3-1 .3-3H6l-.3-2.6h9.8l.3-2.7H5.3Z" />
     </svg>
     <text x="65" y="261" font-size="16" fill="#faf1ff" font-family="sans-serif" id="lang4">CSS</text>
     <rect x="204" y="248" width="454" height="15" rx="7" fill="#421c4b" />
-    <rect x="204" y="248" width="117.73" height="15" rx="7" fill="#ba9bda" class="bar" style="animation-delay:0.6s" id="bar4" />
+    <rect x="204" y="248" width="112.81" height="15" rx="7" fill="#ba9bda" class="bar" style="animation-delay:0.6s" id="bar4" />
     <text x="727" y="261" font-size="15" fill="#f6daff" font-family="monospace" text-anchor="end" id="percent4">8%</text>
     <g transform="translate(209 99.5)">
       <circle class="rm-run" r="3.6" fill="white" style="--run:444.00px;animation-delay:0.00s;opacity:0" id="dot0" />
     </g>
     <g transform="translate(209 138.5)">
-      <circle class="rm-run" r="3.6" fill="white" style="--run:385.88px;animation-delay:0.44s;opacity:0" id="dot1" />
+      <circle class="rm-run" r="3.6" fill="white" style="--run:350.68px;animation-delay:0.44s;opacity:0" id="dot1" />
     </g>
     <g transform="translate(209 177.5)">
-      <circle class="rm-run" r="3.6" fill="white" style="--run:207.45px;animation-delay:0.88s;opacity:0" id="dot2" />
+      <circle class="rm-run" r="3.6" fill="white" style="--run:188.12px;animation-delay:0.88s;opacity:0" id="dot2" />
     </g>
     <g transform="translate(209 216.5)">
-      <circle class="rm-run" r="3.6" fill="white" style="--run:142.22px;animation-delay:1.32s;opacity:0" id="dot3" />
+      <circle class="rm-run" r="3.6" fill="white" style="--run:156.43px;animation-delay:1.32s;opacity:0" id="dot3" />
     </g>
     <g transform="translate(209 255.5)">
-      <circle class="rm-run" r="3.6" fill="white" style="--run:107.73px;animation-delay:1.76s;opacity:0" id="dot4" />
+      <circle class="rm-run" r="3.6" fill="white" style="--run:102.81px;animation-delay:1.76s;opacity:0" id="dot4" />
     </g>
     <g transform="translate(586 10)">
       <g transform="translate(4 22)">

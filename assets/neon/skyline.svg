@@ -316,16 +316,16 @@
       </g>
       <g transform="translate(289.5 333)">
         <g class="tower" style="animation-delay:0.46s">
-          <rect y="-27" width="13.2" height="27" fill="#100823" stroke="#bc69ff" stroke-opacity=".45" />
-          <rect class="window" x="3" y="-21" width="2.5" height="3" fill="#bc69ff" style="animation-delay:-2s" />
-          <rect class="window" x="8" y="-12" width="2.5" height="3" fill="#bc69ff" style="animation-delay:-3s" />
+          <rect y="-26" width="13.2" height="26" fill="#100823" stroke="#bc69ff" stroke-opacity=".45" />
+          <rect class="window" x="3" y="-20" width="2.5" height="3" fill="#bc69ff" style="animation-delay:-2s" />
+          <rect class="window" x="8" y="-11" width="2.5" height="3" fill="#bc69ff" style="animation-delay:-3s" />
         </g>
       </g>
       <g transform="translate(303.4 333)">
         <g class="tower" style="animation-delay:0.48s">
-          <rect y="-22" width="13.2" height="22" fill="#100823" stroke="#ff6db1" stroke-opacity=".45" />
-          <rect class="window" x="8" y="-16" width="2.5" height="3" fill="#ff6db1" style="animation-delay:-3s" />
-          <rect class="window" x="3" y="-7" width="2.5" height="3" fill="#ff6db1" style="animation-delay:-4s" />
+          <rect y="-21" width="13.2" height="21" fill="#100823" stroke="#ff6db1" stroke-opacity=".45" />
+          <rect class="window" x="8" y="-15" width="2.5" height="3" fill="#ff6db1" style="animation-delay:-3s" />
+          <rect class="window" x="3" y="-6" width="2.5" height="3" fill="#ff6db1" style="animation-delay:-4s" />
         </g>
       </g>
       <g transform="translate(317.3 333)">
@@ -495,13 +495,12 @@
       </g>
       <g transform="translate(721.2 333)">
         <g class="tower" style="animation-delay:1.17s">
-          <rect y="-57" width="13.2" height="57" fill="#100823" stroke="#ff6db1" stroke-opacity=".45" />
-          <rect class="window" x="8" y="-51" width="2.5" height="3" fill="#ff6db1" style="animation-delay:-1s" />
-          <rect class="window" x="3" y="-42" width="2.5" height="3" fill="#ff6db1" style="animation-delay:-2s" />
-          <rect class="window" x="8" y="-33" width="2.5" height="3" fill="#ff6db1" style="animation-delay:-3s" />
-          <rect class="window" x="3" y="-24" width="2.5" height="3" fill="#ff6db1" style="animation-delay:-4s" />
-          <rect class="window" x="8" y="-15" width="2.5" height="3" fill="#ff6db1" style="animation-delay:-5s" />
-          <rect class="window" x="3" y="-6" width="2.5" height="3" fill="#ff6db1" style="animation-delay:-6s" />
+          <rect y="-54" width="13.2" height="54" fill="#100823" stroke="#ff6db1" stroke-opacity=".45" />
+          <rect class="window" x="8" y="-48" width="2.5" height="3" fill="#ff6db1" style="animation-delay:-1s" />
+          <rect class="window" x="3" y="-39" width="2.5" height="3" fill="#ff6db1" style="animation-delay:-2s" />
+          <rect class="window" x="8" y="-30" width="2.5" height="3" fill="#ff6db1" style="animation-delay:-3s" />
+          <rect class="window" x="3" y="-21" width="2.5" height="3" fill="#ff6db1" style="animation-delay:-4s" />
+          <rect class="window" x="8" y="-12" width="2.5" height="3" fill="#ff6db1" style="animation-delay:-5s" />
         </g>
       </g>
       <g transform="translate(735.1 333)">
@@ -536,14 +535,14 @@
       <rect x="1" y="1" width="22" height="22" rx="1" fill="#f7df43" />
       <text x="6" y="20" font-family="Arial,sans-serif" font-size="13" font-weight="900" fill="#0b0614">JS</text>
     </svg>
-    <text x="96" y="212" font-size="9" fill="#fff" font-family="monospace" id="label0">JavaScript 32%</text>
+    <text x="96" y="212" font-size="9" fill="#fff" font-family="monospace" id="label0">JavaScript 33%</text>
     <rect x="301" y="186" width="161" height="42" rx="7" fill="#0a031a" stroke="#00bcb2" stroke-width="1.8" style="filter:drop-shadow(0 0 4px #00bcb2)" id="sign1" />
     <svg viewBox="0 0 24 24" aria-hidden="true" x="311" y="196" width="22" height="22" id="icon1">
       <path fill="#00dabf" d="M3 5 11 1l11 11v9h-9L2 10z" />
       <path fill="#039aab" d="M3 5h10l9 9v7h-3z" />
       <path fill="#0a1224" stroke="#08e3ce" d="M3 5 19 21H9l-7-7z" />
     </svg>
-    <text x="340" y="212" font-size="13" fill="#fff" font-family="monospace" id="label1">Dart 28%</text>
+    <text x="340" y="212" font-size="13" fill="#fff" font-family="monospace" id="label1">Dart 26%</text>
     <rect x="570" y="186" width="126" height="42" rx="7" fill="#0a031a" stroke="#478bc8" stroke-width="1.8" style="filter:drop-shadow(0 0 4px #478bc8)" id="sign2" />
     <svg viewBox="0 0 24 24" aria-hidden="true" x="580" y="196" width="22" height="22" id="icon2">
       <path fill="#5196dc" d="M12 .9c-5.4 0-5.6 1.2-5.6 5h6v1H5c-5.9 0-5.5 10.3-1 10.3h1.7v-2.8c0-2.6 1.6-3.2 3.7-3.2h5.2c1.8 0 3-1.4 3-3.3V4c0-2.1-1.7-3.1-5.6-3.1" />
@@ -561,7 +560,7 @@
       <text x="40" y="26" font-size="13" fill="#fff" font-family="monospace">My Portfolio</text>
       <path d="M139 26l10-10m-9 0h9v9" fill="none" stroke="#ff92d2" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
     </g>
-    <text x="24" y="362" font-size="13" fill="#ead8ff" font-family="monospace" id="sky-count">53 weeks · 64 contributions</text>
+    <text x="24" y="362" font-size="13" fill="#ead8ff" font-family="monospace" id="sky-count">53 weeks · 68 contributions</text>
     <rect x="0" y="345" width="29" height="2" rx="1" fill="#29f9ff" class="car" style="animation-delay:-0.0s" />
     <rect x="0" y="355" width="29" height="2" rx="1" fill="#ea73ff" class="car" style="animation-delay:-1.8s" />
     <rect x="0" y="365" width="29" height="2" rx="1" fill="#ceabff" class="car" style="animation-delay:-3.6s" />

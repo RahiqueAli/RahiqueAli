@@ -89,7 +89,7 @@ Register → Sign in → Load profile
 </p>
 
 <p align="center">
-  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/nightlife.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/70d84a410495ccc46be4f14599eec1ddaac161b1/assets/neon/nightlife.svg?v=53d585aa908b" alt="My last 26 weeks of GitHub activity and contribution streaks"></a>
+  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/nightlife.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/1870f20d94203d45fcea2d0b761d4f52e9547066/assets/neon/nightlife.svg?v=f739b50f6f3b" alt="My GitHub contribution calendar and streaks over the last year"></a>
 </p>
 
 <p align="center">

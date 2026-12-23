@@ -127,7 +127,7 @@
     </svg>
     <text x="65" y="183" font-size="16" fill="#faf1ff" font-family="sans-serif" id="lang2">Python</text>
     <rect x="204" y="170" width="454" height="15" rx="7" fill="#421c4b" />
-    <rect x="204" y="170" width="211.22" height="15" rx="7" fill="#478bc8" class="bar" style="animation-delay:0.3s" id="bar2" />
+    <rect x="204" y="170" width="217.45" height="15" rx="7" fill="#478bc8" class="bar" style="animation-delay:0.3s" id="bar2" />
     <text x="727" y="183" font-size="15" fill="#f6daff" font-family="monospace" text-anchor="end" id="percent2">15%</text>
     <svg viewBox="0 0 24 24" aria-hidden="true" x="32" y="205" width="22" height="22" id="icon3">
       <rect x="1" y="1" width="22" height="22" rx="3" fill="#3178c6" />
@@ -152,7 +152,7 @@
       <circle class="rm-run" r="3.6" fill="white" style="--run:385.88px;animation-delay:0.44s;opacity:0" id="dot1" />
     </g>
     <g transform="translate(209 177.5)">
-      <circle class="rm-run" r="3.6" fill="white" style="--run:201.22px;animation-delay:0.88s;opacity:0" id="dot2" />
+      <circle class="rm-run" r="3.6" fill="white" style="--run:207.45px;animation-delay:0.88s;opacity:0" id="dot2" />
     </g>
     <g transform="translate(209 216.5)">
       <circle class="rm-run" r="3.6" fill="white" style="--run:135.93px;animation-delay:1.32s;opacity:0" id="dot3" />

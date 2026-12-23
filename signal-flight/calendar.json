@@ -63,7 +63,7 @@
       "col": 20,
       "row": 4,
       "count": 4,
-      "color": "#74fa89"
+      "color": "#42d26c"
     },
     {
       "date": "2026-05-13",
@@ -98,13 +98,13 @@
       "col": 51,
       "row": 2,
       "count": 4,
-      "color": "#74fa89"
+      "color": "#42d26c"
     },
     {
       "date": "2026-12-23",
       "col": 52,
       "row": 3,
-      "count": 26,
+      "count": 28,
       "color": "#74fa89"
     },
     {
@@ -119,7 +119,7 @@
       "col": 52,
       "row": 0,
       "count": 3,
-      "color": "#42d26c"
+      "color": "#24a553"
     }
   ]
 }

@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://rahiqueali.github.io/portfolio/"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/1b43bcd2bb4d63bf03557d2cc5744be977abf2d9/assets/neon/skyline.svg?v=c54fa95679f1" alt="Rahique Ali · Open my interactive portfolio"></a>
+  <a href="https://rahiqueali.github.io/portfolio/"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/1567bb0219acbf9e74d59185fa7255e5124c7b55/assets/neon/skyline.svg?v=217772234b6c" alt="Rahique Ali · Open my interactive portfolio"></a>
 </p>
 
 <p align="center">
@@ -28,6 +28,7 @@
 <details>
 <summary>Latest public repository pushes</summary>
 
+- [`portfolio`](https://github.com/RahiqueAli/portfolio) · 23 Dec 2026, 13:53 UTC
 - [`NeuralOS`](https://github.com/RahiqueAli/NeuralOS) · 19 Dec 2026, 20:42 UTC
 - [`bidlive-app`](https://github.com/RahiqueAli/bidlive-app) · 19 Dec 2026, 13:46 UTC
 - [`SentinelX`](https://github.com/RahiqueAli/SentinelX) · 15 Dec 2026, 11:15 UTC
@@ -84,15 +85,15 @@ Register → Sign in → Load profile
 </p>
 
 <p align="center">
-  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/billboards.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/1eaf107afecba3167e72826b3b7499b420841d79/assets/neon/billboards.svg?v=7fb5cc4d85e2" alt="Top languages by code volume across my public repositories"></a>
+  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/billboards.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/1567bb0219acbf9e74d59185fa7255e5124c7b55/assets/neon/billboards.svg?v=fbda1456ffe2" alt="Top languages by code volume across my public repositories"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/nightlife.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/1eaf107afecba3167e72826b3b7499b420841d79/assets/neon/nightlife.svg?v=8731150a2b09" alt="My last 26 weeks of GitHub activity and contribution streaks"></a>
+  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/nightlife.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/1567bb0219acbf9e74d59185fa7255e5124c7b55/assets/neon/nightlife.svg?v=814858a48512" alt="My last 26 weeks of GitHub activity and contribution streaks"></a>
 </p>
 
 <p align="center">
-  <a href="https://rahiqueali.github.io/RahiqueAli/"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/1eaf107afecba3167e72826b3b7499b420841d79/assets/neon/signal-flight.svg?v=798e5bd9aec2" alt="Play Signal Flight. Each green square is an active day on my GitHub calendar. Shoot it to score that day's contributions."></a>
+  <a href="https://rahiqueali.github.io/RahiqueAli/"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/1567bb0219acbf9e74d59185fa7255e5124c7b55/assets/neon/signal-flight.svg?v=5f8f53bd9c53" alt="Play Signal Flight. Each green square is an active day on my GitHub calendar. Shoot it to score that day's contributions."></a>
 </p>
 <p align="center">
   <a href="https://rahiqueali.github.io/RahiqueAli/"><strong>Play Signal Flight ↗</strong></a> ·
@@ -101,11 +102,11 @@ Register → Sign in → Load profile
 </p>
 
 <p align="center">
-  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/profile-signal.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/1eaf107afecba3167e72826b3b7499b420841d79/assets/neon/profile-signal.svg?v=b17da770365b" alt="My GitHub statistics and weekly contribution totals for the last year"></a>
+  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/profile-signal.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/1567bb0219acbf9e74d59185fa7255e5124c7b55/assets/neon/profile-signal.svg?v=84e1f313e720" alt="My GitHub statistics and weekly contribution totals for the last year"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/snake.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/1eaf107afecba3167e72826b3b7499b420841d79/assets/neon/snake.svg?v=fcc75cf40355" alt="Contribution Snake"></a>
+  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/snake.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/1567bb0219acbf9e74d59185fa7255e5124c7b55/assets/neon/snake.svg?v=fc32bf3dc9be" alt="Contribution Snake"></a>
 </p>
 
 <p align="center">

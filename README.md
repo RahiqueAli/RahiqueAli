@@ -92,7 +92,7 @@ Register → Sign in → Load profile
 </p>
 
 <p align="center">
-  <a href="https://rahiqueali.github.io/RahiqueAli/"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/3ecd4e544ad0ed2d7f0259aa1d33b5d8bb8d8195/assets/neon/signal-flight.svg?v=4585b0693701" alt="Play Signal Flight. Each glowing box represents one of my GitHub contributions. Tap a stack or aim with the arrows and fire with Space."></a>
+  <a href="https://rahiqueali.github.io/RahiqueAli/"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/3ecd4e544ad0ed2d7f0259aa1d33b5d8bb8d8195/assets/neon/signal-flight.svg?v=4585b0693701" alt="Play Signal Flight. Each green square is an active day on my GitHub calendar. Shoot it to score that day's contributions."></a>
 </p>
 <p align="center">
   <a href="https://rahiqueali.github.io/RahiqueAli/"><strong>Play Signal Flight ↗</strong></a> ·

@@ -1,24 +1,35 @@
-"""Build Signal Flight's playable waves and the matching first-wave preview."""
-from datetime import date
+"""Use the same week and weekday coordinates for the game and the README."""
+from datetime import date, timedelta
 import json
 from pathlib import Path
 import xml.etree.ElementTree as ET
 
 SVG = "{http://www.w3.org/2000/svg}"
 DATA = Path("signal-flight/calendar.json")
-COLORS = ["#fc67c6", "#60edff", "#c18aff"]
+LEVELS = ("NONE", "FIRST_QUARTILE", "SECOND_QUARTILE", "THIRD_QUARTILE", "FOURTH_QUARTILE")
+COLORS = ("#35204c", "#137947", "#24a553", "#42d26c", "#74fa89")
 
 
-def calendar_level(days):
-    # Keep each active date in one lane. Carry any overflow into later waves.
-    pending = [(d["date"], d["contributionCount"]) for d in reversed(days)
-               if d["contributionCount"] > 0]
-    waves = []
-    while pending:
-        current, pending = pending[:6], pending[6:]
-        waves.append([{"date": day, "count": min(7, count)} for day, count in current])
-        pending.extend((day, count - 7) for day, count in current if count > 7)
-    return {"through": days[-1]["date"], "waves": waves}
+def calendar_level(weeks):
+    targets, months = [], []
+    first = weeks[0]["contributionDays"][0]
+    sunday = date.fromisoformat(first["date"]) - timedelta(days=first["weekday"])
+    for col, week in enumerate(weeks):
+        start = sunday + timedelta(weeks=col)
+        if not col or start.day <= 7:
+            months.append({"col": col, "label": start.strftime("%b")})
+        # Shoot up a week from the bottom so preview shots never cross a lit cell.
+        for day in reversed(week["contributionDays"]):
+            row, count = day["weekday"], day["contributionCount"]
+            if (start + timedelta(days=row)).isoformat() != day["date"]:
+                raise ValueError("GitHub calendar coordinates do not match date")
+            if count:
+                shade = LEVELS.index(day["contributionLevel"])
+                targets.append({"date": day["date"], "col": col, "row": row,
+                                "count": count, "color": COLORS[shade]})
+    last = weeks[-1]["contributionDays"][-1]
+    return {"start": sunday.isoformat(), "through": last["date"], "columns": len(weeks),
+            "lastRow": last["weekday"], "months": months, "targets": targets}
 
 
 def element(parent, tag, **attrs):
@@ -27,42 +38,42 @@ def element(parent, tag, **attrs):
 
 def animate(card, level):
     # Absolute times keep the projectile, impact and ship aligned for any count.
-    waves = level["waves"]
-    lanes = waves[0] if waves else []
-    total = sum(lane["count"] for wave in waves for lane in wave)
+    targets = level["targets"]
+    total = sum(t["count"] for t in targets)
     card.find(SVG + "title").text = f"Signal Flight · {total} GitHub contributions"
     layer = card.find(".//*[@id='flight-board']")
     layer.clear()
     layer.set("id", "flight-board")
     element(layer, "desc").text = json.dumps(level, separators=(",", ":"))
-    caption = f"WAVE 1/{len(waves)}   ·   {total} CONTRIBUTIONS" if waves else "NO CONTRIBUTIONS YET"
+    caption = f"{len(targets)} DAYS   ·   {total} CONTRIBUTIONS" if targets else "NO CONTRIBUTIONS YET"
     element(layer, "text", x=541, y=40, fill="#f1ccff",
             **{"text-anchor": "end", "font-family": "monospace", "font-size": 12}).text = caption
-    points = [17] if len(lanes) == 1 else [
-        round(2 + 30*i/(len(lanes)-1)) for i in range(len(lanes))]
-    for col in range(35):
+    def x_at(col):
+        return round(68 + 652 * col / max(1, level["columns"]-1), 2)
+    def y_at(row):
+        return 112 + row*13
+    labels = {"font-size": 11, "font-family": "monospace", "fill": "#e4cfed"}
+    for month in level["months"]:
+        element(layer, "text", x=x_at(month["col"])-5, y=95, **labels).text = month["label"]
+    for row, label in ((1, "Mon"), (3, "Wed"), (5, "Fri")):
+        element(layer, "text", x=32, y=y_at(row)+4, **labels).text = label
+    active = {(t["col"], t["row"]) for t in targets}
+    for col in range(level["columns"]):
         for row in range(7):
-            # Leave the site of a shattered tile completely empty.
-            if col in points and row < lanes[points.index(col)]["count"]:
+            if (col, row) in active or (col == level["columns"]-1 and row > level["lastRow"]):
                 continue
-            element(layer, "rect", x=33+col*20, y=216-row*20, width=14, height=14,
-                    rx=3, fill="#482767", opacity=".58")
+            element(layer, "rect", x=x_at(col)-5, y=y_at(row)-5, width=10, height=10,
+                    rx=2, fill="#40245c", opacity=".8")
     hits = []
     track = [(0, 380)]
-    time = .35
-    for i, (lane, col) in enumerate(zip(lanes, points)):
-        x = 40 + 20*col
-        color = COLORS[i % 3]
-        label = date.fromisoformat(lane["date"]).strftime("%b %d")
-        element(layer, "text", x=x, y=87, fill=color,
-                **{"font-size": 12, "font-family": "monospace", "text-anchor": "middle"}).text = label
-        time += .2 + abs(x - track[-1][1]) / 600
+    time = 1.1
+    for target in targets:
+        x, y = x_at(target["col"]), y_at(target["row"])
+        time += .11 + abs(x - track[-1][1]) / 420
         track.append((time, x))
-        for j in range(lane["count"]):
-            y = 223 - j*20
-            impact = time + .13 + j*.018
-            hits.append((time, impact, x, y, color))
-            time = impact + .11
+        impact = time + (249-y)/405
+        hits.append((time, impact, x, y, target["color"]))
+        time = impact + .18
         track.append((time, x))
     track.append((time + .9, 380))
     duration = time + 1.5
@@ -82,8 +93,7 @@ def animate(card, level):
         def effect(name):
             return {"class": name, "style": f"animation:{name}{i} {duration:.3f}s linear infinite"}
         box = element(group, "g", color=color, **effect("box"))
-        element(box, "rect", x=-8, y=-8, width=16, height=16, rx=3, fill=color)
-        element(box, "rect", x=-5, y=-5, width=10, height=2, rx=1, fill="#fff", opacity=".55")
+        element(box, "rect", x=-5, y=-5, width=10, height=10, rx=2, fill=color)
         element(group, "rect", x=-1.7, y=0, width=3.4, height=12, rx=1.7,
                 fill="#fff", **effect("bolt"))
         burst = element(group, "g", **effect("burst"))

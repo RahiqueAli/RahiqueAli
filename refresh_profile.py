@@ -34,7 +34,7 @@ query Profile($login: String!, $cursor: String, $start: DateTime!, $end: DateTim
       totalRepositoriesWithContributedCommits
       contributionCalendar {
         totalContributions
-        weeks { contributionDays { date contributionCount weekday } }
+        weeks { contributionDays { date contributionCount weekday contributionLevel } }
       }
     }
     repositories(first: 50, after: $cursor, ownerAffiliations: [OWNER], privacy: PUBLIC) {
@@ -65,6 +65,29 @@ def fetch(login):
     today = datetime.now(ZoneInfo(tz) if tz else None).date()
     window = calendar_window(today)
     profile = github(QUERY, login=login, cursor=None, **window)
+    # The profile grid starts on Sunday, up to six days before a rolling
+    # 365-day window. Complete that column without shifting any weekdays.
+    calendar = profile["contributionsCollection"]["contributionCalendar"]
+    first_week = calendar["weeks"][0]["contributionDays"]
+    first = date.fromisoformat(first_week[0]["date"])
+    offset = first_week[0]["weekday"]
+    if offset:
+        sunday = first - timedelta(days=offset)
+        prior = github("""
+          query($login: String!, $start: DateTime!, $end: DateTime!) {
+            user(login: $login) {
+              contributionsCollection(from: $start, to: $end) {
+                contributionCalendar {
+                  weeks { contributionDays { date contributionCount weekday contributionLevel } }
+                }
+              }
+            }
+          }
+        """, login=login, start=f"{sunday}T00:00:00Z", end=f"{first}T00:00:00Z")
+        previous = [d for w in prior["contributionsCollection"]["contributionCalendar"]["weeks"]
+                    for d in w["contributionDays"] if sunday.isoformat() <= d["date"] < first.isoformat()]
+        first_week[:0] = previous
+        calendar["totalContributions"] += sum(d["contributionCount"] for d in previous)
     repos = profile["repositories"]
     page = repos
     while page["pageInfo"]["hasNextPage"]:
@@ -272,16 +295,13 @@ def render(user):
     snake = read_card("snake")
     contribution_snake.draw(field(snake, "ra-snake"), weeks, count)
     changes["snake"] = encode(snake)
-    level = flight.calendar_level(days)
+    level = flight.calendar_level(weeks)
     preview = read_card("signal-flight")
     flight.animate(preview, level)
     changes["signal-flight"] = encode(preview)
     # Fail the refresh before publishing a mismatched or incomplete level.
-    by_date = Counter()
-    for wave in level["waves"]:
-        for lane in wave:
-            by_date[lane["date"]] += lane["count"]
-    if by_date != Counter({d["date"]: d["contributionCount"] for d in days if d["contributionCount"]}):
+    by_date = {t["date"]: t["count"] for t in level["targets"]}
+    if len(by_date) != len(level["targets"]) or by_date != {d["date"]: d["contributionCount"] for d in days if d["contributionCount"]}:
         raise ValueError("Signal Flight does not match the contribution calendar")
     flight.DATA.write_text(json.dumps(level, indent=2) + "\n", encoding="utf8")
     for svg in changes.values():
@@ -291,7 +311,7 @@ def render(user):
         with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf8") as summary:
             print(f"### {user['login']} · {first} through {last}\n", file=summary)
             print(f"{count} contributions · {values['commits']} commits · {values['repos']} public "
-                  f"repositories · {sum(by_date.values())} Signal Flight boxes", file=summary)
+                  f"repositories · {len(by_date)} Signal Flight targets", file=summary)
     return changes
 
 

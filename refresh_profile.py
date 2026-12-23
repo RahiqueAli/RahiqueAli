@@ -167,21 +167,48 @@ def city(card, totals):
 
 
 def calendar_grid(card, weeks):
-    recent = weeks[-26:]
-    counts = {(i + 26 - len(recent), d["weekday"]): d["contributionCount"]
-              for i, week in enumerate(recent) for d in week["contributionDays"]}
-    peak = max(1, max(counts.values()))
-    for index, cell in enumerate(field(card, "days")):
-        col, row = divmod(index, 7)
-        count = counts.get((col, row), 0)
-        if count:
-            cell.set("class", "lit")
-            cell.set("fill", ("#9347f2", "#cf32c9", "#ff69b5")[min(2, count*3//peak)])
-            cell.attrib.pop("style", None)
-        else:
-            cell.set("class", "rm-tile")
-            cell.set("fill", "#35204c")
-            cell.set("style", f"animation-delay:{col*.092+abs(row-3)*.085-2:.2f}s")
+    """Draw every date returned by GitHub, omitting future days in the last week."""
+    level = flight.calendar_level(weeks)
+    palette = ("#38214f", "#8554dc", "#b558ec", "#ed57bd", "#ffafd7")
+    grid = field(card, "days")
+    grid[:] = []
+    grid.text = None
+    grid.set("aria-label", f"GitHub contributions from {level['start']} to {level['through']}")
+    step = 664 / len(weeks)
+    size = round(step - 2, 2)
+    def label(x, y, text):
+        flight.element(grid, "text", x=x, y=y, fill="#e7cdfa",
+                       **{"font-family": "monospace", "font-size": 12}).text = text
+
+    months = level["months"]
+    for i, month in enumerate(months):
+        if i + 1 < len(months) and months[i + 1]["col"] - month["col"] < 2:
+            continue
+        label(min(710, round(65 + month["col"] * step, 2)), 90, month["label"])
+    for row, name in ((1, "Mon"), (3, "Wed"), (5, "Fri")):
+        label(30, 108 + row * 14, name)
+
+    for col, week in enumerate(weeks):
+        for day in week["contributionDays"]:
+            row, count = day["weekday"], day["contributionCount"]
+            shade = flight.LEVELS.index(day["contributionLevel"])
+            cell = flight.element(grid, "rect", x=round(65 + col * step, 2),
+                                  y=98 + row * 14, width=size, height=size, rx=2.5,
+                                  fill=palette[shade])
+            if count:
+                cell.set("class", "lit")
+                cell.set("style", f"animation-delay:-{(col + row) % 4}s")
+            else:
+                cell.set("class", "rm-tile")
+                cell.set("style", f"animation-delay:{col*.092+abs(row-3)*.085-2:.2f}s")
+            suffix = "" if count == 1 else "s"
+            flight.element(cell, "title").text = f"{day['date']} · {count} contribution{suffix}"
+
+    label(572, 256, "Less")
+    for index, color in enumerate(palette):
+        flight.element(grid, "rect", x=610+index*15, y=245, width=11, height=11,
+                       rx=2, fill=color)
+    label(693, 256, "More")
 
 
 def language_cards(sky, board, repositories, changes):

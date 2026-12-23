@@ -25,60 +25,10 @@
 </p>
 
 <!-- pushes:start -->
-<details>
-<summary>Latest public repository pushes</summary>
-
-- [`portfolio`](https://github.com/RahiqueAli/portfolio) · 23 Dec 2026, 13:53 UTC
-- [`NeuralOS`](https://github.com/RahiqueAli/NeuralOS) · 19 Dec 2026, 20:42 UTC
-- [`bidlive-app`](https://github.com/RahiqueAli/bidlive-app) · 19 Dec 2026, 13:46 UTC
-- [`SentinelX`](https://github.com/RahiqueAli/SentinelX) · 15 Dec 2026, 11:15 UTC
-- [`bidlive-api`](https://github.com/RahiqueAli/bidlive-api) · 14 May 2026, 17:09 UTC
-
-</details>
+<p align="center">
+  <a title="Open portfolio" href="https://github.com/RahiqueAli/portfolio"><img align="left" width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/c1b3a9345898084a9416348ff5a51e61d1d2bac5/assets/neon/push-0.svg?v=7cfe87887555" alt="portfolio · 23 Dec 2026, 13:53 UTC"></a><a title="Open NeuralOS" href="https://github.com/RahiqueAli/NeuralOS"><img align="left" width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/c1b3a9345898084a9416348ff5a51e61d1d2bac5/assets/neon/push-1.svg?v=2119c350c65c" alt="NeuralOS · 19 Dec 2026, 20:42 UTC"></a><a title="Open bidlive-app" href="https://github.com/RahiqueAli/bidlive-app"><img align="left" width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/c1b3a9345898084a9416348ff5a51e61d1d2bac5/assets/neon/push-2.svg?v=d891b5081057" alt="bidlive-app · 19 Dec 2026, 13:46 UTC"></a><a title="Open SentinelX" href="https://github.com/RahiqueAli/SentinelX"><img align="left" width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/c1b3a9345898084a9416348ff5a51e61d1d2bac5/assets/neon/push-3.svg?v=c15717ff5b80" alt="SentinelX · 15 Dec 2026, 11:15 UTC"></a><a title="Open bidlive-api" href="https://github.com/RahiqueAli/bidlive-api"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/c1b3a9345898084a9416348ff5a51e61d1d2bac5/assets/neon/push-4.svg?v=af50d5a264ad" alt="bidlive-api · 14 May 2026, 17:09 UTC"></a>
+</p>
 <!-- pushes:end -->
-
-<details>
-<summary>Project walkthroughs and source files</summary>
-
-### How BidLive handles an auction
-
-In the [Flutter app](https://github.com/RahiqueAli/bidlive-app/tree/HEAD/bidlive), bidders can follow the leading price, place a bid, or set a maximum and let auto-bidding take over.
-
-[Firebase Cloud Functions](https://github.com/RahiqueAli/bidlive-app/blob/HEAD/bidlive/functions/src/index.ts) start and close auctions on schedule and send reminders before bidding ends. A separate [web console](https://github.com/RahiqueAli/bidlive-app/tree/HEAD/bidlive_admin) lets admins manage listings, user roles, and wallet balances.
-
-**Built with** Flutter · Dart · Firebase Auth · Firestore · TypeScript · JavaScript
-
-### Investigating an incident in SentinelX
-
-In this security monitoring lab, you can replay an incident, compare detection rules with statistical outliers, and document how you resolved the case.
-
-In the [browser demo](https://rahiqueali.github.io/SentinelX/), open **Cases → Replay 13 events**. Follow the trail from failed sign-ins to a permission change and an unusual transfer.
-
-13 events → 8 alerts → 1 case
-
-My [Python training script](https://github.com/RahiqueAli/SentinelX/blob/HEAD/ml/train.py) uses scikit-learn’s Isolation Forest to flag unusual activity for review alongside rule-based alerts.
-
-**Built with** Python · scikit-learn · React · Node.js · Express · Socket.IO · Recharts · PostgreSQL
-
-### How NeuralOS finds a source
-
-I built NeuralOS so students can ask questions about a syllabus or exam notice and see the passage behind the answer. The Windows app also supports saved chats and web lookup.
-
-The [retrieval code](https://github.com/RahiqueAli/NeuralOS/blob/main/college.py) combines keyword and vector search. I use a [50-question evaluation](https://github.com/RahiqueAli/NeuralOS/blob/main/evaluate_college.py) to check answer accuracy, unsupported answers, and response time.
-
-**Built with** Python · React · Tauri · MiniLM
-
-### Signing in with the BidLive API
-
-BidLive uses a separate authentication API. Its [Express routes](https://github.com/RahiqueAli/bidlive-api/blob/HEAD/src/routes/auth.ts) handle registration, login, and fetching the signed-in user’s profile. Auction events run through Firebase Cloud Functions in the app repository.
-
-Register → Sign in → Load profile
-
-[Explore the server code ↗](https://github.com/RahiqueAli/bidlive-api/tree/HEAD/src)
-
-**Built with** TypeScript · Express · PostgreSQL · Drizzle ORM
-
-</details>
 
 <p align="center">
   <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/toolkit.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/11fa5b34f50b35c26f7faf48792ac5417b7a45b1/assets/neon/toolkit.svg?v=157803bd53ac" alt="My tech stack includes Dart, Flutter, JavaScript, TypeScript, React, Node.js, Express, Python, scikit-learn, PostgreSQL, Firebase, Docker and GitHub."></a>

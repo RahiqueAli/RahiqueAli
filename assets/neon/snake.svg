@@ -462,6 +462,7 @@
       <rect x="834" y="34" width="12" height="12" rx="2" fill="var(--c1)" style="animation:eat60 10.000s linear infinite" />
       <rect x="834" y="50" width="12" height="12" rx="2" fill="var(--c4)" style="animation:eat65 10.000s linear infinite" />
       <rect x="834" y="66" width="12" height="12" rx="2" fill="var(--c2)" style="animation:eat66 10.000s linear infinite" />
+      <rect x="834" y="82" width="12" height="12" rx="2" fill="var(--c0)" />
       <rect width="12" height="12" rx="4" fill="var(--cs)" class="segment" style="--time:10.000s;animation-delay:0.7463s" />
       <rect width="12" height="12" rx="4" fill="var(--cs)" class="segment" style="--time:10.000s;animation-delay:0.5970s" />
       <rect width="12" height="12" rx="4" fill="var(--cs)" class="segment" style="--time:10.000s;animation-delay:0.4478s" />

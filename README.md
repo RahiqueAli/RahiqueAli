@@ -46,19 +46,19 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/nightlife.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/5437ef1037a89eb1e9b85d3fad345d08901b277c/assets/neon/nightlife.svg?v=eeb2bd497134" alt="My GitHub contribution calendar and streaks over the last year"></a>
+  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/nightlife.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/a3532595bcded1fc4d4f0a6514d14dde742b3c69/assets/neon/nightlife.svg?v=7a0cbc603361" alt="My GitHub contribution calendar and streaks over the last year"></a>
 </p>
 
 <p align="center">
-  <a href="https://rahiqueali.github.io/RahiqueAli/"><img align="left" width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/5437ef1037a89eb1e9b85d3fad345d08901b277c/assets/neon/signal-flight.svg?v=0b38f8d59ef3" alt="Play Signal Flight. Shoot the green squares from my GitHub contribution calendar."></a><a href="https://github.com/RahiqueAli/RahiqueAli/tree/main/signal-flight"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/d1600bf1c1a844dfdd3580b3d25464359147bb31/assets/neon/flight-source.svg?v=8e97d2679fab" alt="Signal Flight game source"></a>
+  <a href="https://rahiqueali.github.io/RahiqueAli/"><img align="left" width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/a3532595bcded1fc4d4f0a6514d14dde742b3c69/assets/neon/signal-flight.svg?v=4e748fdb9522" alt="Play Signal Flight. Shoot the green squares from my GitHub contribution calendar."></a><a href="https://github.com/RahiqueAli/RahiqueAli/tree/main/signal-flight"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/d1600bf1c1a844dfdd3580b3d25464359147bb31/assets/neon/flight-source.svg?v=8e97d2679fab" alt="Signal Flight game source"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/profile-signal.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/5437ef1037a89eb1e9b85d3fad345d08901b277c/assets/neon/profile-signal.svg?v=6423091f6111" alt="My GitHub statistics and weekly contribution totals for the last year"></a>
+  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/profile-signal.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/a3532595bcded1fc4d4f0a6514d14dde742b3c69/assets/neon/profile-signal.svg?v=b4f7e1b44627" alt="My GitHub statistics and weekly contribution totals for the last year"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/snake.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/5437ef1037a89eb1e9b85d3fad345d08901b277c/assets/neon/snake.svg?v=5df0ffde5e48" alt="Contribution Snake"></a>
+  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/snake.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/a3532595bcded1fc4d4f0a6514d14dde742b3c69/assets/neon/snake.svg?v=b4c4d9c06428" alt="Contribution Snake"></a>
 </p>
 
 <p align="center">

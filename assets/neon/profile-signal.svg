@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="510" viewBox="0 0 760 510" role="img">
-  <title>GitHub statistics · 2026-12-25</title>
+  <title>GitHub statistics · 2026-12-26</title>
   <defs>
     <linearGradient id="night" x2=".15" y2="1">
       <stop stop-color="#110820" />
@@ -199,7 +199,7 @@ svg svg {overflow:visible;fill:none;stroke:currentColor;stroke-width:1.8;stroke-
     </svg>
     <text x="32" y="326" font-size="17" fill="#fff" font-family="sans-serif">Weekly contributions</text>
     <text x="728" y="326" font-size="15" fill="#ecceff" font-family="monospace" id="weekly-total" text-anchor="end">84 total</text>
-    <svg viewBox="0 0 736 113" role="img" aria-label="Weekly contributions from 2025-12-21 to 2026-12-25, 84 total" x="32" y="346" width="696" height="107" id="weekly">
+    <svg viewBox="0 0 736 113" role="img" aria-label="Weekly contributions from 2025-12-21 to 2026-12-26, 84 total" x="32" y="346" width="696" height="107" id="weekly">
       <defs>
         <linearGradient id="ra-activity" x2="0" y2="1">
           <stop stop-color="#ff69b5" stop-opacity=".56" />
@@ -218,7 +218,7 @@ svg svg {overflow:visible;fill:none;stroke:currentColor;stroke-width:1.8;stroke-
       <circle class="activity-dot" r="5" fill="#fff7fc" />
     </svg>
     <text x="32" y="482" font-size="14" fill="#e1c3ff" font-family="monospace" id="first-day">Dec 21, 2025</text>
-    <text x="620" y="482" font-size="14" fill="#e1c3ff" font-family="monospace" id="last-day">Dec 25, 2026</text>
+    <text x="620" y="482" font-size="14" fill="#e1c3ff" font-family="monospace" id="last-day">Dec 26, 2026</text>
     <g transform="translate(586 10)">
       <path d="M4 23H33L41 15L49 29L59 3L71 41L82 14L90 23H134" stroke="#b983e3" opacity=".55" fill="none" />
       <path class="rm-trace" d="M4 23H33L41 15L49 29L59 3L71 41L82 14L90 23H134" stroke="#5dfbfa" stroke-width="2.6" fill="none" pathLength="100" />

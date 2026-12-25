@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="120" viewBox="0 0 760 120" role="img">
-  <title>bidlive-api · 23 Dec 2026, 19:20 UTC</title>
+  <title>bidlive-api · 25 Dec 2026, 11:34 UTC</title>
   <defs>
     <linearGradient id="night" x2=".15" y2="1"><stop stop-color="#110820"/><stop offset="1" stop-color="#230d37"/></linearGradient>
     <radialGradient id="glow" cx=".78" cy=".23" r=".63"><stop stop-color="#7535c5" stop-opacity=".63"/><stop offset="1" stop-color="#482494" stop-opacity="0"/></radialGradient>
@@ -25,7 +25,7 @@
       <circle cx="45" r="7" stroke="#ff8bcb" stroke-width="1.6" fill="#211137"/>
       <circle cx="45" r="3" fill="#ff8bcb" style="filter:drop-shadow(0 0 3px #ff8bcb)"/>
       <text x="72" y="6" font-family="monospace" font-size="17" fill="#fff5ff">bidlive-api</text>
-      <text x="679" y="5" text-anchor="end" font-family="monospace" font-size="15" fill="#e1c8ff">23 Dec 2026, 19:20 UTC</text>
+      <text x="679" y="5" text-anchor="end" font-family="monospace" font-size="15" fill="#e1c8ff">25 Dec 2026, 11:34 UTC</text>
       <path d="M710 7l14-14m-13 0h13V6" fill="none" stroke="#ff8bcb" stroke-width="2"/>
       <g transform="translate(0 -24)"><rect x="336" y="12" width="74" height="24" rx="12" fill="#421d4c" stroke="#b4609f"/>
         <text x="373" y="28" text-anchor="middle" font-family="monospace" font-size="12" fill="#ffb4e4">LATEST</text><path d="M72 47.5H728" stroke="#aa83d6" opacity=".16"/></g>

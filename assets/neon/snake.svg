@@ -78,22 +78,23 @@
     <g transform="translate(32 67)">
       <rect width="696" height="1" fill="url(#line)" />
     </g>
-    <svg id="ra-snake" role="img" aria-label="Snake collecting 84 GitHub contributions" viewBox="-16 -32 880 192" width="712" height="156" x="24" y="71">
-      <style>@keyframes collect{0.000%{transform:translate(-14px,50px)}1.471%{transform:translate(2px,50px)}2.941%{transform:translate(18px,50px)}4.412%{transform:translate(34px,50px)}5.882%{transform:translate(50px,50px)}7.353%{transform:translate(66px,50px)}8.824%{transform:translate(82px,50px)}10.294%{transform:translate(98px,50px)}11.765%{transform:translate(114px,50px)}13.235%{transform:translate(130px,50px)}14.706%{transform:translate(146px,50px)}16.176%{transform:translate(162px,50px)}17.647%{transform:translate(178px,50px)}19.118%{transform:translate(194px,50px)}20.588%{transform:translate(210px,50px)}22.059%{transform:translate(226px,50px)}23.529%{transform:translate(242px,50px)}25.000%{transform:translate(258px,50px)}26.471%{transform:translate(274px,50px)}27.941%{transform:translate(290px,50px)}29.412%{transform:translate(306px,50px)}30.882%{transform:translate(306px,66px)}32.353%{transform:translate(322px,66px)}33.824%{transform:translate(322px,82px)}35.294%{transform:translate(322px,98px)}36.765%{transform:translate(338px,98px)}38.235%{transform:translate(354px,98px)}39.706%{transform:translate(370px,98px)}41.176%{transform:translate(386px,98px)}42.647%{transform:translate(402px,98px)}44.118%{transform:translate(418px,98px)}45.588%{transform:translate(434px,98px)}47.059%{transform:translate(450px,98px)}48.529%{transform:translate(466px,98px)}50.000%{transform:translate(482px,98px)}51.471%{transform:translate(498px,98px)}52.941%{transform:translate(514px,98px)}54.412%{transform:translate(530px,98px)}55.882%{transform:translate(546px,98px)}57.353%{transform:translate(562px,98px)}58.824%{transform:translate(578px,98px)}60.294%{transform:translate(594px,98px)}61.765%{transform:translate(610px,98px)}63.235%{transform:translate(626px,98px)}64.706%{transform:translate(642px,98px)}66.176%{transform:translate(658px,98px)}67.647%{transform:translate(674px,98px)}69.118%{transform:translate(690px,98px)}70.588%{transform:translate(706px,98px)}72.059%{transform:translate(722px,98px)}73.529%{transform:translate(738px,98px)}75.000%{transform:translate(754px,98px)}76.471%{transform:translate(770px,98px)}77.941%{transform:translate(786px,98px)}79.412%{transform:translate(802px,98px)}80.882%{transform:translate(802px,82px)}82.353%{transform:translate(802px,66px)}83.824%{transform:translate(802px,50px)}85.294%{transform:translate(802px,34px)}86.765%{transform:translate(818px,34px)}88.235%{transform:translate(818px,18px)}89.706%{transform:translate(818px,2px)}91.176%{transform:translate(818px,18px)}92.647%{transform:translate(818px,34px)}94.118%{transform:translate(818px,50px)}95.588%{transform:translate(818px,66px)}97.059%{transform:translate(818px,82px)}98.529%{transform:translate(834px,82px)}100.000%{transform:translate(850px,82px)}}
+    <svg id="ra-snake" role="img" aria-label="Snake collecting 87 GitHub contributions" viewBox="-16 -32 880 192" width="712" height="156" x="24" y="71">
+      <style>@keyframes collect{0.000%{transform:translate(-14px,50px)}1.370%{transform:translate(2px,50px)}2.740%{transform:translate(18px,50px)}4.110%{transform:translate(34px,50px)}5.479%{transform:translate(50px,50px)}6.849%{transform:translate(66px,50px)}8.219%{transform:translate(82px,50px)}9.589%{transform:translate(98px,50px)}10.959%{transform:translate(114px,50px)}12.329%{transform:translate(130px,50px)}13.699%{transform:translate(146px,50px)}15.068%{transform:translate(162px,50px)}16.438%{transform:translate(178px,50px)}17.808%{transform:translate(194px,50px)}19.178%{transform:translate(210px,50px)}20.548%{transform:translate(226px,50px)}21.918%{transform:translate(242px,50px)}23.288%{transform:translate(258px,50px)}24.658%{transform:translate(274px,50px)}26.027%{transform:translate(290px,50px)}27.397%{transform:translate(306px,50px)}28.767%{transform:translate(306px,66px)}30.137%{transform:translate(322px,66px)}31.507%{transform:translate(322px,82px)}32.877%{transform:translate(322px,98px)}34.247%{transform:translate(338px,98px)}35.616%{transform:translate(354px,98px)}36.986%{transform:translate(370px,98px)}38.356%{transform:translate(386px,98px)}39.726%{transform:translate(402px,98px)}41.096%{transform:translate(418px,98px)}42.466%{transform:translate(434px,98px)}43.836%{transform:translate(450px,98px)}45.205%{transform:translate(466px,98px)}46.575%{transform:translate(482px,98px)}47.945%{transform:translate(498px,98px)}49.315%{transform:translate(514px,98px)}50.685%{transform:translate(530px,98px)}52.055%{transform:translate(546px,98px)}53.425%{transform:translate(562px,98px)}54.795%{transform:translate(578px,98px)}56.164%{transform:translate(594px,98px)}57.534%{transform:translate(610px,98px)}58.904%{transform:translate(626px,98px)}60.274%{transform:translate(642px,98px)}61.644%{transform:translate(658px,98px)}63.014%{transform:translate(674px,98px)}64.384%{transform:translate(690px,98px)}65.753%{transform:translate(706px,98px)}67.123%{transform:translate(722px,98px)}68.493%{transform:translate(738px,98px)}69.863%{transform:translate(754px,98px)}71.233%{transform:translate(770px,98px)}72.603%{transform:translate(786px,98px)}73.973%{transform:translate(802px,98px)}75.342%{transform:translate(802px,82px)}76.712%{transform:translate(802px,66px)}78.082%{transform:translate(802px,50px)}79.452%{transform:translate(802px,34px)}80.822%{transform:translate(818px,34px)}82.192%{transform:translate(818px,18px)}83.562%{transform:translate(818px,2px)}84.932%{transform:translate(818px,18px)}86.301%{transform:translate(818px,34px)}87.671%{transform:translate(818px,50px)}89.041%{transform:translate(818px,66px)}90.411%{transform:translate(818px,82px)}91.781%{transform:translate(834px,82px)}93.151%{transform:translate(834px,66px)}94.521%{transform:translate(834px,50px)}95.890%{transform:translate(834px,34px)}97.260%{transform:translate(834px,18px)}98.630%{transform:translate(834px,2px)}100.000%{transform:translate(850px,2px)}}
 .segment{opacity:0;animation:collect var(--time) linear infinite,fade var(--time) linear infinite}
 @keyframes fade{0%,100%{opacity:0}2%,98%{opacity:1}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}
-@keyframes eat20{0%,29.362%{fill:var(--c1)}29.412%,98%{fill:var(--c0)}}
-@keyframes eat21{0%,30.832%{fill:var(--c1)}30.882%,98%{fill:var(--c0)}}
-@keyframes eat24{0%,35.244%{fill:var(--c1)}35.294%,98%{fill:var(--c0)}}
-@keyframes eat58{0%,85.244%{fill:var(--c1)}85.294%,98%{fill:var(--c0)}}
-@keyframes eat55{0%,80.832%{fill:var(--c1)}80.882%,98%{fill:var(--c0)}}
-@keyframes eat54{0%,79.362%{fill:var(--c1)}79.412%,98%{fill:var(--c0)}}
-@keyframes eat61{0%,89.656%{fill:var(--c1)}89.706%,98%{fill:var(--c0)}}
-@keyframes eat59{0%,86.715%{fill:var(--c1)}86.765%,98%{fill:var(--c0)}}
-@keyframes eat64{0%,94.068%{fill:var(--c4)}94.118%,98%{fill:var(--c0)}}
-@keyframes eat65{0%,95.538%{fill:var(--c2)}95.588%,98%{fill:var(--c0)}}
-@keyframes eat66{0%,97.009%{fill:var(--c3)}97.059%,98%{fill:var(--c0)}}</style>
+@keyframes eat20{0%,27.347%{fill:var(--c1)}27.397%,98%{fill:var(--c0)}}
+@keyframes eat21{0%,28.717%{fill:var(--c1)}28.767%,98%{fill:var(--c0)}}
+@keyframes eat24{0%,32.827%{fill:var(--c1)}32.877%,98%{fill:var(--c0)}}
+@keyframes eat58{0%,79.402%{fill:var(--c1)}79.452%,98%{fill:var(--c0)}}
+@keyframes eat55{0%,75.292%{fill:var(--c1)}75.342%,98%{fill:var(--c0)}}
+@keyframes eat54{0%,73.923%{fill:var(--c1)}73.973%,98%{fill:var(--c0)}}
+@keyframes eat61{0%,83.512%{fill:var(--c1)}83.562%,98%{fill:var(--c0)}}
+@keyframes eat59{0%,80.772%{fill:var(--c1)}80.822%,98%{fill:var(--c0)}}
+@keyframes eat64{0%,87.621%{fill:var(--c4)}87.671%,98%{fill:var(--c0)}}
+@keyframes eat65{0%,88.991%{fill:var(--c2)}89.041%,98%{fill:var(--c0)}}
+@keyframes eat66{0%,90.361%{fill:var(--c3)}90.411%,98%{fill:var(--c0)}}
+@keyframes eat72{0%,98.580%{fill:var(--c1)}98.630%,98%{fill:var(--c0)}}</style>
       <rect x="2" y="2" width="12" height="12" rx="2" fill="var(--c0)" />
       <rect x="2" y="18" width="12" height="12" rx="2" fill="var(--c0)" />
       <rect x="2" y="34" width="12" height="12" rx="2" fill="var(--c0)" />
@@ -458,12 +459,12 @@
       <rect x="818" y="66" width="12" height="12" rx="2" fill="var(--c2)" style="animation:eat65 10.000s linear infinite" />
       <rect x="818" y="82" width="12" height="12" rx="2" fill="var(--c3)" style="animation:eat66 10.000s linear infinite" />
       <rect x="818" y="98" width="12" height="12" rx="2" fill="var(--c0)" />
-      <rect x="834" y="2" width="12" height="12" rx="2" fill="var(--c0)" />
-      <rect width="12" height="12" rx="4" fill="var(--cs)" class="segment" style="--time:10.000s;animation-delay:0.7353s" />
-      <rect width="12" height="12" rx="4" fill="var(--cs)" class="segment" style="--time:10.000s;animation-delay:0.5882s" />
-      <rect width="12" height="12" rx="4" fill="var(--cs)" class="segment" style="--time:10.000s;animation-delay:0.4412s" />
-      <rect width="12" height="12" rx="4" fill="var(--cs)" class="segment" style="--time:10.000s;animation-delay:0.2941s" />
-      <rect width="12" height="12" rx="4" fill="var(--cs)" class="segment" style="--time:10.000s;animation-delay:0.1471s" />
+      <rect x="834" y="2" width="12" height="12" rx="2" fill="var(--c1)" style="animation:eat72 10.000s linear infinite" />
+      <rect width="12" height="12" rx="4" fill="var(--cs)" class="segment" style="--time:10.000s;animation-delay:0.6849s" />
+      <rect width="12" height="12" rx="4" fill="var(--cs)" class="segment" style="--time:10.000s;animation-delay:0.5479s" />
+      <rect width="12" height="12" rx="4" fill="var(--cs)" class="segment" style="--time:10.000s;animation-delay:0.4110s" />
+      <rect width="12" height="12" rx="4" fill="var(--cs)" class="segment" style="--time:10.000s;animation-delay:0.2740s" />
+      <rect width="12" height="12" rx="4" fill="var(--cs)" class="segment" style="--time:10.000s;animation-delay:0.1370s" />
       <rect width="12" height="12" rx="4" fill="#ffb6df" class="segment" style="--time:10.000s;animation-delay:0.0000s" />
     </svg>
     <g transform="translate(586 10)">

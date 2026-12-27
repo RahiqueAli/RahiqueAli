@@ -73,7 +73,7 @@
     <g transform="translate(32 67)">
       <rect width="696" height="1" fill="url(#line)" />
     </g>
-    <g id="days" aria-label="GitHub contributions from 2025-12-28 to 2026-12-27">
+    <g id="days" aria-label="GitHub contributions from 2025-12-28 to 2026-12-28">
       <text x="77.53" y="90" fill="#e7cdfa" font-family="monospace" font-size="12">Jan</text>
       <text x="127.64" y="90" fill="#e7cdfa" font-family="monospace" font-size="12">Feb</text>
       <text x="177.75" y="90" fill="#e7cdfa" font-family="monospace" font-size="12">Mar</text>
@@ -1184,6 +1184,9 @@
       <rect x="716.47" y="98" width="10.53" height="10.53" rx="2.5" fill="#ed57bd" class="lit" style="animation-delay:-0s">
         <title>2026-12-27 · 4 contributions</title>
       </rect>
+      <rect x="716.47" y="112" width="10.53" height="10.53" rx="2.5" fill="#38214f" class="rm-tile" style="animation-delay:2.95s">
+        <title>2026-12-28 · 0 contributions</title>
+      </rect>
       <text x="572" y="256" fill="#e7cdfa" font-family="monospace" font-size="12">Less</text>
       <rect x="610" y="245" width="11" height="11" rx="2" fill="#38214f" />
       <rect x="625" y="245" width="11" height="11" rx="2" fill="#8554dc" />
@@ -1200,7 +1203,7 @@
     </g>
     <g font-family="sans-serif" font-size="22" fill="#fff" font-weight="700">
       <text x="32" y="267" id="night-total">89</text>
-      <text x="211" y="267" id="current">1 day</text>
+      <text x="211" y="267" id="current">0 days</text>
       <text x="390" y="267" id="longest">4 days</text>
     </g>
     <g transform="translate(586 10)">

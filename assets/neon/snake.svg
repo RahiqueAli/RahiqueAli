@@ -460,6 +460,7 @@
       <rect x="818" y="82" width="12" height="12" rx="2" fill="var(--c3)" style="animation:eat66 10.000s linear infinite" />
       <rect x="818" y="98" width="12" height="12" rx="2" fill="var(--c0)" />
       <rect x="834" y="2" width="12" height="12" rx="2" fill="var(--c1)" style="animation:eat72 10.000s linear infinite" />
+      <rect x="834" y="18" width="12" height="12" rx="2" fill="var(--c0)" />
       <rect width="12" height="12" rx="4" fill="var(--cs)" class="segment" style="--time:10.000s;animation-delay:0.6849s" />
       <rect width="12" height="12" rx="4" fill="var(--cs)" class="segment" style="--time:10.000s;animation-delay:0.5479s" />
       <rect width="12" height="12" rx="4" fill="var(--cs)" class="segment" style="--time:10.000s;animation-delay:0.4110s" />

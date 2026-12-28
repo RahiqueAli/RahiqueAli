@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="256" viewBox="0 0 840 256">
-  <title>RealityLens — Detect objects in your browser and jump to the moments when motion peaks.</title>
+  <title>RealityLens — Detect objects in live or recorded video. Compare frames or sync notes to the cloud.</title>
   <defs>
     <linearGradient id="base" x2=".4" y2="1">
       <stop stop-color="#100620"/><stop offset=".66" stop-color="#200936"/><stop offset="1" stop-color="#120620"/>
@@ -35,8 +35,8 @@
   <text x="33" y="92" font-family="Georgia,serif" font-size="45" fill="#fff4ff">RealityLens</text>
   <path d="M789 43l17-17m-16 0h16v16" fill="none" stroke="#f5c4fa" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
   <g font-family="Arial,sans-serif" font-size="18" fill="#eadcf1">
-    <text x="34" y="126">Detect objects in your browser and jump to</text>
-    <text x="34" y="149">the moments when motion peaks.</text>
+    <text x="34" y="126">Detect objects in live or recorded video.</text>
+    <text x="34" y="149">Compare frames or sync notes to the cloud.</text>
   </g>
   <g font-family="monospace" font-size="14" fill="#ecd9ff">
     <rect x="34" y="196" width="151" height="29" rx="14" fill="#281338" stroke="#683679"/>

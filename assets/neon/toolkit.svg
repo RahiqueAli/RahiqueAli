@@ -195,8 +195,8 @@ svg svg {width:32px;flex:none;stroke:#df9bff;stroke-width:1.9;stroke-linecap:rou
       <rect width="696" height="1" fill="url(#line)"/>
     </g>
     <text x="34" y="377" font-size="14" fill="#fa98d1" font-family="monospace" letter-spacing="1.2">LEARNING THROUGH MY PROJECTS</text>
-    <text x="34" y="408" font-size="16" fill="#e6d9f8" font-family="sans-serif">Detecting objects in video with YOLO11 and ONNX Runtime Web</text>
-    <text x="34" y="434" font-size="16" fill="#e6d9f8" font-family="sans-serif">Tracking bids and orders with Express and PostgreSQL</text>
+    <text x="34" y="408" font-size="16" fill="#e6d9f8" font-family="sans-serif">Running YOLO11 in the browser with ONNX Runtime Web</text>
+    <text x="34" y="434" font-size="16" fill="#e6d9f8" font-family="sans-serif">Building live auctions with Flutter, Express and PostgreSQL</text>
     <text x="34" y="460" font-size="16" fill="#e6d9f8" font-family="sans-serif">Finding unusual sign-ins with Isolation Forest</text>
     <g transform="translate(586 10)">
       <g transform="translate(110 29)">

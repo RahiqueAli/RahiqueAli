@@ -73,7 +73,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/snake.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/5438ba553cd7b163c8b255fe447212ea8e6150f2/assets/neon/snake.svg?v=7e50141dbf33" alt="Contribution Snake"></a>
+  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/snake.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/0abd76b940c7ad25cfccfb9c6100ce393bbb9e8a/assets/neon/snake.svg?v=4c150dc3b736" alt="Contribution Snake sweeps down one active week and up the next, collecting each highlighted day once."></a>
 </p>
 
 <p align="center">

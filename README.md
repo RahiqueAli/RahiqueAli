@@ -3,6 +3,13 @@
 </p>
 
 <p align="center">
+  <a href="https://rahiqueali.github.io/portfolio/">Portfolio</a> ·
+  <a href="#what-im-working-on">Projects</a> ·
+  <a href="https://rahiqueali.github.io/RahiqueAli/">Play Signal Flight</a> ·
+  <a href="#connect-with-me">Contact</a>
+</p>
+
+<p align="center">
   <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/about.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/e601b29c44c10e0a87743f91217ff69dc025366e/assets/neon/about.svg?v=ae24cea24617" alt="I’m Rahique Ali, a B.Tech CSE student at the Institute of Engineering and Management. I’m a full-stack developer building web and mobile auction apps and video analysis tools."></a>
 </p>
 
@@ -11,22 +18,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/RahiqueAli/Realitylens"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/50c138b9abf58e42b621aaec4f956194f5967b60/assets/neon/Realitylens.svg?v=75e7d2cb5232" alt="RealityLens — Detect objects in your browser and jump to the moments when motion peaks."></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/RahiqueAli/Realitylens"><img src="https://img.shields.io/badge/Repository-RealityLens-351669?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;labelColor=100620" alt="RealityLens repository"></a>
-  <a href="https://realitylens-pocket-61bc.botanicalstoat1024.chatgpt.site/"><img src="https://img.shields.io/badge/Live%20Demo-Try%20sample%20videos-351669?style=for-the-badge&amp;labelColor=100620" alt="Try RealityLens with sample videos"></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/RahiqueAli/bidlive-app"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/7467459afd18eabba65f5836f968c0426be812f8/assets/neon/bidlive-app.svg?v=57b7b2d770bb" alt="BidLive — Follow the leading price, place a bid, or set a maximum and let auto-bidding take over."></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/RahiqueAli/bidlive-app"><img src="https://img.shields.io/badge/Repository-BidLive-351669?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;labelColor=100620" alt="Repository — BidLive"></a>
-  <a href="https://github.com/RahiqueAli/bidlive-app/releases/latest"><img src="https://img.shields.io/badge/APK%20Download-Android-351669?style=for-the-badge&amp;logo=android&amp;logoColor=white&amp;labelColor=100620" alt="APK Download — Android"></a>
-  <a href="https://bidlive-backend.onrender.com/demo.html"><img src="https://img.shields.io/badge/Live%20Demo-onrender.com-351669?style=for-the-badge&amp;logo=render&amp;logoColor=white&amp;labelColor=100620" alt="Live demo — onrender.com"></a>
+  <a href="https://github.com/RahiqueAli/bidlive-app"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/614ac588283487eb12be743a2f0b2b5cde28f583/assets/neon/bidlive-app.svg?v=959003e92e5a" alt="BidLive — Try a live auction in Flutter. Bid manually or set a limit for automatic bids."></a>
 </p>
 
 <p align="center">
@@ -34,16 +26,36 @@
 </p>
 
 <p align="center">
+  <a href="https://bidlive-backend.onrender.com/demo.html">Try the BidLive instant demo</a> ·
+  <a href="https://github.com/RahiqueAli/bidlive-app">Flutter app</a> ·
+  <a href="https://github.com/RahiqueAli/bidlive-api">TypeScript API</a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/RahiqueAli/Realitylens"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/614ac588283487eb12be743a2f0b2b5cde28f583/assets/neon/Realitylens.svg?v=a298a1e20aca" alt="RealityLens — Detect objects in live or recorded video. Compare frames or sync notes to the cloud."></a>
+</p>
+
+<p align="center">
+  <a href="https://realitylens-pocket-61bc.botanicalstoat1024.chatgpt.site/">Explore six sample videos</a> ·
+  <a href="https://github.com/RahiqueAli/Realitylens">RealityLens source</a>
+</p>
+
+<p align="center">
   <a href="https://github.com/RahiqueAli/SentinelX"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/fce86ac5336a565f9971a2b1c905b9f7235a48a1/assets/neon/SentinelX.svg?v=6669d94dcf56" alt="SentinelX — Replay 13 events and trace eight alerts back to a single security incident."></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/RahiqueAli/SentinelX"><img src="https://img.shields.io/badge/Repository-SentinelX-351669?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;labelColor=100620" alt="Repository — SentinelX"></a>
-  <a href="https://sentinelx-bsow.onrender.com/demo.html"><img src="https://img.shields.io/badge/Live%20Demo-onrender.com-351669?style=for-the-badge&amp;logo=render&amp;logoColor=white&amp;labelColor=100620" alt="Live demo — onrender.com"></a>
+  <a href="https://sentinelx-bsow.onrender.com/demo.html">Investigate a sample incident</a> ·
+  <a href="https://github.com/RahiqueAli/SentinelX">SentinelX source</a>
 </p>
 
 <p align="center">
   <a href="https://github.com/RahiqueAli/NeuralOS"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/fce86ac5336a565f9971a2b1c905b9f7235a48a1/assets/neon/NeuralOS.svg?v=204cb785cf28" alt="NeuralOS — Ask about a syllabus or exam notice and see the exact passage behind the answer."></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/RahiqueAli/NeuralOS/blob/main/preview.png">See a document comparison</a> ·
+  <a href="https://github.com/RahiqueAli/NeuralOS">NeuralOS for Windows</a>
 </p>
 
 <!-- pushes:start -->
@@ -53,7 +65,7 @@
 <!-- pushes:end -->
 
 <p align="center">
-  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/toolkit.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/50c138b9abf58e42b621aaec4f956194f5967b60/assets/neon/toolkit.svg?v=6f01efd37f07" alt="My tech stack includes Dart, Flutter, JavaScript, TypeScript, React, Node.js, Express, Python, scikit-learn, YOLO11, ONNX Runtime Web, PostgreSQL, Firebase, Docker and GitHub."></a>
+  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/toolkit.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/614ac588283487eb12be743a2f0b2b5cde28f583/assets/neon/toolkit.svg?v=44f82da6493b" alt="My tech stack includes Dart, Flutter, JavaScript, TypeScript, React, Node.js, Express, Python, scikit-learn, YOLO11, ONNX Runtime Web, PostgreSQL, Firebase, Docker and GitHub."></a>
 </p>
 
 <p align="center">

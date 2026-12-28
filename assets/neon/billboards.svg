@@ -2,13 +2,16 @@
   <title>Top repository languages</title>
   <defs>
     <linearGradient id="night" x2="1" y2="1">
-      <stop stop-color="#130A24"/><stop offset="1" stop-color="#0C0618"/>
+      <stop stop-color="#130A24" />
+      <stop offset="1" stop-color="#0C0618" />
     </linearGradient>
     <radialGradient id="glow" cx=".82" cy=".3" r=".58">
-      <stop stop-color="#6D28D9" stop-opacity=".7"/><stop offset="1" stop-color="#2E1065" stop-opacity="0"/>
+      <stop stop-color="#6D28D9" stop-opacity=".7" />
+      <stop offset="1" stop-color="#2E1065" stop-opacity="0" />
     </radialGradient>
     <radialGradient id="violetWash" cx=".29" cy=".76" r=".65">
-      <stop stop-color="#6D28D9" stop-opacity=".47"/><stop offset="1" stop-color="#2E1065" stop-opacity="0"/>
+      <stop stop-color="#6D28D9" stop-opacity=".47" />
+      <stop offset="1" stop-color="#2E1065" stop-opacity="0" />
     </radialGradient>
     <style>
       .duskEast{opacity:.85}.duskWest{opacity:.25}

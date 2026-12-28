@@ -29,7 +29,7 @@
 .type3{animation:typing .5s steps(44) 1.03s backwards}
 .type4{animation:typing .5s steps(41) 1.54s backwards}
 .type5{animation:typing .5s steps(15) 2.05s backwards}
-.type6{animation:typing .5s steps(43) 2.56s backwards}
+.type6{animation:typing .5s steps(63) 2.56s backwards}
 @keyframes typing{from{clip-path:inset(0 100% 0 0) fill-box}to{clip-path:inset(0) fill-box}}.cursor{animation:blink 1.2s steps(2) infinite}@keyframes blink{50%{opacity:.1}}
 
 
@@ -133,7 +133,7 @@
     <text x="52" y="325" font-size="16" fill="#e6d5ff" font-family="monospace" class="type3">› B.Tech in Computer Science and Engineering</text>
     <text x="52" y="349" font-size="16" fill="#e6d5ff" font-family="monospace" class="type4">› Institute of Engineering and Management</text>
     <text x="52" y="383" font-size="16" fill="#ffb4e7" font-family="monospace" class="type5">$ cat focus.txt</text>
-    <text x="52" y="408" font-size="16" fill="#e6d5ff" font-family="monospace" class="type6">› Full-stack development for web and mobile</text>
+    <text x="52" y="408" font-size="16" fill="#e6d5ff" font-family="monospace" class="type6">› I build web and mobile auction apps and video analysis tools.</text>
     <rect x="53" y="420" width="9" height="17" rx="0" fill="#ffa4ef" class="cursor"/>
     <g transform="translate(564 11)">
       <g fill="none" stroke-linecap="round" stroke-width="2">

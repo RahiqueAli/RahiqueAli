@@ -117,15 +117,15 @@
     </svg>
     <text x="65" y="144" font-size="16" fill="#faf1ff" font-family="sans-serif" id="lang1">Dart</text>
     <rect x="204" y="131" width="454" height="15" rx="7" fill="#421c4b" />
-    <rect x="204" y="131" width="34.97" height="15" rx="7" fill="#00bcb2" class="bar" style="animation-delay:0.15s" id="bar1" />
-    <text x="727" y="144" font-size="15" fill="#f6daff" font-family="monospace" text-anchor="end" id="percent1">6%</text>
+    <rect x="204" y="131" width="36.80" height="15" rx="7" fill="#00bcb2" class="bar" style="animation-delay:0.15s" id="bar1" />
+    <text x="727" y="144" font-size="15" fill="#f6daff" font-family="monospace" text-anchor="end" id="percent1">7%</text>
     <svg viewBox="0 0 24 24" aria-hidden="true" x="32" y="166" width="22" height="22" id="icon2">
       <rect x="1" y="1" width="22" height="22" rx="3" fill="#3178c6" />
       <text x="4" y="20" font-size="13" font-weight="bold" font-family="Arial,sans-serif" fill="#fff">TS</text>
     </svg>
     <text x="65" y="183" font-size="16" fill="#faf1ff" font-family="sans-serif" id="lang2">TypeScript</text>
     <rect x="204" y="170" width="454" height="15" rx="7" fill="#421c4b" />
-    <rect x="204" y="170" width="22.56" height="15" rx="7" fill="#4886eb" class="bar" style="animation-delay:0.3s" id="bar2" />
+    <rect x="204" y="170" width="22.58" height="15" rx="7" fill="#4886eb" class="bar" style="animation-delay:0.3s" id="bar2" />
     <text x="727" y="183" font-size="15" fill="#f6daff" font-family="monospace" text-anchor="end" id="percent2">4%</text>
     <svg viewBox="0 0 24 24" aria-hidden="true" x="32" y="205" width="22" height="22" id="icon3">
       <path fill="#5196dc" d="M12 .9c-5.4 0-5.6 1.2-5.6 5h6v1H5c-5.9 0-5.5 10.3-1 10.3h1.7v-2.8c0-2.6 1.6-3.2 3.7-3.2h5.2c1.8 0 3-1.4 3-3.3V4c0-2.1-1.7-3.1-5.6-3.1" />
@@ -135,7 +135,7 @@
     </svg>
     <text x="65" y="222" font-size="16" fill="#faf1ff" font-family="sans-serif" id="lang3">Python</text>
     <rect x="204" y="209" width="454" height="15" rx="7" fill="#421c4b" />
-    <rect x="204" y="209" width="20.03" height="15" rx="7" fill="#478bc8" class="bar" style="animation-delay:0.44999999999999996s" id="bar3" />
+    <rect x="204" y="209" width="20.00" height="15" rx="7" fill="#478bc8" class="bar" style="animation-delay:0.44999999999999996s" id="bar3" />
     <text x="727" y="222" font-size="15" fill="#f6daff" font-family="monospace" text-anchor="end" id="percent3">4%</text>
     <svg viewBox="0 0 24 24" aria-hidden="true" x="32" y="244" width="22" height="22" id="icon4">
       <rect x="1" y="1" width="22" height="22" rx="3" fill="#a982ce" />
@@ -143,22 +143,22 @@
     </svg>
     <text x="65" y="261" font-size="16" fill="#faf1ff" font-family="sans-serif" id="lang4">CSS</text>
     <rect x="204" y="248" width="454" height="15" rx="7" fill="#421c4b" />
-    <rect x="204" y="248" width="11.37" height="15" rx="7" fill="#ba9bda" class="bar" style="animation-delay:0.6s" id="bar4" />
+    <rect x="204" y="248" width="11.36" height="15" rx="7" fill="#ba9bda" class="bar" style="animation-delay:0.6s" id="bar4" />
     <text x="727" y="261" font-size="15" fill="#f6daff" font-family="monospace" text-anchor="end" id="percent4">2%</text>
     <g transform="translate(209 99.5)">
       <circle class="rm-run" r="3.6" fill="white" style="--run:444.00px;animation-delay:0.00s;opacity:0" id="dot0" />
     </g>
     <g transform="translate(209 138.5)">
-      <circle class="rm-run" r="3.6" fill="white" style="--run:24.97px;animation-delay:0.44s;opacity:0" id="dot1" />
+      <circle class="rm-run" r="3.6" fill="white" style="--run:26.80px;animation-delay:0.44s;opacity:0" id="dot1" />
     </g>
     <g transform="translate(209 177.5)">
-      <circle class="rm-run" r="3.6" fill="white" style="--run:12.56px;animation-delay:0.88s;opacity:0" id="dot2" />
+      <circle class="rm-run" r="3.6" fill="white" style="--run:12.58px;animation-delay:0.88s;opacity:0" id="dot2" />
     </g>
     <g transform="translate(209 216.5)">
-      <circle class="rm-run" r="3.6" fill="white" style="--run:10.03px;animation-delay:1.32s;opacity:0" id="dot3" />
+      <circle class="rm-run" r="3.6" fill="white" style="--run:10.00px;animation-delay:1.32s;opacity:0" id="dot3" />
     </g>
     <g transform="translate(209 255.5)">
-      <circle class="rm-run" r="3.6" fill="white" style="--run:1.37px;animation-delay:1.76s;opacity:0" id="dot4" />
+      <circle class="rm-run" r="3.6" fill="white" style="--run:1.36px;animation-delay:1.76s;opacity:0" id="dot4" />
     </g>
     <g transform="translate(586 10)">
       <g transform="translate(4 22)">

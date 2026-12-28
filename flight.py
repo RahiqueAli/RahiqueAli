@@ -53,14 +53,18 @@ def animate(card, level):
     def y_at(row):
         return 112 + row*13
     labels = {"font-size": 11, "font-family": "monospace", "fill": "#e4cfed"}
-    for month in level["months"]:
+    months = level["months"]
+    # A partial month at the left edge can overlap the next label.
+    if len(months) > 1 and x_at(months[1]["col"]) - x_at(months[0]["col"]) < 25:
+        months = months[1:]
+    for month in months:
         element(layer, "text", x=x_at(month["col"])-5, y=95, **labels).text = month["label"]
     for row, label in ((1, "Mon"), (3, "Wed"), (5, "Fri")):
         element(layer, "text", x=32, y=y_at(row)+4, **labels).text = label
-    active = {(t["col"], t["row"]) for t in targets}
+    # Keep every calendar tile under its removable green contribution.
     for col in range(level["columns"]):
         for row in range(7):
-            if (col, row) in active or (col == level["columns"]-1 and row > level["lastRow"]):
+            if col == level["columns"]-1 and row > level["lastRow"]:
                 continue
             element(layer, "rect", x=x_at(col)-5, y=y_at(row)-5, width=10, height=10,
                     rx=2, fill="#40245c", opacity=".8")

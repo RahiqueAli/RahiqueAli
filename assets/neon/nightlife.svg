@@ -1,27 +1,36 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="294" viewBox="0 0 760 294" role="img">
   <title>GitHub contributions over the last year</title>
   <defs>
-    <linearGradient id="night" x2=".15" y2="1">
-      <stop stop-color="#110820" />
-      <stop offset="1" stop-color="#230d37" />
+    <linearGradient id="night" x2="1" y2="1">
+      <stop stop-color="#130A24"/><stop offset="1" stop-color="#0C0618"/>
     </linearGradient>
-    <radialGradient id="glow" cx=".78" cy=".23" r=".63">
-      <stop stop-color="#7535c5" stop-opacity=".63" />
-      <stop offset="1" stop-color="#482494" stop-opacity="0" />
+    <radialGradient id="glow" cx=".82" cy=".3" r=".58">
+      <stop stop-color="#6D28D9" stop-opacity=".7"/><stop offset="1" stop-color="#2E1065" stop-opacity="0"/>
     </radialGradient>
+    <radialGradient id="violetWash" cx=".29" cy=".76" r=".65">
+      <stop stop-color="#6D28D9" stop-opacity=".47"/><stop offset="1" stop-color="#2E1065" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .duskEast{opacity:.85}.duskWest{opacity:.25}
+      @media (prefers-reduced-motion:no-preference){
+        .duskEast,.duskWest{animation:violetDrift 6s ease-in-out infinite alternate}
+        .duskWest{animation-direction:alternate-reverse}
+        @keyframes violetDrift{from{opacity:.14}to{opacity:1}}
+      }
+    </style>
     <linearGradient id="line">
       <stop stop-color="#d8b5ff" stop-opacity=".7" />
       <stop offset="1" stop-color="#994dee" stop-opacity=".04" />
     </linearGradient>
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" fill="none" stroke="#cfadff" opacity=".06" />
+      <path d="M32 0H0V32" fill="none" stroke="#a78bfa" opacity=".06" />
     </pattern>
     <clipPath id="outline">
-      <rect x="3" y="3" width="754" height="288" />
+      <rect x="3" y="3" width="754" height="288" rx="15" />
     </clipPath>
   </defs>
   <style>
-:root{--tube:#ff69b5;--tile:#321b48;--mono:Consolas,monospace}
+:root{--tube:#a78bfa;--tile:#321b48;--mono:Consolas,monospace}
 
 .lit{animation:flash 4s ease-in-out infinite}@keyframes flash{50%{filter:brightness(1.45)}}
 
@@ -34,7 +43,8 @@
 @media(prefers-reduced-motion:reduce){*{animation:none!important}.activity-dot,.letter,.rm-bit,.rm-meteor,.rm-trace,.rm-burst,.rm-warp,.rm-read,.rm-run{display:none}}</style>
   <g clip-path="url(#outline)">
     <rect x="0" y="0" width="760" height="294" rx="0" fill="url(#night)" />
-    <rect x="0" y="0" width="760" height="294" rx="0" fill="url(#glow)" />
+    <rect class="duskEast" x="0" y="0" width="760" height="294" rx="0" fill="url(#glow)" />
+    <rect class="duskWest" x="0" y="0" width="760" height="294" rx="0" fill="url(#violetWash)" />
     <rect x="0" y="0" width="760" height="294" rx="0" fill="url(#grid)" />
     <g opacity=".48" fill="#eff">
       <circle cx="65" cy="115" r="0.5" />
@@ -68,7 +78,7 @@
       <circle cx="118" cy="59" r="0.5" />
       <circle cx="39" cy="177" r="0.8" />
     </g>
-    <text x="32" y="46" fill="#fff6ff" font-size="30" font-family="Georgia,serif">Nightlife · <tspan fill="#ddb7ff" font-style="italic">GitHub contributions</tspan>
+    <text x="32" y="46" fill="#f5f3ff" font-size="30" font-family="Georgia,serif">Nightlife · <tspan fill="#d8b4fe" font-style="italic">GitHub contributions</tspan>
     </text>
     <g transform="translate(32 67)">
       <rect width="696" height="1" fill="url(#line)" />
@@ -1237,11 +1247,11 @@
       </g>
     </g>
   </g>
-  <rect x="3" y="3" width="754" height="288" stroke="#8356b5" fill="none" opacity=".66" />
+  <rect x="3" y="3" width="754" height="288" rx="15" stroke="#6945a1" fill="none" opacity=".66" />
   <style>
-.rim{fill:none;stroke:#ffd0ef;stroke-width:1.6;stroke-dasharray:8 92;stroke-linecap:round;animation:rim 11s linear infinite}
+.rim{fill:none;stroke:#c4b5fd;stroke-width:1.6;stroke-dasharray:8 92;stroke-linecap:round;animation:rim 11s linear infinite}
 @keyframes rim{to{stroke-dashoffset:-100}}
 @media (prefers-reduced-motion:reduce){.rim{display:none}}
   </style>
-  <rect class="rim" x="3" y="3" width="754" height="288" pathLength="100" style="animation-delay:-3.4s" />
+  <rect class="rim" x="3" y="3" width="754" height="288" rx="15" pathLength="100" style="animation-delay:-3.4s" />
 </svg>

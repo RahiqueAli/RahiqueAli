@@ -62,18 +62,9 @@ dd { margin-top: 6px; min-width: 6ch; font-size: clamp(18px,2.4vw,25px) }
   user-select: none;
   touch-action: manipulation;
 }
-canvas, #targets, #victory { position: absolute; inset: 0; width: 100%; height: 100% }
-#targets button {
-  position: absolute;
-  padding: 0;
-  background: transparent;
-  transform: translate(-50%, -50%);
-  border: 0;
-  min-width: 0;
-  min-height: 0;
-  border-radius: 8px;
-}
-#targets button[hidden] { display:none }
+canvas, #victory { position: absolute; inset: 0; width: 100%; height: 100% }
+canvas { touch-action: none }
+.controls button { touch-action: none; user-select: none }
 .primary { color: #230732; background: linear-gradient(105deg,#ff9fd9,#c7a0ff); border: 0; padding: 0 25px; gap: 14px; box-shadow: 0 0 24px #d055fc22 }
 #victory:not([hidden]) {
   display: flex; align-items: center; flex-direction: column; justify-content: center; gap: 22px;

@@ -9,8 +9,14 @@ const colors = ["#fc67c6", "#60edff", "#c18aff"];
 let recordKey, total, transition, daysLeft;
 const grid = { cols: 0, dx: 0, dy: 0, top: 0 };
 let width, height, horizon, shipY, background;
-let targets = [], queue, aim, ship, shot, debris, started, finished, hits, best;
+let targets = [], ship, shots, debris, started, finished, hits, best;
 let sound, lastFrame;
+const steering = new Map();
+const moveKeys = new Map([["KeyA",-1], ["ArrowLeft",-1], ["KeyD",1], ["ArrowRight",1]]);
+const nudge = .44;
+let dragId = null;
+const radius = () => Math.min(grid.dx, grid.dy) * .39;
+const shipScale = () => Math.min(1.15, height/360, width/390);
 const seconds = n => (n / 1000).toFixed(2) + "s";
 const columnX = col => grid.left + col * grid.dx;
 const rowY = row => grid.top + row * grid.dy;
@@ -89,6 +95,7 @@ async function loadCalendar() {
 }
 
 function reset() {
+  releaseControls();
   if (latest) {
     current = latest;
     total = current.targets.reduce((n, t) => n + t.count, 0);
@@ -96,7 +103,6 @@ function reset() {
   $("reset").disabled = false;
   if (!total) {
     targets = [];
-    $("targets").replaceChildren();
     $("victory").hidden = true;
     started = finished = null;
     ctx.clearRect(0,0,canvas.width,canvas.height);
@@ -109,69 +115,96 @@ function reset() {
     return;
   }
   $("help").textContent = help;
-  recordKey = "rahique-flight-v3:" + current.targets.map(t => t.col*7+t.row).join("-");
+  recordKey = "rahique-flight-manual-v1:" + current.targets.map(t => t.col*7+t.row).join("-");
   best = null;
   try { best = Number(localStorage.getItem(recordKey)) } catch {}
-  queue = [];
+  shots = [];
   debris = [];
-  started = finished = shot = transition = null;
+  started = finished = transition = null;
   ship = .5;
   hits = 0;
   $("victory").hidden = true;
   $("hits").textContent = "0 / " + total;
   $("clock").textContent = "0.00s";
   $("best").textContent = best ? seconds(best) : "—";
-  $("targets").replaceChildren();
-  targets = current.targets.map((day, i) => {
-    const button = document.createElement("button");
-    button.type = "button";
-    button.addEventListener("click", () => fire(i));
-    $("targets").append(button);
-    const label = new Date(day.date).toLocaleDateString("en-US",
-      {weekday:"short",month:"short", day:"numeric", timeZone:"UTC"});
-    button.title = label + " · " + day.count + (day.count===1 ? " contribution" : " contributions");
-    button.setAttribute("aria-label", "Shoot " + button.title);
-    return {...day, label, button, state:"ready"};
-  });
+  targets = current.targets.map(day => ({...day, cleared:false}));
   daysLeft = targets.length;
-  aim = 0;
-  $("status").textContent = daysLeft + " active days. Aiming at " + targets[aim].date;
+  $("status").textContent = daysLeft + " active days. " + help;
   setControls();
   resize();
 }
 
-function available(t) { return t?.state === "ready" }
+function playing() {
+  return !!total && finished === null;
+}
 function setControls() {
-  $("left").disabled = $("right").disabled = !targets.some(available);
-  $("fire").disabled = !available(targets[aim]);
-  for (const t of targets) t.button.disabled = !available(t);
+  $("left").disabled = $("right").disabled = $("fire").disabled = !playing();
   if (!targets.length) return;
   $("days").textContent = daysLeft + (daysLeft === 1 ? " day left" : " days left");
-  const t = targets[aim];
-  $("date").textContent = latest !== current ? "New calendar next round" :
-    available(t) ? t.label + " · +" + t.count : "Through " + current.through;
+  $("date").textContent = latest !== current ? "New calendar next round" : "Through " + current.through;
 }
-function move(step) {
-  for (let n=1; n<=targets.length; n++) {
-    const i = (aim + step*n + targets.length) % targets.length;
-    if (available(targets[i])) {
-      aim = i;
-      setControls();
-      $("status").textContent = "Aiming at " + targets[i].date;
-      return;
+function releaseControls() {
+  steering.clear();
+  dragId = null;
+}
+function steer(x) {
+  const edge = 25 * shipScale() / width;
+  ship = Math.max(edge, Math.min(1-edge, x));
+}
+function beginMove(key, direction) {
+  if (!playing() || steering.has(key)) return;
+  // A short press nudges by a fraction of a cell. Hold to cruise.
+  if (![...steering.values()].some(input => input.direction === direction)) {
+    steer(ship + direction * grid.dx * nudge / width);
+  }
+  steering.set(key, {direction, held:0});
+}
+function fire(point) {
+  if (!playing()) return;
+  const x = ship * width, y = shipY - 25 * shipScale();
+  const dx = point ? point.x - x : 0, dy = point ? point.y - y : -1;
+  const length = Math.hypot(dx, dy);
+  if (!length) return;
+  started ??= performance.now();
+  // Keep the launch line independent of later ship movement and resizes.
+  const speed = Math.max(height * 1.75, width * 1.05);
+  shots.push({x:ship, y:y/height, vx:dx/length*speed/width, vy:dy/length*speed/height});
+  tone(260);
+}
+
+// Segment versus a lit cell. Clip against both axes so fast shots cannot
+// jump a row, and return the entry time to resolve only the nearest hit.
+function entryTime(x, y, dx, dy, t) {
+  const r = radius();
+  let lo = 0, hi = 1;
+  for (const [offset, delta] of [[posX(t)-x,dx],[rowY(t.row)-y,dy]]) {
+    if (delta === 0) {
+      if (Math.abs(offset) > r) return Infinity;
+    } else {
+      const a = (offset-r)/delta, b = (offset+r)/delta;
+      lo = Math.max(lo, Math.min(a,b));
+      hi = Math.min(hi, Math.max(a,b));
+      if (lo > hi) return Infinity;
     }
   }
+  return lo;
 }
-function fire(index) {
-  const t = targets[index];
-  if (finished !== null || !available(t)) return;
-  started ??= performance.now();
-  queue.push(t);
-  t.state = "queued";
-  aim = index;
-  if (targets.some(available)) move(1);
-  else setControls();
-  tone(260);
+
+function fly(shot, dt) {
+  if (!playing()) return false;
+  let first = Infinity, hit;
+  for (const t of targets) {
+    if (t.cleared) continue;
+    const at = entryTime(shot.x*width, shot.y*height, shot.vx*width*dt, shot.vy*height*dt, t);
+    if (at < first) { first = at; hit = t; }
+  }
+  if (hit) {
+    impact(hit);
+    return false;
+  }
+  shot.x += shot.vx * dt;
+  shot.y += shot.vy * dt;
+  return shot.x >= 0 && shot.x <= 1 && shot.y >= 0 && shot.y <= 1;
 }
 function finish() {
   const record = !best || finished < best;
@@ -188,8 +221,7 @@ function finish() {
 }
 function impact(t) {
   const y = rowY(t.row);
-  t.state = "cleared";
-  t.button.hidden = true;
+  t.cleared = true;
   daysLeft--;
   hits += t.count;
   $("hits").textContent = hits + " / " + total;
@@ -206,6 +238,7 @@ function impact(t) {
   if (!daysLeft) {
     finished = performance.now() - started;
     $("clock").textContent = seconds(finished);
+    releaseControls();
     transition = .5;
   }
   setControls();
@@ -217,19 +250,16 @@ function advance(now, dt) {
     finish();
   }
   if (started !== null && finished === null) $("clock").textContent = seconds(Math.max(0, now - started));
-  const destination = shot?.target ?? queue[0] ?? targets[aim];
-  const distance = posX(destination) / width - ship;
-  ship += Math.sign(distance) * Math.min(Math.abs(distance), dt * 3.6);
-  if (!shot && queue.length && Math.abs(ship * width - posX(destination)) < 1) {
-    shot = {target:queue.shift(), progress:0};
+  let left = 0, right = 0;
+  for (const input of steering.values()) {
+    input.held += dt;
+    if (input.held <= .12) continue;
+    const speed = Math.min(.91, input.held * 2.02);
+    if (input.direction < 0) left = Math.max(left, speed);
+    else right = Math.max(right, speed);
   }
-  if (shot) {
-    shot.progress += dt / (.14 + (6-shot.target.row)*.018);
-    if (shot.progress >= 1) {
-      impact(shot.target);
-      shot = null;
-    }
-  }
+  if (right !== left) steer(ship + (right-left)*dt);
+  shots = shots.filter(shot => fly(shot, dt));
   for (const p of debris) {
     p.x += dt * p.vx;
     p.y += dt * p.vy;
@@ -333,9 +363,9 @@ function drawBackground(scale) {
     c.fillText(month.label,x,grid.top-cell/2-12);
     previous=x;
   }
-  const occupied = new Set(targets.map(t => t.col*7 + t.row));
+  // Draw the full calendar beneath the removable contribution layer.
   for (let col=0;col<grid.cols;col++) for (let row=0;row<7;row++) {
-    if (occupied.has(col*7+row) || (col===grid.cols-1 && row>current.lastRow)) continue;
+    if (col===grid.cols-1 && row>current.lastRow) continue;
     c.beginPath();
     c.roundRect(columnX(col)-cell/2,rowY(row)-cell/2,cell,cell,cell*.19);
     c.fillStyle = "#392052";
@@ -343,12 +373,6 @@ function drawBackground(scale) {
     c.strokeStyle="#bd81fd26";
     c.stroke();
   }
-}
-function positionButton(t) {
-  t.button.style.left = posX(t)+"px";
-  t.button.style.top = rowY(t.row)+"px";
-  t.button.style.width = grid.dx+"px";
-  t.button.style.height = grid.dy+"px";
 }
 function resize() {
   width = board.clientWidth;
@@ -364,14 +388,14 @@ function resize() {
   grid.dx = (width-grid.left-32)/Math.max(1,grid.cols-1);
   grid.dy = Math.min(height*.057,Math.max(13,grid.dx*1.1));
   grid.top = height*.34-grid.dy*3;
-  for (const t of targets) positionButton(t);
+  if (total && width) steer(ship);
   drawBackground(scale);
 }
 
 function drawShip(x, y, time) {
   ctx.save();
   ctx.translate(x,y);
-  const scale = Math.min(1.15, height/360, width/390);
+  const scale = shipScale();
   ctx.scale(scale,scale);
   const polygon = (points,fill) => {
     ctx.fillStyle=fill;
@@ -410,42 +434,33 @@ function draw(now) {
       ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(x+58,y-22);ctx.stroke();
     }
   }
-  const r = Math.min(grid.dx,grid.dy)*.39;
+  const r = radius();
   ctx.save();
   ctx.font = "bold 15px monospace";
   ctx.textAlign = "center";
-  for (const [i,t] of targets.entries()) {
-    if (t.state==="cleared") continue;
+  for (const t of targets) {
+    if (t.cleared) continue;
     ctx.shadowColor=t.color;
     ctx.shadowBlur=8;
-    ctx.fillStyle=t.state==="queued" ? "#fff" : t.color;
+    ctx.fillStyle=t.color;
     ctx.beginPath();
     ctx.roundRect(posX(t)-r,rowY(t.row)-r,r*2,r*2,r*.35);
     ctx.fill();
     ctx.shadowBlur=0;
   }
-  if (!shot && !queue.length && available(targets[aim])) {
-    const t = targets[aim];
+  for (const shot of shots) {
+    const x=shot.x*width, y=shot.y*height;
+    const angle=Math.atan2(shot.vy*height,shot.vx*width);
+    ctx.save();
+    ctx.shadowColor="#bc9cff";
+    ctx.shadowBlur=10;
     ctx.strokeStyle="#fff";
-    ctx.lineWidth=1.6;
+    ctx.lineWidth=3;
     ctx.beginPath();
-    ctx.arc(posX(t),rowY(t.row),r+3+Math.sin(time*.005),0,Math.PI*2);
+    ctx.moveTo(x,y);
+    ctx.lineTo(x-16*Math.cos(angle),y-16*Math.sin(angle));
     ctx.stroke();
-    ctx.lineWidth=1;
-    ctx.setLineDash([3,6]);
-    ctx.strokeStyle="#f3dfffbb";
-    ctx.beginPath();
-    ctx.moveTo(posX(t),rowY(t.row)+r+5);
-    ctx.lineTo(posX(t),shipY-32);
-    ctx.stroke();
-  }
-  if (shot) {
-    const x = posX(shot.target);
-    const y = mix(shipY-20,rowY(shot.target.row),shot.progress);
-    ctx.shadowColor=shot.target.color;
-    ctx.shadowBlur=12;
-    ctx.fillStyle="#fff";
-    ctx.fillRect(x-2,y,4,20);
+    ctx.restore();
   }
   for (const p of debris) {
     if (p.points) {
@@ -471,9 +486,40 @@ function tick(now) {
   requestAnimationFrame(tick);
 }
 
-$("left").onclick = () => move(-1);
-$("right").onclick = () => move(1);
-$("fire").onclick = () => fire(aim);
+function pointerPosition(e) {
+  const rect = canvas.getBoundingClientRect();
+  return {x:e.clientX-rect.left, y:e.clientY-rect.top};
+}
+canvas.onpointerdown = e => {
+  if (!playing() || e.button !== 0) return;
+  const point = pointerPosition(e);
+  if (point.y >= horizon) {
+    canvas.setPointerCapture(e.pointerId);
+    dragId = e.pointerId;
+    steer(point.x/width);
+  } else {
+    fire(point);
+  }
+};
+canvas.onpointermove = e => {
+  if (playing() && dragId === e.pointerId) steer(pointerPosition(e).x/width);
+};
+canvas.onlostpointercapture = e => { if (dragId === e.pointerId) dragId = null; };
+for (const [id, direction] of [["left",-1],["right",1]]) {
+  const button = $(id);
+  button.onpointerdown = e => {
+    if (e.button !== 0) return;
+    button.setPointerCapture(e.pointerId);
+    beginMove(e.pointerId, direction);
+  };
+  button.onlostpointercapture = e => steering.delete(e.pointerId);
+  button.onclick = e => {
+    if (e.detail === 0 && playing()) steer(ship + direction*grid.dx*nudge/width);
+  };
+}
+$("fire").onclick = () => fire();
+window.addEventListener("blur", releaseControls);
+document.addEventListener("keyup", e => steering.delete(e.code));
 $("again").onclick = $("reset").onclick = () => total ? reset() : loadCalendar();
 document.addEventListener("keydown", e => {
   if (!total || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
@@ -485,20 +531,21 @@ document.addEventListener("keydown", e => {
     if (e.code==="Space" && !e.repeat) { e.preventDefault(); reset(); }
     return;
   }
-  if (e.code==="ArrowLeft" || e.code==="ArrowRight") {
+  if (moveKeys.has(e.code)) {
     e.preventDefault();
     if (e.target.matches("button")) e.target.blur();
-    move(e.code==="ArrowLeft" ? -1 : 1);
+    if (!e.repeat) beginMove(e.code, moveKeys.get(e.code));
   } else if (e.code==="Space") {
     if (e.target.matches("button:focus-visible") && e.target.id !== "fire") return;
     e.preventDefault();
-    if (!e.repeat) fire(aim);
+    if (!e.repeat) fire();
   }
 });
 new ResizeObserver(resize).observe(board);
 $("reset").disabled = true;
 setControls();
 document.addEventListener("visibilitychange", () => {
+  if (document.hidden) releaseControls();
   if (!document.hidden && Date.now()-checkedAt >= 60000) loadCalendar();
 });
 setInterval(() => { if (!document.hidden) loadCalendar(); }, 300000);

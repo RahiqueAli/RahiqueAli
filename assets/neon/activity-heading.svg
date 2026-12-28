@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="100" viewBox="0 0 840 100" role="img">
+  <title>Recent activity</title>
+  <style>
+    .main{fill:#faf6ff} .accent{fill:#d3b4ff} .tag{fill:#bd9cf5} .note{fill:#b5aacb}
+    @media(prefers-color-scheme:light){
+      .main{fill:#26163a} .accent{fill:#7136ae} .tag{fill:#63389b} .note{fill:#615574}
+    }
+  </style>
+  <defs>
+    <linearGradient id="rule" gradientUnits="userSpaceOnUse" x1="28" x2="812">
+      <stop stop-color="#aa83f3"/><stop offset=".52" stop-color="#7949bc"/><stop offset="1" stop-color="#784bbd" stop-opacity=".08"/>
+    </linearGradient>
+  </defs>
+  <g font-family="Consolas,monospace" font-size="12" letter-spacing="2">
+    <text class="tag" x="28" y="27">03  GITHUB</text>
+    <text class="note" x="812" y="27" text-anchor="end" font-size="11">PUBLIC REPOSITORIES</text>
+  </g>
+  <text class="main" x="26" y="72" font-family="Georgia,serif" font-size="38" letter-spacing="-1">Recent <tspan class="accent" font-style="italic">activity</tspan></text>
+  <path d="M28 90H812" stroke="url(#rule)" stroke-width="1.5"/>
+</svg>

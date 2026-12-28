@@ -1,23 +1,35 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="309" viewBox="0 0 760 309" role="img">
   <title>Signal Flight · 113 GitHub contributions</title>
   <defs>
-    <linearGradient id="night" x2=".15" y2="1">
-      <stop stop-color="#110820" />
-      <stop offset="1" stop-color="#230d37" />
+    <linearGradient id="night" x2="1" y2="1">
+      <stop stop-color="#130A24" />
+      <stop offset="1" stop-color="#0C0618" />
     </linearGradient>
-    <radialGradient id="glow" cx=".78" cy=".23" r=".63">
-      <stop stop-color="#7535c5" stop-opacity=".63" />
-      <stop offset="1" stop-color="#482494" stop-opacity="0" />
+    <radialGradient id="glow" cx=".82" cy=".3" r=".58">
+      <stop stop-color="#6D28D9" stop-opacity=".7" />
+      <stop offset="1" stop-color="#2E1065" stop-opacity="0" />
     </radialGradient>
+    <radialGradient id="violetWash" cx=".29" cy=".76" r=".65">
+      <stop stop-color="#6D28D9" stop-opacity=".47" />
+      <stop offset="1" stop-color="#2E1065" stop-opacity="0" />
+    </radialGradient>
+    <style>
+      .duskEast{opacity:.85}.duskWest{opacity:.25}
+      @media (prefers-reduced-motion:no-preference){
+        .duskEast,.duskWest{animation:violetDrift 6s ease-in-out infinite alternate}
+        .duskWest{animation-direction:alternate-reverse}
+        @keyframes violetDrift{from{opacity:.14}to{opacity:1}}
+      }
+    </style>
     <linearGradient id="line">
       <stop stop-color="#d8b5ff" stop-opacity=".7" />
       <stop offset="1" stop-color="#994dee" stop-opacity=".04" />
     </linearGradient>
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" fill="none" stroke="#cfadff" opacity=".06" />
+      <path d="M32 0H0V32" fill="none" stroke="#a78bfa" opacity=".06" />
     </pattern>
     <clipPath id="outline">
-      <rect x="3" y="3" width="754" height="306" />
+      <rect x="3" y="3" width="754" height="362" rx="15" />
     </clipPath>
   </defs>
   <style>#ra-ship{transform:translateX(380px);animation:flight 10.612s ease-in-out infinite}
@@ -68,9 +80,10 @@
 @keyframes burst12{0%,84.1222%{opacity:0;transform:scale(.4)}84.1693%{opacity:1;transform:scale(.5)}86.8077%,100%{opacity:0;transform:scale(1.8)}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
   <g clip-path="url(#outline)">
-    <rect x="0" y="0" width="760" height="309" rx="0" fill="url(#night)" />
-    <rect x="0" y="0" width="760" height="309" rx="0" fill="url(#glow)" />
-    <rect x="0" y="0" width="760" height="309" rx="0" fill="url(#grid)" />
+    <rect x="0" y="0" width="760" height="368" rx="0" fill="url(#night)" />
+    <rect class="duskEast" x="0" y="0" width="760" height="368" rx="0" fill="url(#glow)" />
+    <rect class="duskWest" x="0" y="0" width="760" height="368" rx="0" fill="url(#violetWash)" />
+    <rect x="0" y="0" width="760" height="368" rx="0" fill="url(#grid)" />
     <g opacity=".48" fill="#eff">
       <circle cx="30" cy="201" r="1" />
       <circle cx="733" cy="183" r="1" />
@@ -110,10 +123,10 @@
       <circle cx="237" cy="21" r="0.5" />
       <circle cx="690" cy="194" r="0.8" />
     </g>
-    <text x="32" y="46" fill="#fff6ff" font-size="30" font-family="Georgia,serif">Signal <tspan fill="#ddb7ff" font-style="italic">Flight</tspan>
+    <text x="32" y="46" fill="#f5f3ff" font-size="30" font-family="Georgia,serif">Signal <tspan fill="#d8b4fe" font-style="italic">Flight</tspan>
     </text>
     <g transform="translate(570 15)">
-      <rect width="158" height="41" rx="10" fill="#f3b1ff" stroke="#ffd3f1" />
+      <rect width="158" height="41" rx="10" fill="#c4b5fd" stroke="#ede9fe" />
       <path d="M24 12 38 20.5 24 29Z" fill="#22092e" />
       <text x="49" y="27" font-size="19" font-family="Arial,sans-serif" font-weight="bold" fill="#22092e">Play now</text>
     </g>
@@ -123,7 +136,6 @@
     <g id="flight-board">
       <desc>{"start":"2025-12-28","through":"2026-12-28","columns":53,"lastRow":1,"months":[{"col":0,"label":"Dec"},{"col":1,"label":"Jan"},{"col":5,"label":"Feb"},{"col":9,"label":"Mar"},{"col":14,"label":"Apr"},{"col":18,"label":"May"},{"col":23,"label":"Jun"},{"col":27,"label":"Jul"},{"col":31,"label":"Aug"},{"col":36,"label":"Sep"},{"col":40,"label":"Oct"},{"col":44,"label":"Nov"},{"col":49,"label":"Dec"}],"targets":[{"date":"2026-05-14","col":19,"row":4,"count":4,"color":"#24a553"},{"date":"2026-05-13","col":19,"row":3,"count":1,"color":"#137947"},{"date":"2026-05-23","col":20,"row":6,"count":2,"color":"#137947"},{"date":"2026-12-19","col":50,"row":6,"count":6,"color":"#42d26c"},{"date":"2026-12-18","col":50,"row":5,"count":2,"color":"#137947"},{"date":"2026-12-15","col":50,"row":2,"count":5,"color":"#42d26c"},{"date":"2026-12-25","col":51,"row":5,"count":16,"color":"#74fa89"},{"date":"2026-12-24","col":51,"row":4,"count":9,"color":"#74fa89"},{"date":"2026-12-23","col":51,"row":3,"count":30,"color":"#74fa89"},{"date":"2026-12-22","col":51,"row":2,"count":7,"color":"#74fa89"},{"date":"2026-12-20","col":51,"row":0,"count":3,"color":"#24a553"},{"date":"2026-12-28","col":52,"row":1,"count":24,"color":"#74fa89"},{"date":"2026-12-27","col":52,"row":0,"count":4,"color":"#24a553"}]}</desc>
       <text x="541" y="40" fill="#f1ccff" text-anchor="end" font-family="monospace" font-size="12">13 DAYS   ·   113 CONTRIBUTIONS</text>
-      <text x="63.0" y="95" font-size="11" font-family="monospace" fill="#e4cfed">Dec</text>
       <text x="75.54" y="95" font-size="11" font-family="monospace" fill="#e4cfed">Jan</text>
       <text x="125.69" y="95" font-size="11" font-family="monospace" fill="#e4cfed">Feb</text>
       <text x="175.85" y="95" font-size="11" font-family="monospace" fill="#e4cfed">Mar</text>
@@ -275,6 +287,8 @@
       <rect x="301.23" y="107" width="10" height="10" rx="2" fill="#40245c" opacity=".8" />
       <rect x="301.23" y="120" width="10" height="10" rx="2" fill="#40245c" opacity=".8" />
       <rect x="301.23" y="133" width="10" height="10" rx="2" fill="#40245c" opacity=".8" />
+      <rect x="301.23" y="146" width="10" height="10" rx="2" fill="#40245c" opacity=".8" />
+      <rect x="301.23" y="159" width="10" height="10" rx="2" fill="#40245c" opacity=".8" />
       <rect x="301.23" y="172" width="10" height="10" rx="2" fill="#40245c" opacity=".8" />
       <rect x="301.23" y="185" width="10" height="10" rx="2" fill="#40245c" opacity=".8" />
       <rect x="313.77" y="107" width="10" height="10" rx="2" fill="#40245c" opacity=".8" />
@@ -283,6 +297,7 @@
       <rect x="313.77" y="146" width="10" height="10" rx="2" fill="#40245c" opacity=".8" />
       <rect x="313.77" y="159" width="10" height="10" rx="2" fill="#40245c" opacity=".8" />
       <rect x="313.77" y="172" width="10" height="10" rx="2" fill="#40245c" opacity=".8" />
+      <rect x="313.77" y="185" width="10" height="10" rx="2" fill="#40245c" opacity=".8" />
       <rect x="326.31" y="107" width="10" height="10" rx="2" fill="#40245c" opacity=".8" />
       <rect x="326.31" y="120" width="10" height="10" rx="2" fill="#40245c" opacity=".8" />
       <rect x="326.31" y="133" width="10" height="10" rx="2" fill="#40245c" opacity=".8" />
@@ -488,10 +503,20 @@
       <rect x="677.38" y="185" width="10" height="10" rx="2" fill="#40245c" opacity=".8" />
       <rect x="689.92" y="107" width="10" height="10" rx="2" fill="#40245c" opacity=".8" />
       <rect x="689.92" y="120" width="10" height="10" rx="2" fill="#40245c" opacity=".8" />
+      <rect x="689.92" y="133" width="10" height="10" rx="2" fill="#40245c" opacity=".8" />
       <rect x="689.92" y="146" width="10" height="10" rx="2" fill="#40245c" opacity=".8" />
       <rect x="689.92" y="159" width="10" height="10" rx="2" fill="#40245c" opacity=".8" />
+      <rect x="689.92" y="172" width="10" height="10" rx="2" fill="#40245c" opacity=".8" />
+      <rect x="689.92" y="185" width="10" height="10" rx="2" fill="#40245c" opacity=".8" />
+      <rect x="702.46" y="107" width="10" height="10" rx="2" fill="#40245c" opacity=".8" />
       <rect x="702.46" y="120" width="10" height="10" rx="2" fill="#40245c" opacity=".8" />
+      <rect x="702.46" y="133" width="10" height="10" rx="2" fill="#40245c" opacity=".8" />
+      <rect x="702.46" y="146" width="10" height="10" rx="2" fill="#40245c" opacity=".8" />
+      <rect x="702.46" y="159" width="10" height="10" rx="2" fill="#40245c" opacity=".8" />
+      <rect x="702.46" y="172" width="10" height="10" rx="2" fill="#40245c" opacity=".8" />
       <rect x="702.46" y="185" width="10" height="10" rx="2" fill="#40245c" opacity=".8" />
+      <rect x="715.0" y="107" width="10" height="10" rx="2" fill="#40245c" opacity=".8" />
+      <rect x="715.0" y="120" width="10" height="10" rx="2" fill="#40245c" opacity=".8" />
       <g transform="translate(306.23 164)">
         <g color="#24a553" class="box" style="animation:box0 10.612s linear infinite">
           <rect x="-5" y="-5" width="10" height="10" rx="2" fill="#24a553" />
@@ -750,11 +775,11 @@
       </g>
     </g>
   </g>
-  <path d="M3 309V3H757V309" fill="none" stroke="#8356b5" opacity=".66" />
+  <path d="M3 309V18A15 15 0 0 1 18 3H742A15 15 0 0 1 757 18V309" fill="none" stroke="#6945a1" opacity=".66" />
   <style>
-.rim{fill:none;stroke:#ffd0ef;stroke-width:1.6;stroke-dasharray:8 92;stroke-linecap:round;animation:rim 11s linear infinite}
+.rim{fill:none;stroke:#c4b5fd;stroke-width:1.6;stroke-dasharray:8 92;stroke-linecap:round;animation:rim 11s linear infinite}
 @keyframes rim{to{stroke-dashoffset:-100}}
 @media (prefers-reduced-motion:reduce){.rim{display:none}}
   </style>
-  <path class="rim" d="M3 309V3H757V309" pathLength="100" style="animation-delay:-5.8s" />
+  <path class="rim" d="M3 309V18A15 15 0 0 1 18 3H742A15 15 0 0 1 757 18V309" pathLength="100" style="animation-delay:-5.8s" />
 </svg>

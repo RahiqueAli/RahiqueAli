@@ -265,40 +265,55 @@ def project_cards():
     return set(re.findall(r'<a href="https://github.com/[\w-]+/([\w.-]+)"><img ', text))
 
 
-def push_card_row(index, name, stamp, last):
+def push_card_row(index, name, stamp, last, row_count=5):
     # Separate, flush SVG slices let every repository keep its own README link.
+    panel_height = 72 + 48 * row_count + 17 - 6
     y = 0 if index == 0 else 72 + index * 48
     height = 48 + (72 if not index else 0) + (17 if last else 0)
     center = 96 if not index else y + 24
     header = """
-    <text x="32" y="46" fill="#fff6ff" font-family="Georgia,serif" font-size="30">Latest <tspan fill="#ddb7ff" font-style="italic">public pushes</tspan></text>
-    <g fill="none" stroke="#f894df" stroke-width="2" stroke-linecap="round">
+    <text x="32" y="46" fill="#f5f3ff" font-family="Georgia,serif" font-size="30">Latest <tspan fill="#d8b4fe" font-style="italic">public pushes</tspan></text>
+    <g fill="none" stroke="#a78bfa" stroke-width="2" stroke-linecap="round">
       <path d="M605 34h29l8-10 9 21 11-29 10 18h42"/>
-      <circle cx="720" cy="34" r="5" fill="#ff93de"/>
+      <circle cx="720" cy="34" r="5" fill="#c4b5fd"/>
     </g>
     <path d="M32 63H728" stroke="#8764a2" opacity=".65"/>
-    <path d="M3 3H757" stroke="#8356b5"/>
-    <path d="M45 3H151" stroke="#ffd0ef" stroke-width="1.8"/>
+    <path d="M45 3H151" stroke="#c4b5fd" stroke-width="1.8"/>
     """ if not index else ""
-    bottom = f'<path d="M3 {y+height-3}H757" stroke="#8356b5"/>' if last else ""
     divider = "" if last else '<path d="M72 47.5H728" stroke="#aa83d6" opacity=".16"/>'
-    color = "#ff8bcb" if not index else "#90efff"
+    color = "#c4b5fd" if not index else "#a78bfa"
     start, end = (0 if not index else -24), (0 if last else 24)
     display = name if len(name) <= 31 else name[:30] + "…"
-    badge = """<rect x="336" y="12" width="74" height="24" rx="12" fill="#421d4c" stroke="#b4609f"/>
-        <text x="373" y="28" text-anchor="middle" font-family="monospace" font-size="12" fill="#ffb4e4">LATEST</text>""" if not index and len(name) <= 22 else ""
+    badge = """<rect x="336" y="12" width="74" height="24" rx="12" fill="#2e1065" stroke="#7c3aed"/>
+        <text x="373" y="28" text-anchor="middle" font-family="monospace" font-size="12" fill="#ddd6fe">LATEST</text>""" if not index and len(name) <= 22 else ""
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="760" height="{height}" viewBox="0 {y} 760 {height}" role="img">
   <title>{name} · {stamp}</title>
   <defs>
-    <linearGradient id="night" x2=".15" y2="1"><stop stop-color="#110820"/><stop offset="1" stop-color="#230d37"/></linearGradient>
-    <radialGradient id="glow" cx=".78" cy=".23" r=".63"><stop stop-color="#7535c5" stop-opacity=".63"/><stop offset="1" stop-color="#482494" stop-opacity="0"/></radialGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#cfadff" opacity=".06"/></pattern>
+    <linearGradient id="night" x2="1" y2="1">
+      <stop stop-color="#130A24"/><stop offset="1" stop-color="#0C0618"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".82" cy=".3" r=".58">
+      <stop stop-color="#6D28D9" stop-opacity=".7"/><stop offset="1" stop-color="#2E1065" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="violetWash" cx=".29" cy=".76" r=".65">
+      <stop stop-color="#6D28D9" stop-opacity=".47"/><stop offset="1" stop-color="#2E1065" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .duskEast{{opacity:.85}}.duskWest{{opacity:.25}}
+      @media (prefers-reduced-motion:no-preference){{
+        .duskEast,.duskWest{{animation:violetDrift 6s ease-in-out infinite alternate}}
+        .duskWest{{animation-direction:alternate-reverse}}
+        @keyframes violetDrift{{from{{opacity:.14}}to{{opacity:1}}}}
+      }}
+    </style>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#a78bfa" opacity=".06"/></pattern>
   </defs>
   <g>
-    <rect x="3" y="3" width="754" height="323" fill="url(#night)"/>
-    <rect x="3" y="3" width="754" height="323" fill="url(#glow)"/>
-    <rect x="3" y="3" width="754" height="323" fill="url(#grid)"/>
-    <path d="M3 3V326M757 3V326" stroke="#8356b5"/>
+    <rect x="3" y="3" width="754" height="{panel_height}" rx="15" fill="url(#night)"/>
+    <rect class="duskEast" x="3" y="3" width="754" height="{panel_height}" rx="15" fill="url(#glow)"/>
+    <rect class="duskWest" x="3" y="3" width="754" height="{panel_height}" rx="15" fill="url(#violetWash)"/>
+    <rect x="3" y="3" width="754" height="{panel_height}" rx="15" fill="url(#grid)"/>
+    <rect x="3" y="3" width="754" height="{panel_height}" rx="15" fill="none" stroke="#6945a1"/>
     {header}
     <g transform="translate(0 {center})">
       <path d="M45 {start}V{end}" stroke="#9263cb" stroke-width="2"/>
@@ -309,7 +324,6 @@ def push_card_row(index, name, stamp, last):
       <path d="M710 7l14-14m-13 0h13V6" fill="none" stroke="{color}" stroke-width="2"/>
       <g transform="translate(0 -24)">{badge}{divider}</g>
     </g>
-    {bottom}
   </g>
 </svg>"""
 
@@ -328,7 +342,7 @@ def recent_pushes(user):
         ts = datetime.fromisoformat(repo["pushedAt"].replace("Z", "+00:00"))
         stamp = ts.strftime("%d %b %Y, %H:%M UTC")
         last = i == min(len(repos), 5) - 1
-        svg = push_card_row(i, name, stamp, last)
+        svg = push_card_row(i, name, stamp, last, min(len(repos), 5))
         ET.fromstring(svg)
         key = f"push-{i}"
         path = ASSETS / (key + ".svg")

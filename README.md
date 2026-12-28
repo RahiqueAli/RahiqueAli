@@ -3,13 +3,6 @@
 </p>
 
 <p align="center">
-  <a href="https://rahiqueali.github.io/portfolio/">Portfolio</a> ·
-  <a href="#what-im-working-on">Projects</a> ·
-  <a href="https://rahiqueali.github.io/RahiqueAli/">Play Signal Flight</a> ·
-  <a href="#connect-with-me">Contact</a>
-</p>
-
-<p align="center">
   <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/about.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/e601b29c44c10e0a87743f91217ff69dc025366e/assets/neon/about.svg?v=ae24cea24617" alt="I’m Rahique Ali, a B.Tech CSE student at the Institute of Engineering and Management. I’m a full-stack developer building web and mobile auction apps and video analysis tools."></a>
 </p>
 

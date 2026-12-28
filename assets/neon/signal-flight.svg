@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="309" viewBox="0 0 760 309" role="img">
-  <title>Signal Flight · 96 GitHub contributions</title>
+  <title>Signal Flight · 103 GitHub contributions</title>
   <defs>
     <linearGradient id="night" x2=".15" y2="1">
       <stop stop-color="#110820" />
@@ -121,8 +121,8 @@
       <rect width="696" height="1" fill="url(#line)" />
     </g>
     <g id="flight-board">
-      <desc>{"start":"2025-12-28","through":"2026-12-28","columns":53,"lastRow":1,"months":[{"col":0,"label":"Dec"},{"col":1,"label":"Jan"},{"col":5,"label":"Feb"},{"col":9,"label":"Mar"},{"col":14,"label":"Apr"},{"col":18,"label":"May"},{"col":23,"label":"Jun"},{"col":27,"label":"Jul"},{"col":31,"label":"Aug"},{"col":36,"label":"Sep"},{"col":40,"label":"Oct"},{"col":44,"label":"Nov"},{"col":49,"label":"Dec"}],"targets":[{"date":"2026-05-14","col":19,"row":4,"count":4,"color":"#42d26c"},{"date":"2026-05-13","col":19,"row":3,"count":1,"color":"#137947"},{"date":"2026-05-23","col":20,"row":6,"count":2,"color":"#24a553"},{"date":"2026-12-19","col":50,"row":6,"count":6,"color":"#74fa89"},{"date":"2026-12-18","col":50,"row":5,"count":2,"color":"#24a553"},{"date":"2026-12-15","col":50,"row":2,"count":5,"color":"#42d26c"},{"date":"2026-12-25","col":51,"row":5,"count":16,"color":"#74fa89"},{"date":"2026-12-24","col":51,"row":4,"count":9,"color":"#74fa89"},{"date":"2026-12-23","col":51,"row":3,"count":30,"color":"#74fa89"},{"date":"2026-12-22","col":51,"row":2,"count":7,"color":"#74fa89"},{"date":"2026-12-20","col":51,"row":0,"count":3,"color":"#24a553"},{"date":"2026-12-28","col":52,"row":1,"count":7,"color":"#74fa89"},{"date":"2026-12-27","col":52,"row":0,"count":4,"color":"#42d26c"}]}</desc>
-      <text x="541" y="40" fill="#f1ccff" text-anchor="end" font-family="monospace" font-size="12">13 DAYS   ·   96 CONTRIBUTIONS</text>
+      <desc>{"start":"2025-12-28","through":"2026-12-28","columns":53,"lastRow":1,"months":[{"col":0,"label":"Dec"},{"col":1,"label":"Jan"},{"col":5,"label":"Feb"},{"col":9,"label":"Mar"},{"col":14,"label":"Apr"},{"col":18,"label":"May"},{"col":23,"label":"Jun"},{"col":27,"label":"Jul"},{"col":31,"label":"Aug"},{"col":36,"label":"Sep"},{"col":40,"label":"Oct"},{"col":44,"label":"Nov"},{"col":49,"label":"Dec"}],"targets":[{"date":"2026-05-14","col":19,"row":4,"count":4,"color":"#24a553"},{"date":"2026-05-13","col":19,"row":3,"count":1,"color":"#137947"},{"date":"2026-05-23","col":20,"row":6,"count":2,"color":"#137947"},{"date":"2026-12-19","col":50,"row":6,"count":6,"color":"#24a553"},{"date":"2026-12-18","col":50,"row":5,"count":2,"color":"#137947"},{"date":"2026-12-15","col":50,"row":2,"count":5,"color":"#24a553"},{"date":"2026-12-25","col":51,"row":5,"count":16,"color":"#74fa89"},{"date":"2026-12-24","col":51,"row":4,"count":9,"color":"#42d26c"},{"date":"2026-12-23","col":51,"row":3,"count":30,"color":"#74fa89"},{"date":"2026-12-22","col":51,"row":2,"count":7,"color":"#24a553"},{"date":"2026-12-20","col":51,"row":0,"count":3,"color":"#137947"},{"date":"2026-12-28","col":52,"row":1,"count":14,"color":"#74fa89"},{"date":"2026-12-27","col":52,"row":0,"count":4,"color":"#24a553"}]}</desc>
+      <text x="541" y="40" fill="#f1ccff" text-anchor="end" font-family="monospace" font-size="12">13 DAYS   ·   103 CONTRIBUTIONS</text>
       <text x="63.0" y="95" font-size="11" font-family="monospace" fill="#e4cfed">Dec</text>
       <text x="75.54" y="95" font-size="11" font-family="monospace" fill="#e4cfed">Jan</text>
       <text x="125.69" y="95" font-size="11" font-family="monospace" fill="#e4cfed">Feb</text>
@@ -493,20 +493,20 @@
       <rect x="702.46" y="120" width="10" height="10" rx="2" fill="#40245c" opacity=".8" />
       <rect x="702.46" y="185" width="10" height="10" rx="2" fill="#40245c" opacity=".8" />
       <g transform="translate(306.23 164)">
-        <g color="#42d26c" class="box" style="animation:box0 10.612s linear infinite">
-          <rect x="-5" y="-5" width="10" height="10" rx="2" fill="#42d26c" />
+        <g color="#24a553" class="box" style="animation:box0 10.612s linear infinite">
+          <rect x="-5" y="-5" width="10" height="10" rx="2" fill="#24a553" />
         </g>
         <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt0 10.612s linear infinite" />
         <g class="burst" style="animation:burst0 10.612s linear infinite">
           <circle r="10" stroke="#fff" fill="none" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(0)" fill="#fff" />
-          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(45)" fill="#42d26c" />
+          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(45)" fill="#24a553" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(90)" fill="#fff" />
-          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(135)" fill="#42d26c" />
+          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(135)" fill="#24a553" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(180)" fill="#fff" />
-          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(225)" fill="#42d26c" />
+          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(225)" fill="#24a553" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(270)" fill="#fff" />
-          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(315)" fill="#42d26c" />
+          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(315)" fill="#24a553" />
         </g>
       </g>
       <g transform="translate(306.23 151)">
@@ -527,47 +527,30 @@
         </g>
       </g>
       <g transform="translate(318.77 190)">
-        <g color="#24a553" class="box" style="animation:box2 10.612s linear infinite">
-          <rect x="-5" y="-5" width="10" height="10" rx="2" fill="#24a553" />
+        <g color="#137947" class="box" style="animation:box2 10.612s linear infinite">
+          <rect x="-5" y="-5" width="10" height="10" rx="2" fill="#137947" />
         </g>
         <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt2 10.612s linear infinite" />
         <g class="burst" style="animation:burst2 10.612s linear infinite">
           <circle r="10" stroke="#fff" fill="none" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(0)" fill="#fff" />
-          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(45)" fill="#24a553" />
+          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(45)" fill="#137947" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(90)" fill="#fff" />
-          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(135)" fill="#24a553" />
+          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(135)" fill="#137947" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(180)" fill="#fff" />
-          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(225)" fill="#24a553" />
+          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(225)" fill="#137947" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(270)" fill="#fff" />
-          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(315)" fill="#24a553" />
+          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(315)" fill="#137947" />
         </g>
       </g>
       <g transform="translate(694.92 190)">
-        <g color="#74fa89" class="box" style="animation:box3 10.612s linear infinite">
-          <rect x="-5" y="-5" width="10" height="10" rx="2" fill="#74fa89" />
+        <g color="#24a553" class="box" style="animation:box3 10.612s linear infinite">
+          <rect x="-5" y="-5" width="10" height="10" rx="2" fill="#24a553" />
         </g>
         <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt3 10.612s linear infinite" />
         <g class="burst" style="animation:burst3 10.612s linear infinite">
           <circle r="10" stroke="#fff" fill="none" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(0)" fill="#fff" />
-          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(45)" fill="#74fa89" />
-          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(90)" fill="#fff" />
-          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(135)" fill="#74fa89" />
-          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(180)" fill="#fff" />
-          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(225)" fill="#74fa89" />
-          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(270)" fill="#fff" />
-          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(315)" fill="#74fa89" />
-        </g>
-      </g>
-      <g transform="translate(694.92 177)">
-        <g color="#24a553" class="box" style="animation:box4 10.612s linear infinite">
-          <rect x="-5" y="-5" width="10" height="10" rx="2" fill="#24a553" />
-        </g>
-        <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt4 10.612s linear infinite" />
-        <g class="burst" style="animation:burst4 10.612s linear infinite">
-          <circle r="10" stroke="#fff" fill="none" />
-          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(0)" fill="#fff" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(45)" fill="#24a553" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(90)" fill="#fff" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(135)" fill="#24a553" />
@@ -577,21 +560,38 @@
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(315)" fill="#24a553" />
         </g>
       </g>
+      <g transform="translate(694.92 177)">
+        <g color="#137947" class="box" style="animation:box4 10.612s linear infinite">
+          <rect x="-5" y="-5" width="10" height="10" rx="2" fill="#137947" />
+        </g>
+        <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt4 10.612s linear infinite" />
+        <g class="burst" style="animation:burst4 10.612s linear infinite">
+          <circle r="10" stroke="#fff" fill="none" />
+          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(0)" fill="#fff" />
+          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(45)" fill="#137947" />
+          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(90)" fill="#fff" />
+          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(135)" fill="#137947" />
+          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(180)" fill="#fff" />
+          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(225)" fill="#137947" />
+          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(270)" fill="#fff" />
+          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(315)" fill="#137947" />
+        </g>
+      </g>
       <g transform="translate(694.92 138)">
-        <g color="#42d26c" class="box" style="animation:box5 10.612s linear infinite">
-          <rect x="-5" y="-5" width="10" height="10" rx="2" fill="#42d26c" />
+        <g color="#24a553" class="box" style="animation:box5 10.612s linear infinite">
+          <rect x="-5" y="-5" width="10" height="10" rx="2" fill="#24a553" />
         </g>
         <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt5 10.612s linear infinite" />
         <g class="burst" style="animation:burst5 10.612s linear infinite">
           <circle r="10" stroke="#fff" fill="none" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(0)" fill="#fff" />
-          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(45)" fill="#42d26c" />
+          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(45)" fill="#24a553" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(90)" fill="#fff" />
-          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(135)" fill="#42d26c" />
+          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(135)" fill="#24a553" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(180)" fill="#fff" />
-          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(225)" fill="#42d26c" />
+          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(225)" fill="#24a553" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(270)" fill="#fff" />
-          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(315)" fill="#42d26c" />
+          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(315)" fill="#24a553" />
         </g>
       </g>
       <g transform="translate(707.46 177)">
@@ -612,20 +612,20 @@
         </g>
       </g>
       <g transform="translate(707.46 164)">
-        <g color="#74fa89" class="box" style="animation:box7 10.612s linear infinite">
-          <rect x="-5" y="-5" width="10" height="10" rx="2" fill="#74fa89" />
+        <g color="#42d26c" class="box" style="animation:box7 10.612s linear infinite">
+          <rect x="-5" y="-5" width="10" height="10" rx="2" fill="#42d26c" />
         </g>
         <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt7 10.612s linear infinite" />
         <g class="burst" style="animation:burst7 10.612s linear infinite">
           <circle r="10" stroke="#fff" fill="none" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(0)" fill="#fff" />
-          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(45)" fill="#74fa89" />
+          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(45)" fill="#42d26c" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(90)" fill="#fff" />
-          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(135)" fill="#74fa89" />
+          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(135)" fill="#42d26c" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(180)" fill="#fff" />
-          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(225)" fill="#74fa89" />
+          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(225)" fill="#42d26c" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(270)" fill="#fff" />
-          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(315)" fill="#74fa89" />
+          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(315)" fill="#42d26c" />
         </g>
       </g>
       <g transform="translate(707.46 151)">
@@ -646,28 +646,11 @@
         </g>
       </g>
       <g transform="translate(707.46 138)">
-        <g color="#74fa89" class="box" style="animation:box9 10.612s linear infinite">
-          <rect x="-5" y="-5" width="10" height="10" rx="2" fill="#74fa89" />
+        <g color="#24a553" class="box" style="animation:box9 10.612s linear infinite">
+          <rect x="-5" y="-5" width="10" height="10" rx="2" fill="#24a553" />
         </g>
         <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt9 10.612s linear infinite" />
         <g class="burst" style="animation:burst9 10.612s linear infinite">
-          <circle r="10" stroke="#fff" fill="none" />
-          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(0)" fill="#fff" />
-          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(45)" fill="#74fa89" />
-          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(90)" fill="#fff" />
-          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(135)" fill="#74fa89" />
-          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(180)" fill="#fff" />
-          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(225)" fill="#74fa89" />
-          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(270)" fill="#fff" />
-          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(315)" fill="#74fa89" />
-        </g>
-      </g>
-      <g transform="translate(707.46 112)">
-        <g color="#24a553" class="box" style="animation:box10 10.612s linear infinite">
-          <rect x="-5" y="-5" width="10" height="10" rx="2" fill="#24a553" />
-        </g>
-        <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt10 10.612s linear infinite" />
-        <g class="burst" style="animation:burst10 10.612s linear infinite">
           <circle r="10" stroke="#fff" fill="none" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(0)" fill="#fff" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(45)" fill="#24a553" />
@@ -677,6 +660,23 @@
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(225)" fill="#24a553" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(270)" fill="#fff" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(315)" fill="#24a553" />
+        </g>
+      </g>
+      <g transform="translate(707.46 112)">
+        <g color="#137947" class="box" style="animation:box10 10.612s linear infinite">
+          <rect x="-5" y="-5" width="10" height="10" rx="2" fill="#137947" />
+        </g>
+        <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt10 10.612s linear infinite" />
+        <g class="burst" style="animation:burst10 10.612s linear infinite">
+          <circle r="10" stroke="#fff" fill="none" />
+          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(0)" fill="#fff" />
+          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(45)" fill="#137947" />
+          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(90)" fill="#fff" />
+          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(135)" fill="#137947" />
+          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(180)" fill="#fff" />
+          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(225)" fill="#137947" />
+          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(270)" fill="#fff" />
+          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(315)" fill="#137947" />
         </g>
       </g>
       <g transform="translate(720.0 125)">
@@ -697,20 +697,20 @@
         </g>
       </g>
       <g transform="translate(720.0 112)">
-        <g color="#42d26c" class="box" style="animation:box12 10.612s linear infinite">
-          <rect x="-5" y="-5" width="10" height="10" rx="2" fill="#42d26c" />
+        <g color="#24a553" class="box" style="animation:box12 10.612s linear infinite">
+          <rect x="-5" y="-5" width="10" height="10" rx="2" fill="#24a553" />
         </g>
         <rect x="-1.7" y="0" width="3.4" height="12" rx="1.7" fill="#fff" class="bolt" style="animation:bolt12 10.612s linear infinite" />
         <g class="burst" style="animation:burst12 10.612s linear infinite">
           <circle r="10" stroke="#fff" fill="none" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(0)" fill="#fff" />
-          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(45)" fill="#42d26c" />
+          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(45)" fill="#24a553" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(90)" fill="#fff" />
-          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(135)" fill="#42d26c" />
+          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(135)" fill="#24a553" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(180)" fill="#fff" />
-          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(225)" fill="#42d26c" />
+          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(225)" fill="#24a553" />
           <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(270)" fill="#fff" />
-          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(315)" fill="#42d26c" />
+          <path d="M-1 -12L1 -12L0 -18Z" transform="rotate(315)" fill="#24a553" />
         </g>
       </g>
     </g>

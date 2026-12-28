@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/about.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/a67bf9f635d00f47b1a01a302e1d66416990990b/assets/neon/about.svg?v=76a987fcdc91" alt="I’m Rahique Ali, a B.Tech CSE student at the Institute of Engineering and Management. I work on full-stack development for web and mobile."></a>
+  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/about.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/50c138b9abf58e42b621aaec4f956194f5967b60/assets/neon/about.svg?v=6796f586ef5d" alt="I’m Rahique Ali, a B.Tech CSE student at the Institute of Engineering and Management. I’m a full-stack developer building web and mobile auction apps and video analysis tools."></a>
 </p>
 
 <p align="center">
@@ -11,7 +11,20 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/RahiqueAli/Realitylens"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/50c138b9abf58e42b621aaec4f956194f5967b60/assets/neon/Realitylens.svg?v=75e7d2cb5232" alt="RealityLens — Detect objects in your browser and jump to the moments when motion peaks."></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/RahiqueAli/Realitylens"><img src="https://img.shields.io/badge/Repository-RealityLens-351669?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;labelColor=100620" alt="RealityLens repository"></a>
+  <a href="https://realitylens-pocket-61bc.botanicalstoat1024.chatgpt.site/"><img src="https://img.shields.io/badge/Live%20Demo-Try%20sample%20videos-351669?style=for-the-badge&amp;labelColor=100620" alt="Try RealityLens with sample videos"></a>
+</p>
+
+<p align="center">
   <a href="https://github.com/RahiqueAli/bidlive-app"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/5437ef1037a89eb1e9b85d3fad345d08901b277c/assets/neon/bidlive-app.svg?v=c9625c01e6f0" alt="BidLive — Follow the leading price, place a bid, or set a maximum and let auto-bidding take over."></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/RahiqueAli/bidlive-api"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/50c138b9abf58e42b621aaec4f956194f5967b60/assets/neon/bidlive-api.svg?v=646f2ce71c33" alt="BidLive API — List an item, follow live bids and track the winning order through delivery."></a>
 </p>
 
 <p align="center">
@@ -27,10 +40,6 @@
   <a href="https://github.com/RahiqueAli/NeuralOS"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/fce86ac5336a565f9971a2b1c905b9f7235a48a1/assets/neon/NeuralOS.svg?v=204cb785cf28" alt="NeuralOS — Ask about a syllabus or exam notice and see the exact passage behind the answer."></a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/RahiqueAli/bidlive-api"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/31d914bdfe2c232fecf8c4151624adb4e56bdd71/assets/neon/bidlive-api.svg?v=84010590934e" alt="BidLive API — Trace registration, sign-in, and authenticated profile requests through Express."></a>
-</p>
-
 <!-- pushes:start -->
 <p align="center">
   <a title="Open Realitylens" href="https://github.com/RahiqueAli/Realitylens"><img align="left" width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/e8dec568d9c7bc54110fbae4dc5a3866a5b5b252/assets/neon/push-0.svg?v=f56a329b11e3" alt="Realitylens · 28 Dec 2026, 01:42 UTC"></a><a title="Open bidlive-api" href="https://github.com/RahiqueAli/bidlive-api"><img align="left" width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/ee3bd436cd008cf9e3f1d4795fac49483eedd390/assets/neon/push-1.svg?v=5d63016e10f4" alt="bidlive-api · 27 Dec 2026, 02:50 UTC"></a><a title="Open bidlive-app" href="https://github.com/RahiqueAli/bidlive-app"><img align="left" width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/ee3bd436cd008cf9e3f1d4795fac49483eedd390/assets/neon/push-2.svg?v=19f0ee268530" alt="bidlive-app · 23 Dec 2026, 18:53 UTC"></a><a title="Open SentinelX" href="https://github.com/RahiqueAli/SentinelX"><img align="left" width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/ee3bd436cd008cf9e3f1d4795fac49483eedd390/assets/neon/push-3.svg?v=a12ec63270ae" alt="SentinelX · 23 Dec 2026, 18:45 UTC"></a><a title="Open portfolio" href="https://github.com/RahiqueAli/portfolio"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/ee3bd436cd008cf9e3f1d4795fac49483eedd390/assets/neon/push-4.svg?v=640b50508290" alt="portfolio · 23 Dec 2026, 13:53 UTC"></a>
@@ -38,7 +47,7 @@
 <!-- pushes:end -->
 
 <p align="center">
-  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/toolkit.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/11fa5b34f50b35c26f7faf48792ac5417b7a45b1/assets/neon/toolkit.svg?v=157803bd53ac" alt="My tech stack includes Dart, Flutter, JavaScript, TypeScript, React, Node.js, Express, Python, scikit-learn, PostgreSQL, Firebase, Docker and GitHub."></a>
+  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/toolkit.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/50c138b9abf58e42b621aaec4f956194f5967b60/assets/neon/toolkit.svg?v=6f01efd37f07" alt="My tech stack includes Dart, Flutter, JavaScript, TypeScript, React, Node.js, Express, Python, scikit-learn, YOLO11, ONNX Runtime Web, PostgreSQL, Firebase, Docker and GitHub."></a>
 </p>
 
 <p align="center">
@@ -71,7 +80,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/rahique-ali-78104a290/"><img src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/11fa5b34f50b35c26f7faf48792ac5417b7a45b1/assets/neon/linkedin.svg?v=561d64a61250" width="48%" alt="Rahique Ali on LinkedIn"></a>
-  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/mail.svg"><img src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/11fa5b34f50b35c26f7faf48792ac5417b7a45b1/assets/neon/mail.svg?v=69a948ac79ba" width="48%" alt="Email rahiqueali1@gmail.com"></a>
+  <a href="mailto:rahiqueali1@gmail.com"><img src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/11fa5b34f50b35c26f7faf48792ac5417b7a45b1/assets/neon/mail.svg?v=69a948ac79ba" width="48%" alt="Email rahiqueali1@gmail.com"></a>
   <br>
   <a href="https://rahiqueali.github.io/portfolio/"><img src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/14e5e81702b322cc36c970f635fcd511d544ffcc/assets/neon/portfolio.svg?v=c2526cb4b00d" width="97%" alt="Portfolio · Drive the Night Circuit"></a>
 </p>

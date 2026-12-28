@@ -24,6 +24,12 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/RahiqueAli/bidlive-app"><img src="https://img.shields.io/badge/Repository-BidLive-351669?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;labelColor=100620" alt="Repository — BidLive"></a>
+  <a href="https://github.com/RahiqueAli/bidlive-app/releases/latest"><img src="https://img.shields.io/badge/APK%20Download-Android-351669?style=for-the-badge&amp;logo=android&amp;logoColor=white&amp;labelColor=100620" alt="APK Download — Android"></a>
+  <a href="https://bidlive-backend.onrender.com/auctions"><img src="https://img.shields.io/badge/Live%20Demo-onrender.com-351669?style=for-the-badge&amp;logo=render&amp;logoColor=white&amp;labelColor=100620" alt="Live demo — onrender.com"></a>
+</p>
+
+<p align="center">
   <a href="https://github.com/RahiqueAli/bidlive-api"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/50c138b9abf58e42b621aaec4f956194f5967b60/assets/neon/bidlive-api.svg?v=646f2ce71c33" alt="BidLive API — List an item, follow live bids and track the winning order through delivery."></a>
 </p>
 

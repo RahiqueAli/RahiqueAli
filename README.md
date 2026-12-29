@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://rahiqueali.github.io/portfolio/"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/0a86c3183a3e21c6ec42f9394abd2f54f4350ec2/assets/neon/skyline.svg?v=ce3ac3729185" alt="Rahique Ali · Full-stack developer · Open my interactive portfolio"></a>
+  <a href="https://rahiqueali.github.io/portfolio/"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/e9cb70b41aba6571aa57b0f1d1f19035fd00e65b/assets/neon/skyline.svg?v=fa41a52b98e2" alt="Rahique Ali · Full-stack developer · Open my interactive portfolio"></a>
 </p>
 
 <p align="center">
@@ -56,7 +56,7 @@
 
 <!-- pushes:start -->
 <p align="center">
-  <a title="Open Bidlive-app" href="https://github.com/RahiqueAli/Bidlive-app"><img align="left" width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/0a86c3183a3e21c6ec42f9394abd2f54f4350ec2/assets/neon/push-0.svg?v=57a8c6632df9" alt="Bidlive-app · 29 Dec 2026, 13:44 UTC"></a><a title="Open SentinelX" href="https://github.com/RahiqueAli/SentinelX"><img align="left" width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/0a86c3183a3e21c6ec42f9394abd2f54f4350ec2/assets/neon/push-1.svg?v=c8b5eb197139" alt="SentinelX · 28 Dec 2026, 18:54 UTC"></a><a title="Open Realitylens" href="https://github.com/RahiqueAli/Realitylens"><img align="left" width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/16c5eeffc4c75053fee5bf56f9143ce7907dc4df/assets/neon/push-2.svg?v=9543337d4cd3" alt="Realitylens · 28 Dec 2026, 13:04 UTC"></a><a title="Open bidlive-api" href="https://github.com/RahiqueAli/bidlive-api"><img align="left" width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/16c5eeffc4c75053fee5bf56f9143ce7907dc4df/assets/neon/push-3.svg?v=ed410b24f900" alt="bidlive-api · 28 Dec 2026, 10:06 UTC"></a><a title="Open Portfolio" href="https://github.com/RahiqueAli/Portfolio"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/0a86c3183a3e21c6ec42f9394abd2f54f4350ec2/assets/neon/push-4.svg?v=887858002759" alt="Portfolio · 23 Dec 2026, 13:53 UTC"></a>
+  <a title="Open Bidlive-app" href="https://github.com/RahiqueAli/Bidlive-app"><img align="left" width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/e9cb70b41aba6571aa57b0f1d1f19035fd00e65b/assets/neon/push-0.svg?v=7d227898df5d" alt="Bidlive-app · 29 Dec 2026, 20:24 UTC"></a><a title="Open SentinelX" href="https://github.com/RahiqueAli/SentinelX"><img align="left" width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/0a86c3183a3e21c6ec42f9394abd2f54f4350ec2/assets/neon/push-1.svg?v=c8b5eb197139" alt="SentinelX · 28 Dec 2026, 18:54 UTC"></a><a title="Open Realitylens" href="https://github.com/RahiqueAli/Realitylens"><img align="left" width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/16c5eeffc4c75053fee5bf56f9143ce7907dc4df/assets/neon/push-2.svg?v=9543337d4cd3" alt="Realitylens · 28 Dec 2026, 13:04 UTC"></a><a title="Open bidlive-api" href="https://github.com/RahiqueAli/bidlive-api"><img align="left" width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/16c5eeffc4c75053fee5bf56f9143ce7907dc4df/assets/neon/push-3.svg?v=ed410b24f900" alt="bidlive-api · 28 Dec 2026, 10:06 UTC"></a><a title="Open Portfolio" href="https://github.com/RahiqueAli/Portfolio"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/0a86c3183a3e21c6ec42f9394abd2f54f4350ec2/assets/neon/push-4.svg?v=887858002759" alt="Portfolio · 23 Dec 2026, 13:53 UTC"></a>
 </p>
 <!-- pushes:end -->
 
@@ -65,23 +65,23 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/billboards.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/16c5eeffc4c75053fee5bf56f9143ce7907dc4df/assets/neon/billboards.svg?v=52471364acbb" alt="Top languages by code volume across my public repositories"></a>
+  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/billboards.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/e9cb70b41aba6571aa57b0f1d1f19035fd00e65b/assets/neon/billboards.svg?v=8d397cd88054" alt="Top languages by code volume across my public repositories"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/nightlife.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/0a86c3183a3e21c6ec42f9394abd2f54f4350ec2/assets/neon/nightlife.svg?v=a1640f1d91bf" alt="My GitHub contribution calendar and streaks over the last year"></a>
+  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/nightlife.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/e9cb70b41aba6571aa57b0f1d1f19035fd00e65b/assets/neon/nightlife.svg?v=e75b1886c789" alt="My GitHub contribution calendar and streaks over the last year"></a>
 </p>
 
 <p align="center">
-  <a href="https://rahiqueali.github.io/RahiqueAli/"><img align="left" width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/0a86c3183a3e21c6ec42f9394abd2f54f4350ec2/assets/neon/signal-flight.svg?v=4d158de7632e" alt="Play Signal Flight. Steer freely and shoot green contributions while the calendar grid stays intact."></a><a href="https://github.com/RahiqueAli/RahiqueAli/tree/main/signal-flight"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/a60af1d742d84148f503708b9dab7f0859373e00/assets/neon/flight-source.svg?v=bd9ba447a177" alt="Signal Flight game source"></a>
+  <a href="https://rahiqueali.github.io/RahiqueAli/"><img align="left" width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/e9cb70b41aba6571aa57b0f1d1f19035fd00e65b/assets/neon/signal-flight.svg?v=ff36cab87714" alt="Play Signal Flight. Steer freely and shoot green contributions while the calendar grid stays intact."></a><a href="https://github.com/RahiqueAli/RahiqueAli/tree/main/signal-flight"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/a60af1d742d84148f503708b9dab7f0859373e00/assets/neon/flight-source.svg?v=bd9ba447a177" alt="Signal Flight game source"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/profile-signal.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/0a86c3183a3e21c6ec42f9394abd2f54f4350ec2/assets/neon/profile-signal.svg?v=9a1a73fcc799" alt="My GitHub statistics and weekly contribution totals for the last year"></a>
+  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/profile-signal.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/e9cb70b41aba6571aa57b0f1d1f19035fd00e65b/assets/neon/profile-signal.svg?v=82bccc1e4fe1" alt="My GitHub statistics and weekly contribution totals for the last year"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/snake.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/0a86c3183a3e21c6ec42f9394abd2f54f4350ec2/assets/neon/snake.svg?v=892ec7be5e09" alt="Contribution Snake sweeps down one active week and up the next, collecting each highlighted day once."></a>
+  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/snake.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/e9cb70b41aba6571aa57b0f1d1f19035fd00e65b/assets/neon/snake.svg?v=90f8c5d74fdf" alt="Contribution Snake sweeps down one active week and up the next, collecting each highlighted day once."></a>
 </p>
 
 <p align="center">

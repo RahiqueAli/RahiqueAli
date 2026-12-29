@@ -674,21 +674,21 @@
       </g>
       <g transform="translate(735.1 333)">
         <g class="tower" style="animation-delay:1.20s">
-          <rect y="-97" width="13.2" height="97" fill="#100823" stroke="#29d0ed" stroke-opacity=".45" />
-          <rect class="window" x="3" y="-91" width="2.5" height="3" fill="#29d0ed" style="animation-delay:-2s" />
-          <rect class="window" x="8" y="-82" width="2.5" height="3" fill="#29d0ed" style="animation-delay:-3s" />
-          <rect class="window" x="3" y="-73" width="2.5" height="3" fill="#29d0ed" style="animation-delay:-4s" />
-          <rect class="window" x="8" y="-64" width="2.5" height="3" fill="#29d0ed" style="animation-delay:-5s" />
-          <rect class="window" x="3" y="-55" width="2.5" height="3" fill="#29d0ed" style="animation-delay:-6s" />
-          <rect class="window" x="8" y="-46" width="2.5" height="3" fill="#29d0ed" style="animation-delay:-7s" />
-          <rect class="window" x="3" y="-37" width="2.5" height="3" fill="#29d0ed" style="animation-delay:-0s" />
-          <rect class="window" x="8" y="-28" width="2.5" height="3" fill="#29d0ed" style="animation-delay:-1s" />
-          <rect class="window" x="3" y="-19" width="2.5" height="3" fill="#29d0ed" style="animation-delay:-2s" />
-          <rect class="window" x="8" y="-10" width="2.5" height="3" fill="#29d0ed" style="animation-delay:-3s" />
+          <rect y="-99" width="13.2" height="99" fill="#100823" stroke="#29d0ed" stroke-opacity=".45" />
+          <rect class="window" x="3" y="-93" width="2.5" height="3" fill="#29d0ed" style="animation-delay:-2s" />
+          <rect class="window" x="8" y="-84" width="2.5" height="3" fill="#29d0ed" style="animation-delay:-3s" />
+          <rect class="window" x="3" y="-75" width="2.5" height="3" fill="#29d0ed" style="animation-delay:-4s" />
+          <rect class="window" x="8" y="-66" width="2.5" height="3" fill="#29d0ed" style="animation-delay:-5s" />
+          <rect class="window" x="3" y="-57" width="2.5" height="3" fill="#29d0ed" style="animation-delay:-6s" />
+          <rect class="window" x="8" y="-48" width="2.5" height="3" fill="#29d0ed" style="animation-delay:-7s" />
+          <rect class="window" x="3" y="-39" width="2.5" height="3" fill="#29d0ed" style="animation-delay:-0s" />
+          <rect class="window" x="8" y="-30" width="2.5" height="3" fill="#29d0ed" style="animation-delay:-1s" />
+          <rect class="window" x="3" y="-21" width="2.5" height="3" fill="#29d0ed" style="animation-delay:-2s" />
+          <rect class="window" x="8" y="-12" width="2.5" height="3" fill="#29d0ed" style="animation-delay:-3s" />
         </g>
       </g>
     </g>
-    <text x="604" y="364" font-size="12" fill="#d2bffa" font-family="monospace" id="sky-count" text-anchor="middle">53 weeks · 124 contributions</text>
+    <text x="604" y="364" font-size="12" fill="#d2bffa" font-family="monospace" id="sky-count" text-anchor="middle">53 weeks · 125 contributions</text>
     <rect x="24" y="324" width="144" height="34" rx="8" fill="#110b24" stroke="#f7e358" stroke-width="1.8" style="filter:drop-shadow(0 0 4px #f7e358)" id="sign0" />
     <svg viewBox="0 0 24 24" aria-hidden="true" x="33" y="332" width="18" height="18" id="icon0">
       <rect x="1" y="1" width="22" height="22" rx="1" fill="#f7df43" />

@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://rahiqueali.github.io/portfolio/"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/b7741934830ff5c3ce3d09c955cec99f7519aa5b/assets/neon/skyline.svg?v=aaab60cb3f1e" alt="Rahique Ali · Full-stack developer · Open my interactive portfolio"></a>
+  <a href="https://rahiqueali.github.io/portfolio/"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/8f63108e3e66436ef4b2e81fd2e81434d7201598/assets/neon/skyline.svg?v=51961a7a1125" alt="Rahique Ali · Full-stack developer · Open my interactive portfolio"></a>
 </p>
 
 <p align="center">
@@ -47,7 +47,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/RahiqueAli/NeuralOS"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/a60af1d742d84148f503708b9dab7f0859373e00/assets/neon/NeuralOS.svg?v=c0c42d97feda" alt="NeuralOS — Ask about a syllabus or exam notice and see the exact passage behind the answer."></a>
+  <a href="https://github.com/RahiqueAli/NeuralOS"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/8f63108e3e66436ef4b2e81fd2e81434d7201598/assets/neon/NeuralOS.svg?v=4f8c6e2bf4c5" alt="NeuralOS — Ask about a syllabus or exam notice and see the exact passage behind the answer."></a>
 </p>
 
 <p align="center">
@@ -71,7 +71,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/billboards.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/e9cb70b41aba6571aa57b0f1d1f19035fd00e65b/assets/neon/billboards.svg?v=8d397cd88054" alt="Top languages by code volume across my public repositories"></a>
+  <a href="https://github.com/RahiqueAli/RahiqueAli/blob/main/assets/neon/billboards.svg"><img width="100%" src="https://raw.githubusercontent.com/RahiqueAli/RahiqueAli/8f63108e3e66436ef4b2e81fd2e81434d7201598/assets/neon/billboards.svg?v=bd887afbf2d3" alt="Top languages by code volume across my public repositories"></a>
 </p>
 
 <p align="center">

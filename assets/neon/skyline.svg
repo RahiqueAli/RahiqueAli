@@ -695,20 +695,22 @@
       <rect x="1" y="1" width="22" height="22" rx="1" fill="#f7df43" />
       <text x="6" y="20" font-family="Arial,sans-serif" font-size="13" font-weight="900" fill="#0b0614">JS</text>
     </svg>
-    <text x="58" y="345" font-size="11" fill="#fff" font-family="monospace" id="label0">JavaScript 81%</text>
+    <text x="58" y="345" font-size="11" fill="#fff" font-family="monospace" id="label0">JavaScript 79%</text>
     <rect x="176" y="324" width="117" height="34" rx="8" fill="#110b24" stroke="#00bcb2" stroke-width="1.8" style="filter:drop-shadow(0 0 4px #00bcb2)" id="sign1" />
     <svg viewBox="0 0 24 24" aria-hidden="true" x="185" y="332" width="18" height="18" id="icon1">
       <path fill="#00dabf" d="M3 5 11 1l11 11v9h-9L2 10z" />
       <path fill="#039aab" d="M3 5h10l9 9v7h-3z" />
       <path fill="#0a1224" stroke="#08e3ce" d="M3 5 19 21H9l-7-7z" />
     </svg>
-    <text x="210" y="345" font-size="13" fill="#fff" font-family="monospace" id="label1">Dart 9%</text>
-    <rect x="301" y="324" width="144" height="34" rx="8" fill="#110b24" stroke="#4886eb" stroke-width="1.8" style="filter:drop-shadow(0 0 4px #4886eb)" id="sign2" />
+    <text x="210" y="345" font-size="13" fill="#fff" font-family="monospace" id="label1">Dart 8%</text>
+    <rect x="301" y="324" width="144" height="34" rx="8" fill="#110b24" stroke="#478bc8" stroke-width="1.8" style="filter:drop-shadow(0 0 4px #478bc8)" id="sign2" />
     <svg viewBox="0 0 24 24" aria-hidden="true" x="310" y="332" width="18" height="18" id="icon2">
-      <rect x="1" y="1" width="22" height="22" rx="3" fill="#3178c6" />
-      <text x="4" y="20" font-size="13" font-weight="bold" font-family="Arial,sans-serif" fill="#fff">TS</text>
+      <path fill="#5196dc" d="M12 .9c-5.4 0-5.6 1.2-5.6 5h6v1H5c-5.9 0-5.5 10.3-1 10.3h1.7v-2.8c0-2.6 1.6-3.2 3.7-3.2h5.2c1.8 0 3-1.4 3-3.3V4c0-2.1-1.7-3.1-5.6-3.1" />
+      <path fill="#fada6c" transform="rotate(180 12 12)" d="M12 .9c-5.4 0-5.6 1.2-5.6 5h6v1H5c-5.9 0-5.5 10.3-1 10.3h1.7v-2.8c0-2.6 1.6-3.2 3.7-3.2h5.2c1.8 0 3-1.4 3-3.3V4c0-2.1-1.7-3.1-5.6-3.1" />
+      <circle cx="9" cy="3.7" r="1" fill="#14223a" />
+      <circle cx="15" cy="20.3" r="1" fill="#14223a" />
     </svg>
-    <text x="335" y="345" font-size="12" fill="#fff" font-family="monospace" id="label2">TypeScript 4%</text>
+    <text x="335" y="345" font-size="13" fill="#fff" font-family="monospace" id="label2">Python 5%</text>
   </g>
   <rect x="3" y="3" width="754" height="370" rx="15" stroke="#6945a1" fill="none" opacity=".66" />
   <style>

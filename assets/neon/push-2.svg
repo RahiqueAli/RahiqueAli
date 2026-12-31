@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="48" viewBox="0 168 760 48" role="img">
-  <title>SentinelX · 28 Dec 2026, 18:54 UTC</title>
+  <title>Bidlive-app · 29 Dec 2026, 20:24 UTC</title>
   <defs>
     <linearGradient id="night" x2="1" y2="1">
       <stop stop-color="#130A24"/><stop offset="1" stop-color="#0C0618"/>
@@ -31,8 +31,8 @@
       <path d="M45 -24V24" stroke="#9263cb" stroke-width="2"/>
       <circle cx="45" r="7" stroke="#a78bfa" stroke-width="1.6" fill="#211137"/>
       <circle cx="45" r="3" fill="#a78bfa" style="filter:drop-shadow(0 0 3px #a78bfa)"/>
-      <text x="72" y="6" font-family="monospace" font-size="17" fill="#fff5ff">SentinelX</text>
-      <text x="679" y="5" text-anchor="end" font-family="monospace" font-size="15" fill="#e1c8ff">28 Dec 2026, 18:54 UTC</text>
+      <text x="72" y="6" font-family="monospace" font-size="17" fill="#fff5ff">Bidlive-app</text>
+      <text x="679" y="5" text-anchor="end" font-family="monospace" font-size="15" fill="#e1c8ff">29 Dec 2026, 20:24 UTC</text>
       <path d="M710 7l14-14m-13 0h13V6" fill="none" stroke="#a78bfa" stroke-width="2"/>
       <g transform="translate(0 -24)"><path d="M72 47.5H728" stroke="#aa83d6" opacity=".16"/></g>
     </g>

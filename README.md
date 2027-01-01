@@ -53,7 +53,7 @@
 <p align="center">
   <a href="https://github.com/RahiqueAli/NeuralOS"><img src="https://img.shields.io/badge/Repository-NeuralOS-2E1065?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;labelColor=130A24" alt="Repository — NeuralOS"></a>
   <a href="https://github.com/RahiqueAli/NeuralOS/releases/latest/download/NeuralOS.apk"><img src="https://img.shields.io/badge/APK%20Download-Android-2E1065?style=for-the-badge&amp;logo=android&amp;logoColor=white&amp;labelColor=130A24" alt="APK Download — Android"></a>
-  <a href="https://rahiqueali.github.io/NeuralOS/"><img src="https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-2E1065?style=for-the-badge&amp;logo=githubpages&amp;logoColor=white&amp;labelColor=130A24" alt="Live demo — GitHub%20Pages"></a>
+  <a href="https://neuralos-rahique.onrender.com/"><img src="https://img.shields.io/badge/Live%20Demo-onrender.com-2E1065?style=for-the-badge&amp;logo=render&amp;logoColor=white&amp;labelColor=130A24" alt="Live demo — onrender.com"></a>
 </p>
 
 <p align="center">
